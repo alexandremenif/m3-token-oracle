@@ -1,0 +1,28 @@
+{
+  "md": {
+    "ref": {
+      "typeface": {
+        "brand": {
+          "$value": "Google Sans",
+          "$type": "fontFamily"
+        },
+        "weight-regular": {
+          "$value": 400,
+          "$type": "fontWeight"
+        },
+        "weight-medium": {
+          "$value": 500,
+          "$type": "fontWeight"
+        },
+        "plain": {
+          "$value": "Google Sans Text",
+          "$type": "fontFamily"
+        },
+        "weight-bold": {
+          "$value": 700,
+          "$type": "fontWeight"
+        }
+      }
+    }
+  }
+}

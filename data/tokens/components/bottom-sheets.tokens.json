@@ -1,0 +1,84 @@
+{
+  "md": {
+    "comp": {
+      "sheet": {
+        "bottom": {
+          "focus": {
+            "indicator": {
+              "outline": {
+                "offset": {
+                  "$value": "{md.sys.state.focus-indicator.outer-offset}",
+                  "$type": "dimension"
+                }
+              },
+              "thickness": {
+                "$value": "{md.sys.state.focus-indicator.thickness}",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.secondary}",
+                "$type": "color"
+              }
+            }
+          },
+          "docked": {
+            "container": {
+              "surface-tint-layer": {
+                "color": {
+                  "$value": "{md.sys.color.surface-tint}",
+                  "$type": "color"
+                }
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.extra-large.top}",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.surface-container-low}",
+                "$type": "color"
+              }
+            },
+            "drag-handle": {
+              "height": {
+                "$value": "4px",
+                "$type": "dimension"
+              },
+              "width": {
+                "$value": "32px",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface-variant}",
+                "$type": "color"
+              }
+            },
+            "minimized": {
+              "container": {
+                "shape": {
+                  "$value": "{md.sys.shape.corner.none}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "standard": {
+              "container": {
+                "elevation": {
+                  "$value": "{md.sys.elevation.level1}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "modal": {
+              "container": {
+                "elevation": {
+                  "$value": "{md.sys.elevation.level1}",
+                  "$type": "dimension"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

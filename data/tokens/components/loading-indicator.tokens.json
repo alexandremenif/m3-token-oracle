@@ -1,0 +1,50 @@
+{
+  "md": {
+    "comp": {
+      "loading-indicator": {
+        "active-indicator": {
+          "color": {
+            "$value": "{md.sys.color.primary}",
+            "$type": "color"
+          },
+          "size": {
+            "$value": "38px",
+            "$type": "dimension"
+          }
+        },
+        "container": {
+          "height": {
+            "$value": "48px",
+            "$type": "dimension"
+          },
+          "width": {
+            "$value": "48px",
+            "$type": "dimension"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "color": {
+            "$value": "{md.sys.color.secondary-container}",
+            "$type": "color"
+          }
+        },
+        "contained": {
+          "container": {
+            "color": {
+              "$value": "{md.sys.color.primary-container}",
+              "$type": "color"
+            }
+          },
+          "active-indicator": {
+            "color": {
+              "$value": "{md.sys.color.on-primary-container}",
+              "$type": "color"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "md": {
+    "comp": {
+      "progress-indicator": {
+        "active-indicator": {
+          "color": {
+            "$value": "{md.sys.color.primary}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "thickness": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        },
+        "track": {
+          "color": {
+            "$value": "{md.sys.color.secondary-container}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "thickness": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        },
+        "stop-indicator": {
+          "color": {
+            "$value": "{md.sys.color.primary}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "size": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        },
+        "active-indicator-track-space": {
+          "$value": "4px",
+          "$type": "dimension"
+        },
+        "linear": {
+          "height": {
+            "$value": "4px",
+            "$type": "dimension"
+          },
+          "with-wave": {
+            "height": {
+              "$value": "10px",
+              "$type": "dimension"
+            }
+          },
+          "active-indicator": {
+            "thickness": {
+              "$value": "4px",
+              "$type": "dimension"
+            },
+            "wave": {
+              "amplitude": {
+                "$value": "3px",
+                "$type": "dimension"
+              },
+              "wavelength": {
+                "$value": "40px",
+                "$type": "dimension"
+              }
+            }
+          },
+          "track": {
+            "thickness": {
+              "$value": "4px",
+              "$type": "dimension"
+            }
+          },
+          "stop-indicator": {
+            "size": {
+              "$value": "4px",
+              "$type": "dimension"
+            },
+            "trailing-space": {
+              "$value": "undefinedpx",
+              "$type": "dimension"
+            }
+          },
+          "track-active-indicator-space": {
+            "$value": "4px",
+            "$type": "dimension"
+          },
+          "thick": {
+            "height": {
+              "$value": "8px",
+              "$type": "dimension"
+            },
+            "with-wave": {
+              "height": {
+                "$value": "14px",
+                "$type": "dimension"
+              }
+            },
+            "active-indicator": {
+              "thickness": {
+                "$value": "8px",
+                "$type": "dimension"
+              }
+            },
+            "track": {
+              "thickness": {
+                "$value": "8px",
+                "$type": "dimension"
+              }
+            },
+            "stop-indicator": {
+              "size": {
+                "$value": "4px",
+                "$type": "dimension"
+              },
+              "trailing-space": {
+                "$value": "2px",
+                "$type": "dimension"
+              }
+            },
+            "track-active-indicator-space": {
+              "$value": "4px",
+              "$type": "dimension"
+            }
+          },
+          "indeterminate": {
+            "active-indicator": {
+              "wave": {
+                "wavelength": {
+                  "$value": "20px",
+                  "$type": "dimension"
+                }
+              }
+            }
+          }
+        },
+        "circular": {
+          "size": {
+            "$value": "40px",
+            "$type": "dimension"
+          },
+          "active-indicator": {
+            "thickness": {
+              "$value": "4px",
+              "$type": "dimension"
+            },
+            "wave": {
+              "amplitude": {
+                "$value": "1.6px",
+                "$type": "dimension"
+              },
+              "wavelength": {
+                "$value": "15px",
+                "$type": "dimension"
+              }
+            }
+          },
+          "track-active-indicator-space": {
+            "$value": "4px",
+            "$type": "dimension"
+          },
+          "track": {
+            "thickness": {
+              "$value": "4px",
+              "$type": "dimension"
+            }
+          },
+          "with-wave": {
+            "size": {
+              "$value": "48px",
+              "$type": "dimension"
+            }
+          },
+          "thick": {
+            "size": {
+              "$value": "52px",
+              "$type": "dimension"
+            },
+            "active-indicator": {
+              "thickness": {
+                "$value": "8px",
+                "$type": "dimension"
+              }
+            },
+            "track": {
+              "thickness": {
+                "$value": "8px",
+                "$type": "dimension"
+              }
+            },
+            "track-active-indicator-space": {
+              "$value": "4px",
+              "$type": "dimension"
+            }
+          }
+        }
+      },
+      "linear-progress-indicator": {
+        "four-color": {
+          "active-indicator": {
+            "four": {
+              "color": {
+                "$value": "{goog.ref.brand-color.green}",
+                "$type": "color"
+              }
+            },
+            "three": {
+              "color": {
+                "$value": "{goog.ref.brand-color.yellow}",
+                "$type": "color"
+              }
+            },
+            "two": {
+              "color": {
+                "$value": "{goog.ref.brand-color.red}",
+                "$type": "color"
+              }
+            },
+            "one": {
+              "color": {
+                "$value": "{goog.ref.brand-color.blue}",
+                "$type": "color"
+              }
+            }
+          }
+        },
+        "active-indicator": {
+          "color": {
+            "$value": "{md.sys.color.primary}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.none}",
+            "$type": "dimension"
+          },
+          "height": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        },
+        "track": {
+          "color": {
+            "$value": "{md.sys.color.surface-container-highest}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.none}",
+            "$type": "dimension"
+          },
+          "height": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        }
+      },
+      "circular-progress-indicator": {
+        "four-color": {
+          "active-indicator": {
+            "four": {
+              "color": {
+                "$value": "{goog.ref.brand-color.green}",
+                "$type": "color"
+              }
+            },
+            "three": {
+              "color": {
+                "$value": "{goog.ref.brand-color.yellow}",
+                "$type": "color"
+              }
+            },
+            "two": {
+              "color": {
+                "$value": "{goog.ref.brand-color.red}",
+                "$type": "color"
+              }
+            },
+            "one": {
+              "color": {
+                "$value": "{goog.ref.brand-color.blue}",
+                "$type": "color"
+              }
+            }
+          }
+        },
+        "active-indicator": {
+          "color": {
+            "$value": "{md.sys.color.primary}",
+            "$type": "color"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.none}",
+            "$type": "dimension"
+          },
+          "width": {
+            "$value": "4px",
+            "$type": "dimension"
+          }
+        },
+        "size": {
+          "$value": "48px",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

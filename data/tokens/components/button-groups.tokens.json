@@ -1,0 +1,372 @@
+{
+  "md": {
+    "comp": {
+      "button-group": {
+        "connected": {
+          "xlarge": {
+            "selected": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "50px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "pressed": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "{md.sys.shape.corner-value.large}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "inner-corner": {
+              "corner-size": {
+                "$value": "{md.sys.shape.corner-value.large-increased}",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "136px",
+                "$type": "dimension"
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.full}",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "2px",
+              "$type": "dimension"
+            }
+          },
+          "large": {
+            "pressed": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "{md.sys.shape.corner-value.medium}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "selected": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "50px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "inner-corner": {
+              "corner-size": {
+                "$value": "{md.sys.shape.corner-value.large}",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "96px",
+                "$type": "dimension"
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.full}",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "2px",
+              "$type": "dimension"
+            }
+          },
+          "medium": {
+            "selected": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "50px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "pressed": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "{md.sys.shape.corner-value.extra-small}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "inner-corner": {
+              "corner-size": {
+                "$value": "{md.sys.shape.corner-value.small}",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "56px",
+                "$type": "dimension"
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.full}",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "2px",
+              "$type": "dimension"
+            }
+          },
+          "small": {
+            "selected": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "50px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "pressed": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "{md.sys.shape.corner-value.extra-small}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "inner-corner": {
+              "corner-size": {
+                "$value": "{md.sys.shape.corner-value.small}",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "40px",
+                "$type": "dimension"
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.full}",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "2px",
+              "$type": "dimension"
+            }
+          },
+          "xsmall": {
+            "selected": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "50px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "pressed": {
+              "inner-corner": {
+                "corner-size": {
+                  "$value": "{md.sys.shape.corner-value.extra-small}",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "inner-corner": {
+              "corner-size": {
+                "$value": "{md.sys.shape.corner-value.small}",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "32px",
+                "$type": "dimension"
+              },
+              "shape": {
+                "$value": "{md.sys.shape.corner.full}",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "2px",
+              "$type": "dimension"
+            }
+          }
+        },
+        "standard": {
+          "xsmall": {
+            "pressed": {
+              "item": {
+                "width": {
+                  "motion": {
+                    "spring": {
+                      "dampening": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.damping}",
+                        "$type": "duration"
+                      },
+                      "stiffness": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
+                        "$type": "duration"
+                      }
+                    }
+                  },
+                  "multiplier": {
+                    "$value": "15px",
+                    "$type": "dimension"
+                  }
+                }
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "32px",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "18px",
+              "$type": "dimension"
+            }
+          },
+          "small": {
+            "pressed": {
+              "item": {
+                "width": {
+                  "motion": {
+                    "spring": {
+                      "dampening": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.damping}",
+                        "$type": "duration"
+                      },
+                      "stiffness": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
+                        "$type": "duration"
+                      }
+                    }
+                  },
+                  "multiplier": {
+                    "$value": "15px",
+                    "$type": "dimension"
+                  }
+                }
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "40px",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "12px",
+              "$type": "dimension"
+            }
+          },
+          "medium": {
+            "pressed": {
+              "item": {
+                "width": {
+                  "motion": {
+                    "spring": {
+                      "dampening": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.damping}",
+                        "$type": "duration"
+                      },
+                      "stiffness": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
+                        "$type": "duration"
+                      }
+                    }
+                  },
+                  "multiplier": {
+                    "$value": "15px",
+                    "$type": "dimension"
+                  }
+                }
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "56px",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "8px",
+              "$type": "dimension"
+            }
+          },
+          "large": {
+            "pressed": {
+              "item": {
+                "width": {
+                  "motion": {
+                    "spring": {
+                      "dampening": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.damping}",
+                        "$type": "duration"
+                      },
+                      "stiffness": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
+                        "$type": "duration"
+                      }
+                    }
+                  },
+                  "multiplier": {
+                    "$value": "15px",
+                    "$type": "dimension"
+                  }
+                }
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "96px",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "8px",
+              "$type": "dimension"
+            }
+          },
+          "xlarge": {
+            "pressed": {
+              "item": {
+                "width": {
+                  "motion": {
+                    "spring": {
+                      "dampening": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.damping}",
+                        "$type": "duration"
+                      },
+                      "stiffness": {
+                        "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
+                        "$type": "duration"
+                      }
+                    }
+                  },
+                  "multiplier": {
+                    "$value": "15px",
+                    "$type": "dimension"
+                  }
+                }
+              }
+            },
+            "container": {
+              "height": {
+                "$value": "136px",
+                "$type": "dimension"
+              }
+            },
+            "between-space": {
+              "$value": "8px",
+              "$type": "dimension"
+            }
+          }
+        }
+      }
+    }
+  }
+}

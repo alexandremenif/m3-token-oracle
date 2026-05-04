@@ -1,0 +1,16 @@
+{
+  "md": {
+    "comp": {
+      "divider": {
+        "color": {
+          "$value": "{md.sys.color.outline-variant}",
+          "$type": "color"
+        },
+        "thickness": {
+          "$value": "1px",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

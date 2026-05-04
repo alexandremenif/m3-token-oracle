@@ -1,0 +1,249 @@
+import * as fs from 'fs-extra';
+import * as path from 'path';
+
+const RAW_DATA_DIR = path.join(process.cwd(), 'data', 'raw');
+const OUTPUT_DIR = path.join(process.cwd(), 'data', 'tokens');
+
+/**
+ * M3 Modular Token Transformer (Strict Namespace Rule)
+ * Foundations: md.ref.*
+ * Themes: md.sys.*
+ * Components: md.comp.*
+ */
+
+function floatToHex(f: number): string {
+  return Math.round(f * 255).toString(16).padStart(2, '0').toUpperCase();
+}
+
+function colorToHex(color: any): string {
+  if (!color) return '#000000';
+  const hex = `${floatToHex(color.red || 0)}${floatToHex(color.green || 0)}${floatToHex(color.blue || 0)}`;
+  return `#${hex}`;
+}
+
+function resolveValue(value: any): any {
+  if (!value) return undefined;
+  if (value.tokenName) {
+    return `{${value.tokenName}}`;
+  }
+  if (value.color) {
+    return colorToHex(value.color);
+  }
+  if (value.length) {
+    return `${value.length.value}px`;
+  }
+  if (value.fontSize) {
+    return `${value.fontSize.value}px`;
+  }
+  if (value.lineHeight) {
+    return `${value.lineHeight.value}px`;
+  }
+  if (value.fontTracking) {
+    return `${value.fontTracking.value}px`;
+  }
+  if (value.elevation) {
+    return `${value.elevation.value}px`;
+  }
+  if (value.shape) {
+    const size = value.shape.defaultSize?.value ?? 0;
+    return `${size}px`;
+  }
+  if (value.fontWeight !== undefined) {
+    return value.fontWeight;
+  }
+  if (value.fontNames?.values?.length > 0) {
+    return value.fontNames.values[0];
+  }
+  if (value.opacity !== undefined) {
+    return value.opacity.value;
+  }
+  if (value.duration !== undefined) {
+    return `${value.duration.value}ms`;
+  }
+  if (value.numeric !== undefined) {
+    return value.numeric.value;
+  }
+  if (value.axisValue !== undefined) {
+    return value.axisValue.value;
+  }
+  if (value.type && typeof value.type === 'object') {
+    const typography: any = {};
+    if (value.type.fontNameTokenName) typography.fontFamily = `{${value.type.fontNameTokenName}}`;
+    if (value.type.fontWeightTokenName) typography.fontWeight = `{${value.type.fontWeightTokenName}}`;
+    if (value.type.fontSizeTokenName) typography.fontSize = `{${value.type.fontSizeTokenName}}`;
+    if (value.type.lineHeightTokenName) typography.lineHeight = `{${value.type.lineHeightTokenName}}`;
+    if (value.type.fontTrackingTokenName) typography.letterSpacing = `{${value.type.fontTrackingTokenName}}`;
+    if (Object.keys(typography).length > 0) return typography;
+  }
+  if (value.undefined) return undefined;
+  return value.value ?? value;
+}
+
+function mapType(rawType: string, resolvedValue: any): string {
+  if (rawType === 'TYPOGRAPHY' && typeof resolvedValue === 'object') return 'typography';
+  switch (rawType) {
+    case 'COLOR': return 'color';
+    case 'FONT_NAMES': return 'fontFamily';
+    case 'FONT_WEIGHT': return 'fontWeight';
+    case 'FONT_SIZE':
+    case 'LINE_HEIGHT':
+    case 'FONT_TRACKING':
+    case 'LENGTH':
+    case 'ELEVATION':
+    case 'SHAPE': return 'dimension';
+    case 'DURATION': return 'duration';
+    case 'OPACITY':
+    case 'NUMERIC':
+    case 'AXIS_VALUE': return 'number';
+    default: return 'other';
+  }
+}
+
+function nestToken(obj: any, tokenName: string, value: any, type: string) {
+  const parts = tokenName.split('.');
+  let current = obj;
+  for (let i = 0; i < parts.length; i++) {
+    const part = parts[i];
+    if (i === parts.length - 1) {
+      current[part] = { $value: value, $type: type };
+    } else {
+      if (!current[part]) current[part] = {};
+      current = current[part];
+    }
+  }
+}
+
+async function main() {
+  const files = (await fs.readdir(RAW_DATA_DIR)).filter(f => f.endsWith('.json'));
+
+  const globalTokens = new Map<string, any>();
+  const globalValues = new Map<string, any[]>();
+  const lightTagIds = new Set<string>();
+  const darkTagIds = new Set<string>();
+
+  console.log(`[Pass 1] Collecting global tokens from ${files.length} files...`);
+
+  for (const file of files) {
+    const data = await fs.readJson(path.join(RAW_DATA_DIR, file));
+    const system = data.system;
+    if (!system) continue;
+
+    // Collect tags
+    (system.tags || []).forEach((t: any) => {
+      if (t.tagName === 'light') lightTagIds.add(t.name);
+      if (t.tagName === 'dark') darkTagIds.add(t.name);
+    });
+
+    // Collect tokens
+    (system.tokens || []).forEach((t: any) => {
+      globalTokens.set(t.tokenName, t);
+    });
+
+    // Collect values
+    (system.values || []).forEach((v: any) => {
+      const tokenId = v.name.split('/values/')[0];
+      if (!globalValues.has(tokenId)) globalValues.set(tokenId, []);
+      globalValues.get(tokenId)!.push(v);
+    });
+  }
+
+  // Organize Foundations and Themes
+  const foundations: any = { palette: {}, typography: {}, dimensions: {}, shape: {}, elevation: {}, motion: {} };
+  const themeLight: any = {};
+  const themeDark: any = {};
+
+  console.log('[Processing] Organizing Foundations and Themes...');
+
+  for (const [tokenName, token] of globalTokens.entries()) {
+    const tokenValues = globalValues.get(token.name) || [];
+    if (tokenValues.length === 0) continue;
+
+    const findBestValue = (themeTagIds: Set<string>) => {
+      let val = tokenValues.find(v => v.contextTags?.some((tag: string) => themeTagIds.has(tag)));
+      if (!val) val = tokenValues.find(v => !v.contextTags || v.contextTags.length === 0);
+      if (!val) val = tokenValues[0];
+      return val;
+    };
+
+    const lightValueRaw = findBestValue(lightTagIds);
+    const darkValueRaw = findBestValue(darkTagIds);
+
+    const lightValue = resolveValue(lightValueRaw);
+    const darkValue = resolveValue(darkValueRaw);
+    const type = mapType(token.tokenValueType, lightValue);
+
+    if (tokenName.startsWith('md.ref.')) {
+      let target = foundations.palette; // Default
+      if (tokenName.includes('.palette.')) target = foundations.palette;
+      else if (tokenName.includes('.typeface.')) target = foundations.typography;
+      else if (token.tokenValueType === 'SHAPE') target = foundations.shape;
+      else if (token.tokenValueType === 'ELEVATION') target = foundations.elevation;
+      else if (token.tokenValueType === 'DURATION') target = foundations.motion;
+      else if (token.tokenValueType === 'LENGTH') target = foundations.dimensions;
+
+      nestToken(target, tokenName, lightValue, type);
+    } else if (tokenName.startsWith('md.sys.')) {
+      nestToken(themeLight, tokenName, lightValue, type);
+      nestToken(themeDark, tokenName, darkValue, type);
+    }
+  }
+
+  // Pass 2: Components
+  console.log('[Pass 2] Generating component files...');
+  await fs.ensureDir(path.join(OUTPUT_DIR, 'components'));
+  await fs.ensureDir(path.join(OUTPUT_DIR, 'foundations'));
+  await fs.ensureDir(path.join(OUTPUT_DIR, 'themes'));
+
+  // Clean up existing tokens
+  await fs.emptyDir(path.join(OUTPUT_DIR, 'components'));
+  await fs.emptyDir(path.join(OUTPUT_DIR, 'foundations'));
+  await fs.emptyDir(path.join(OUTPUT_DIR, 'themes'));
+
+  // Write Foundations
+  for (const [key, data] of Object.entries(foundations)) {
+    if (Object.keys(data as object).length > 0) {
+      await fs.writeJson(path.join(OUTPUT_DIR, 'foundations', `${key}.tokens.json`), data, { spaces: 2 });
+    }
+  }
+
+  // Write Themes
+  await fs.writeJson(path.join(OUTPUT_DIR, 'themes', 'light.tokens.json'), themeLight, { spaces: 2 });
+  await fs.writeJson(path.join(OUTPUT_DIR, 'themes', 'dark.tokens.json'), themeDark, { spaces: 2 });
+
+  for (const file of files) {
+    const data = await fs.readJson(path.join(RAW_DATA_DIR, file));
+    const system = data.system;
+    if (!system) continue;
+
+    const componentName = file.replace('.json', '');
+    const componentTokens: any = {};
+    let count = 0;
+
+    (system.tokens || []).forEach((t: any) => {
+      if (t.tokenName.startsWith('md.comp.')) {
+        const tokenValues = globalValues.get(t.name) || [];
+        if (tokenValues.length > 0) {
+          let valRaw = tokenValues.find(v => v.contextTags?.some((tag: string) => lightTagIds.has(tag)));
+          if (!valRaw) valRaw = tokenValues.find(v => !v.contextTags || v.contextTags.length === 0);
+          if (!valRaw) valRaw = tokenValues[0];
+
+          const val = resolveValue(valRaw);
+          const type = mapType(t.tokenValueType, val);
+          if (val !== undefined) {
+            nestToken(componentTokens, t.tokenName, val, type);
+            count++;
+          }
+        }
+      }
+    });
+
+    if (count > 0) {
+      await fs.writeJson(path.join(OUTPUT_DIR, 'components', `${componentName}.tokens.json`), componentTokens, { spaces: 2 });
+      console.log(`[Component] ${componentName} (${count} tokens)`);
+    }
+  }
+
+  console.log('[Done] Modular transformation complete.');
+}
+
+main().catch(console.error);

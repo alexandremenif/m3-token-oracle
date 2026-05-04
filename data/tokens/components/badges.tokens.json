@@ -1,0 +1,70 @@
+{
+  "md": {
+    "comp": {
+      "badge": {
+        "large": {
+          "label-text": {
+            "type": {
+              "$value": {
+                "fontFamily": "{md.comp.badge.large.label-text.font}",
+                "fontWeight": "{md.comp.badge.large.label-text.weight}",
+                "fontSize": "{md.comp.badge.large.label-text.size}",
+                "lineHeight": "{md.comp.badge.large.label-text.line-height}",
+                "letterSpacing": "{md.comp.badge.large.label-text.tracking}"
+              },
+              "$type": "typography"
+            },
+            "font": {
+              "$value": "{md.sys.typescale.label-small.font}",
+              "$type": "fontFamily"
+            },
+            "weight": {
+              "$value": "{md.sys.typescale.label-small.weight}",
+              "$type": "fontWeight"
+            },
+            "size": {
+              "$value": "{md.sys.typescale.label-small.size}",
+              "$type": "dimension"
+            },
+            "line-height": {
+              "$value": "{md.sys.typescale.label-small.line-height}",
+              "$type": "dimension"
+            },
+            "tracking": {
+              "$value": "{md.sys.typescale.label-small.tracking}",
+              "$type": "dimension"
+            },
+            "color": {
+              "$value": "{md.sys.color.on-error}",
+              "$type": "color"
+            }
+          },
+          "size": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "color": {
+            "$value": "{md.sys.color.error}",
+            "$type": "color"
+          }
+        },
+        "size": {
+          "$value": "6px",
+          "$type": "dimension"
+        },
+        "shape": {
+          "$value": "{md.sys.shape.corner.full}",
+          "$type": "dimension"
+        },
+        "color": {
+          "$value": "{md.sys.color.error}",
+          "$type": "color"
+        }
+      }
+    }
+  }
+}

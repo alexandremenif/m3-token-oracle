@@ -1,0 +1,478 @@
+{
+  "md": {
+    "comp": {
+      "checkbox": {
+        "unselected": {
+          "error": {
+            "focus": {
+              "outline": {
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                },
+                "width": {
+                  "$value": "2px",
+                  "$type": "dimension"
+                }
+              }
+            },
+            "outline": {
+              "color": {
+                "$value": "{md.sys.color.error}",
+                "$type": "color"
+              }
+            },
+            "pressed": {
+              "outline": {
+                "width": {
+                  "$value": "2px",
+                  "$type": "dimension"
+                },
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                }
+              }
+            },
+            "hover": {
+              "outline": {
+                "width": {
+                  "$value": "2px",
+                  "$type": "dimension"
+                },
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                }
+              }
+            }
+          },
+          "outline": {
+            "width": {
+              "$value": "2px",
+              "$type": "dimension"
+            },
+            "color": {
+              "$value": "{md.sys.color.on-surface-variant}",
+              "$type": "color"
+            }
+          },
+          "pressed": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "outline": {
+              "width": {
+                "$value": "2px",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.pressed.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            }
+          },
+          "focus": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "outline": {
+              "width": {
+                "$value": "2px",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.focus.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            }
+          },
+          "hover": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "outline": {
+              "width": {
+                "$value": "2px",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.hover.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            }
+          },
+          "icon": {
+            "color": {
+              "$value": "{md.sys.color.on-surface}",
+              "$type": "color"
+            }
+          },
+          "disabled": {
+            "outline": {
+              "width": {
+                "$value": "2px",
+                "$type": "dimension"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            }
+          }
+        },
+        "focus": {
+          "indicator": {
+            "outline": {
+              "offset": {
+                "$value": "{md.sys.state.focus-indicator.outer-offset}",
+                "$type": "dimension"
+              }
+            },
+            "thickness": {
+              "$value": "{md.sys.state.focus-indicator.thickness}",
+              "$type": "dimension"
+            },
+            "color": {
+              "$value": "{md.sys.color.secondary}",
+              "$type": "color"
+            }
+          }
+        },
+        "container": {
+          "width": {
+            "$value": "18px",
+            "$type": "dimension"
+          },
+          "height": {
+            "$value": "18px",
+            "$type": "dimension"
+          },
+          "shape": {
+            "$value": "2px",
+            "$type": "dimension"
+          },
+          "size": {
+            "$value": "18px",
+            "$type": "dimension"
+          }
+        },
+        "selected": {
+          "error": {
+            "container": {
+              "color": {
+                "$value": "{md.sys.color.error}",
+                "$type": "color"
+              }
+            },
+            "pressed": {
+              "outline": {
+                "width": {
+                  "$value": "undefinedpx",
+                  "$type": "dimension"
+                }
+              },
+              "icon": {
+                "color": {
+                  "$value": "{md.sys.color.on-error}",
+                  "$type": "color"
+                }
+              },
+              "container": {
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                }
+              }
+            },
+            "focus": {
+              "outline": {
+                "width": {
+                  "$value": "undefinedpx",
+                  "$type": "dimension"
+                }
+              },
+              "icon": {
+                "color": {
+                  "$value": "{md.sys.color.on-error}",
+                  "$type": "color"
+                }
+              },
+              "container": {
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                }
+              }
+            },
+            "hover": {
+              "outline": {
+                "width": {
+                  "$value": "undefinedpx",
+                  "$type": "dimension"
+                }
+              },
+              "icon": {
+                "color": {
+                  "$value": "{md.sys.color.on-error}",
+                  "$type": "color"
+                }
+              },
+              "container": {
+                "color": {
+                  "$value": "{md.sys.color.error}",
+                  "$type": "color"
+                }
+              }
+            },
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-error}",
+                "$type": "color"
+              }
+            }
+          },
+          "outline": {
+            "width": {
+              "$value": "undefinedpx",
+              "$type": "dimension"
+            }
+          },
+          "container": {
+            "color": {
+              "$value": "{md.sys.color.primary}",
+              "$type": "color"
+            }
+          },
+          "pressed": {
+            "outline": {
+              "width": {
+                "$value": "undefinedpx",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.pressed.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            },
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-primary}",
+                "$type": "color"
+              }
+            }
+          },
+          "focus": {
+            "outline": {
+              "width": {
+                "$value": "undefinedpx",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            },
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-primary}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.focus.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            }
+          },
+          "hover": {
+            "outline": {
+              "width": {
+                "$value": "undefinedpx",
+                "$type": "dimension"
+              }
+            },
+            "container": {
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            },
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.on-primary}",
+                "$type": "color"
+              }
+            },
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.hover.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            }
+          },
+          "disabled": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.surface}",
+                "$type": "color"
+              }
+            },
+            "container": {
+              "outline": {
+                "width": {
+                  "$value": "undefinedpx",
+                  "$type": "dimension"
+                }
+              },
+              "color": {
+                "$value": "{md.sys.color.on-surface}",
+                "$type": "color"
+              }
+            }
+          },
+          "icon": {
+            "color": {
+              "$value": "{md.sys.color.on-primary}",
+              "$type": "color"
+            }
+          }
+        },
+        "error": {
+          "focus": {
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.focus.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.error}",
+                "$type": "color"
+              }
+            }
+          },
+          "pressed": {
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.pressed.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.error}",
+                "$type": "color"
+              }
+            }
+          },
+          "hover": {
+            "state-layer": {
+              "opacity": {
+                "$value": "{md.sys.state.hover.state-layer-opacity}",
+                "$type": "number"
+              },
+              "color": {
+                "$value": "{md.sys.color.error}",
+                "$type": "color"
+              }
+            }
+          }
+        },
+        "disabled": {
+          "unselected": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            }
+          },
+          "selected": {
+            "icon": {
+              "color": {
+                "$value": "{md.sys.color.primary}",
+                "$type": "color"
+              }
+            }
+          }
+        },
+        "state-layer": {
+          "shape": {
+            "$value": "{md.sys.shape.corner.full}",
+            "$type": "dimension"
+          },
+          "size": {
+            "$value": "40px",
+            "$type": "dimension"
+          }
+        },
+        "icon": {
+          "size": {
+            "$value": "18px",
+            "$type": "dimension"
+          }
+        }
+      }
+    }
+  }
+}

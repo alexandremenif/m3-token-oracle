@@ -6,6 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "etl:extract": "tsx src/etl/crawler.ts",
+    "etl:transform": "tsx src/etl/transform.ts",
     "test:validate": "vitest run src/etl/validate.test.ts"
   },
   "keywords": [],
@@ -18,6 +19,7 @@
     "playwright": "^1.59.1"
   },
   "devDependencies": {
+    "@cobalt-ui/cli": "^1.12.0",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^25.6.0",
     "tsx": "^4.21.0",

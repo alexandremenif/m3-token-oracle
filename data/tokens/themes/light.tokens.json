@@ -1,0 +1,896 @@
+{
+  "md": {
+    "sys": {
+      "color": {
+        "on-surface": {
+          "$value": "{md.ref.palette.neutral0}",
+          "$type": "color"
+        },
+        "on-surface-variant": {
+          "$value": "{md.ref.palette.neutral-variant0}",
+          "$type": "color"
+        },
+        "surface": {
+          "$value": "{md.ref.palette.neutral100}",
+          "$type": "color"
+        },
+        "surface-container": {
+          "$value": "#F0F4F9",
+          "$type": "color"
+        },
+        "surface-tint": {
+          "$value": "#6991D6",
+          "$type": "color"
+        },
+        "primary": {
+          "$value": "{md.ref.palette.primary20}",
+          "$type": "color"
+        },
+        "surface-container-highest": {
+          "$value": "#DDE3EA",
+          "$type": "color"
+        },
+        "shadow": {
+          "$value": "{md.ref.palette.neutral0}",
+          "$type": "color"
+        },
+        "on-error": {
+          "$value": "{md.ref.palette.error100}",
+          "$type": "color"
+        },
+        "error": {
+          "$value": "{md.ref.palette.error20}",
+          "$type": "color"
+        },
+        "secondary": {
+          "$value": "{md.ref.palette.secondary20}",
+          "$type": "color"
+        },
+        "surface-container-low": {
+          "$value": "#F8FAFD",
+          "$type": "color"
+        },
+        "outline": {
+          "$value": "{md.ref.palette.neutral-variant20}",
+          "$type": "color"
+        },
+        "on-secondary-container": {
+          "$value": "{md.ref.palette.secondary100}",
+          "$type": "color"
+        },
+        "secondary-container": {
+          "$value": "{md.ref.palette.secondary30}",
+          "$type": "color"
+        },
+        "on-primary": {
+          "$value": "{md.ref.palette.primary100}",
+          "$type": "color"
+        },
+        "on-secondary": {
+          "$value": "{md.ref.palette.secondary100}",
+          "$type": "color"
+        },
+        "outline-variant": {
+          "$value": "{md.ref.palette.neutral-variant30}",
+          "$type": "color"
+        },
+        "inverse-surface": {
+          "$value": "{md.ref.palette.neutral20}",
+          "$type": "color"
+        },
+        "inverse-on-surface": {
+          "$value": "{md.ref.palette.neutral100}",
+          "$type": "color"
+        },
+        "surface-variant": {
+          "$value": "{md.ref.palette.neutral-variant90}",
+          "$type": "color"
+        },
+        "surface-container-high": {
+          "$value": "#E9EEF6",
+          "$type": "color"
+        },
+        "on-primary-container": {
+          "$value": "{md.ref.palette.primary100}",
+          "$type": "color"
+        },
+        "tertiary": {
+          "$value": "{md.ref.palette.tertiary20}",
+          "$type": "color"
+        },
+        "on-tertiary": {
+          "$value": "{md.ref.palette.tertiary100}",
+          "$type": "color"
+        },
+        "on-tertiary-container": {
+          "$value": "{md.ref.palette.tertiary100}",
+          "$type": "color"
+        },
+        "primary-container": {
+          "$value": "{md.ref.palette.primary30}",
+          "$type": "color"
+        },
+        "tertiary-container": {
+          "$value": "{md.ref.palette.tertiary30}",
+          "$type": "color"
+        },
+        "inverse-primary": {
+          "$value": "{md.ref.palette.primary80}",
+          "$type": "color"
+        },
+        "on-error-container": {
+          "$value": "{md.ref.palette.error100}",
+          "$type": "color"
+        }
+      },
+      "typescale": {
+        "headline-medium": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.headline-medium.font}",
+            "fontWeight": "{md.sys.typescale.headline-medium.weight}",
+            "fontSize": "{md.sys.typescale.headline-medium.size}",
+            "lineHeight": "{md.sys.typescale.headline-medium.line-height}",
+            "letterSpacing": "{md.sys.typescale.headline-medium.tracking}"
+          },
+          "$type": "typography",
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 28,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "headline-small": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.headline-small.font}",
+            "fontWeight": "{md.sys.typescale.headline-small.weight}",
+            "fontSize": "{md.sys.typescale.headline-small.size}",
+            "lineHeight": "{md.sys.typescale.headline-small.line-height}",
+            "letterSpacing": "{md.sys.typescale.headline-small.tracking}"
+          },
+          "$type": "typography",
+          "crsv": {
+            "$type": "number"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 24,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "title-large": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.title-large.font}",
+            "fontWeight": "{md.sys.typescale.title-large.weight}",
+            "fontSize": "{md.sys.typescale.title-large.size}",
+            "lineHeight": "{md.sys.typescale.title-large.line-height}",
+            "letterSpacing": "{md.sys.typescale.title-large.tracking}"
+          },
+          "$type": "typography",
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 22,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "body-large": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.body-large.font}",
+            "fontWeight": "{md.sys.typescale.body-large.weight}",
+            "fontSize": "{md.sys.typescale.body-large.size}",
+            "lineHeight": "{md.sys.typescale.body-large.line-height}",
+            "letterSpacing": "{md.sys.typescale.body-large.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "24px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 16,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "title-medium": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.title-medium.font}",
+            "fontWeight": "{md.sys.typescale.title-medium.weight}",
+            "fontSize": "{md.sys.typescale.title-medium.size}",
+            "lineHeight": "{md.sys.typescale.title-medium.line-height}",
+            "letterSpacing": "{md.sys.typescale.title-medium.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-medium}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "24px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 500,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 16,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "label-large": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.label-large.font}",
+            "fontWeight": "{md.sys.typescale.label-large.weight}",
+            "fontSize": "{md.sys.typescale.label-large.size}",
+            "lineHeight": "{md.sys.typescale.label-large.line-height}",
+            "letterSpacing": "{md.sys.typescale.label-large.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-medium}",
+            "$type": "fontWeight",
+            "prominent": {
+              "$value": "{md.ref.typeface.weight-bold}",
+              "$type": "fontWeight"
+            }
+          },
+          "size": {
+            "$value": "14px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "20px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 500,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 14,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          }
+        },
+        "label-large-fill": {
+          "$type": "number"
+        },
+        "label-medium": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.label-medium.font}",
+            "fontWeight": "{md.sys.typescale.label-medium.weight}",
+            "fontSize": "{md.sys.typescale.label-medium.size}",
+            "lineHeight": "{md.sys.typescale.label-medium.line-height}",
+            "letterSpacing": "{md.sys.typescale.label-medium.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-medium}",
+            "$type": "fontWeight",
+            "prominent": {
+              "$value": "{md.ref.typeface.weight-bold}",
+              "$type": "fontWeight"
+            }
+          },
+          "size": {
+            "$value": "12px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "0.1px",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 500,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 12,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "display-small": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.display-small.font}",
+            "fontWeight": "{md.sys.typescale.display-small.weight}",
+            "fontSize": "{md.sys.typescale.display-small.size}",
+            "lineHeight": "{md.sys.typescale.display-small.line-height}",
+            "letterSpacing": "{md.sys.typescale.display-small.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.brand}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "36px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "44px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 36,
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "label-small": {
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-medium}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "11px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "0.1px",
+            "$type": "dimension"
+          }
+        },
+        "headline-large": {
+          "$value": {
+            "fontFamily": "{md.sys.typescale.headline-large.font}",
+            "fontWeight": "{md.sys.typescale.headline-large.weight}",
+            "fontSize": "{md.sys.typescale.headline-large.size}",
+            "lineHeight": "{md.sys.typescale.headline-large.line-height}",
+            "letterSpacing": "{md.sys.typescale.headline-large.tracking}"
+          },
+          "$type": "typography",
+          "font": {
+            "$value": "{md.ref.typeface.brand}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "32px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "40px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          },
+          "wdth": {
+            "$value": 100,
+            "$type": "number"
+          },
+          "wght": {
+            "$value": 400,
+            "$type": "number"
+          },
+          "slnt": {
+            "$type": "number"
+          },
+          "opsz": {
+            "$value": 32,
+            "$type": "number"
+          },
+          "grad": {
+            "$type": "number"
+          },
+          "rond": {
+            "$type": "number"
+          },
+          "crsv": {
+            "$type": "number"
+          },
+          "hexp": {
+            "$type": "number"
+          },
+          "fill": {
+            "$type": "number"
+          }
+        },
+        "title-small": {
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-medium}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "14px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "20px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          }
+        },
+        "body-medium": {
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "14px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "20px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          }
+        },
+        "body-small": {
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "tracking": {
+            "$value": "0.1px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "size": {
+            "$value": "12px",
+            "$type": "dimension"
+          },
+          "font": {
+            "$value": "{md.ref.typeface.plain}",
+            "$type": "fontFamily"
+          }
+        },
+        "display-large": {
+          "font": {
+            "$value": "{md.ref.typeface.brand}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "57px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "64px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          }
+        },
+        "display-medium": {
+          "font": {
+            "$value": "{md.ref.typeface.brand}",
+            "$type": "fontFamily"
+          },
+          "weight": {
+            "$value": "{md.ref.typeface.weight-regular}",
+            "$type": "fontWeight"
+          },
+          "size": {
+            "$value": "45px",
+            "$type": "dimension"
+          },
+          "line-height": {
+            "$value": "52px",
+            "$type": "dimension"
+          },
+          "tracking": {
+            "$value": "undefinedpx",
+            "$type": "dimension"
+          }
+        }
+      },
+      "elevation": {
+        "level0": {
+          "$value": "undefinedpx",
+          "$type": "dimension"
+        },
+        "level2": {
+          "$value": "3px",
+          "$type": "dimension"
+        },
+        "level1": {
+          "$value": "1px",
+          "$type": "dimension"
+        },
+        "level3": {
+          "$value": "6px",
+          "$type": "dimension"
+        },
+        "level4": {
+          "$value": "8px",
+          "$type": "dimension"
+        }
+      },
+      "shape": {
+        "corner": {
+          "none": {
+            "$value": "0px",
+            "$type": "dimension"
+          },
+          "full": {
+            "$value": "0px",
+            "$type": "dimension"
+          },
+          "extra-large": {
+            "$value": "28px",
+            "$type": "dimension"
+          },
+          "small": {
+            "$value": "8px",
+            "$type": "dimension"
+          },
+          "medium": {
+            "$value": "12px",
+            "$type": "dimension"
+          },
+          "large": {
+            "$value": "16px",
+            "$type": "dimension",
+            "top": {
+              "$value": "0px",
+              "$type": "dimension"
+            },
+            "end": {
+              "$value": "0px",
+              "$type": "dimension"
+            },
+            "start": {
+              "$value": "0px",
+              "$type": "dimension"
+            }
+          },
+          "large-increased": {
+            "$value": "20px",
+            "$type": "dimension"
+          },
+          "extra-small": {
+            "$value": "4px",
+            "$type": "dimension",
+            "top": {
+              "$value": "0px",
+              "$type": "dimension"
+            }
+          }
+        },
+        "corner-value": {
+          "large": {
+            "$value": "16px",
+            "$type": "dimension"
+          },
+          "large-increased": {
+            "$value": "20px",
+            "$type": "dimension"
+          },
+          "medium": {
+            "$value": "12px",
+            "$type": "dimension"
+          },
+          "extra-small": {
+            "$value": "4px",
+            "$type": "dimension"
+          },
+          "small": {
+            "$value": "8px",
+            "$type": "dimension"
+          }
+        }
+      },
+      "state": {
+        "focus-indicator": {
+          "outer-offset": {
+            "$value": "2px",
+            "$type": "dimension"
+          },
+          "thickness": {
+            "$value": "3px",
+            "$type": "dimension"
+          },
+          "inner-offset": {
+            "$value": "-3px",
+            "$type": "dimension"
+          }
+        },
+        "pressed": {
+          "state-layer-opacity": {
+            "$type": "number"
+          }
+        },
+        "focus": {
+          "state-layer-opacity": {
+            "$type": "number"
+          }
+        },
+        "hover": {
+          "state-layer-opacity": {
+            "$type": "number"
+          }
+        },
+        "dragged": {
+          "state-layer-opacity": {
+            "$type": "number"
+          }
+        }
+      },
+      "motion": {
+        "spring": {
+          "fast": {
+            "spatial": {
+              "damping": {
+                "$type": "number"
+              },
+              "stiffness": {
+                "$type": "number"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
