@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Google Material 3 Internal Token Registry",
+  "description": "Schema for the proprietary JSON format used by Google's Material 3 token documentation.",
+  "type": "object",
+  "required": ["system"],
+  "properties": {
+    "system": {
+      "type": "object",
+      "required": ["displayName", "tokens", "values", "tags"],
+      "properties": {
+        "name": { "type": "string" },
+        "displayName": { "type": "string", "const": "Google Material 3" },
+        "dsdbVersion": { "type": "string" },
+        "tokenNamePrefix": { "type": "string", "const": "md" },
+        "_isResolved": { "type": "boolean" },
+        "revisionId": { "type": "string" },
+        "state": { "type": "string" },
+        "tokens": {
+          "type": "array",
+          "description": "Definition of the token keys",
+          "items": {
+            "type": "object",
+            "required": ["name", "tokenName", "tokenValueType"],
+            "properties": {
+              "name": { "type": "string" },
+              "tokenName": { "type": "string" },
+              "tokenValueType": {
+                "type": "string",
+                "enum": [
+                  "COLOR", "TYPOGRAPHY", "FONT_NAMES", "FONT_WEIGHT", 
+                  "FONT_SIZE", "LINE_HEIGHT", "FONT_TRACKING", 
+                  "LENGTH", "ELEVATION", "SHAPE", "AXIS_VALUE", 
+                  "OPACITY", "DURATION", "NUMERIC"
+                ]
+              }
+            }
+          }
+        },
+        "values": {
+          "type": "array",
+          "description": "The values or aliases assigned to tokens",
+          "items": {
+            "type": "object",
+            "required": ["name", "state"],
+            "properties": {
+              "name": { "type": "string" },
+              "tokenName": { "type": "string" },
+              "state": { "type": "string" }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "description": "Context tags (Dark, Light, etc.)",
+          "items": {
+            "type": "object",
+            "required": ["name", "tagName", "displayName"],
+            "properties": {
+              "name": { "type": "string" },
+              "tagName": { "type": "string" },
+              "displayName": { "type": "string" }
+            }
+          }
+        },
+        "contextTagGroups": {
+          "type": "array",
+          "description": "Groups for context tags",
+          "items": {
+            "type": "object",
+            "required": ["name", "contextTagGroupName", "displayName"],
+            "properties": {
+              "name": { "type": "string" },
+              "contextTagGroupName": { "type": "string" },
+              "displayName": { "type": "string" }
+            }
+          }
+        },
+        "contextualReferenceTrees": {
+          "type": "object",
+          "patternProperties": {
+            "^designSystems/.*": {
+              "type": "object",
+              "properties": {
+                "contextualReferenceTree": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "contextTags": {
+                        "type": "array",
+                        "items": { "type": "string" }
+                      },
+                      "referenceTree": { "type": "object" },
+                      "resolvedValue": { "type": "object" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
