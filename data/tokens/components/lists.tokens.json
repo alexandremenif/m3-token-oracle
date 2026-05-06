@@ -2,14 +2,17 @@
   "md": {
     "comp": {
       "list": {
+        "$description": "Common baseline and expressive list tokens. ",
         "expand": {
+          "$description": "For list items that can expand and collapse.",
           "expanded": {
             "list-item": {
               "segmented": {
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List expand expanded list item segmented container color"
                   }
                 }
               },
@@ -17,20 +20,23 @@
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.surface-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List expand expanded list item trailing icon container color"
                   }
                 },
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List expand expanded list item trailing icon icon color"
                   }
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List expand expanded list item container color"
                 }
               }
             }
@@ -41,13 +47,15 @@
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List expand collapsed list item trailing icon container color"
                   }
                 },
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List expand collapsed list item trailing icon icon color"
                   }
                 }
               }
@@ -56,82 +64,97 @@
           "trailing-icon": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List expand trailing icon shape"
             }
           },
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List expand container shape"
             }
           }
         },
         "reorder": {
+          "$description": "For reordering a list item using a drag handle or accessible alternative. Only use for Expressive lists. For baseline lists, use `md.comp.list.list-item.dragged` tokens.",
           "list-item": {
             "overline": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item overline color"
               }
             },
             "drop-zone": {
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item drop zone color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item trailing icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item state layer color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item leading icon color"
               }
             },
             "trailing-supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item trailing supporting text color"
               }
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List reorder list item shadow color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List reorder list item shape"
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item supporting text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item label text color"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reorder list item container color"
               }
             }
           }
@@ -139,40 +162,47 @@
         "list-item": {
           "selected": {
             "dragged": {
+              "$description": "The dragged state of baseline lists. Use \"reorder\" tokens for the dragged state of expressive lists.",
               "container": {
                 "expressive": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List list item container selected dragged expressive shape"
                   }
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected dragged leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected dragged trailing icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected dragged state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "List list item selected dragged state layer opacity"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected dragged label text color"
                 }
               }
             },
@@ -181,36 +211,42 @@
                 "expressive": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List list item container selected pressed expressive shape"
                   }
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected pressed leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected pressed trailing icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected pressed label text color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "List list item selected pressed state layer opacity"
                 }
               }
             },
@@ -219,7 +255,8 @@
                 "expressive": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List list item container selected focsued expressive shape"
                   }
                 }
               }
@@ -229,7 +266,8 @@
                 "expressive": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List list item container selected hovered expressive shape"
                   }
                 }
               }
@@ -239,54 +277,63 @@
                 "expressive": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List list item container selected disabled expressive shape"
                   }
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled container color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled leading icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled state layer color"
                 }
               },
               "overline": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled overline color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected disabled label text color"
                 }
               }
             },
@@ -294,45 +341,53 @@
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container selected expressive shape"
                 }
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item selected container shape"
               },
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected container color"
               }
             },
             "focus": {
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected focus trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected focus leading icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected focus label text color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected focus state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "List list item selected focus state layer opacity"
                 }
               }
             },
@@ -340,87 +395,102 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected hover leading icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected hover label text color"
                 }
               },
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "List list item selected hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected hover state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item selected hover trailing icon color"
                 }
               }
             },
             "overline": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected overline color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected supporting text color"
               }
             },
             "trailing-supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected trailing supporting text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item selected label text color"
               }
             }
           },
           "dragged": {
+            "$description": "The dragged state of baseline lists. Use \"reorder\" tokens for the dragged state of expressive lists.",
             "container": {
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container dragged expressive shape"
                 }
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item dragged container color"
               }
             },
             "trailing-icon": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item dragged trailing icon color"
                 }
               }
             },
@@ -428,57 +498,67 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item dragged leading icon color"
                 }
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "List list item dragged state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item dragged state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item dragged label text color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "container": {
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container pressed expressive shape"
                 }
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "List list item pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item pressed state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item pressed label text color"
               }
             },
             "leading-icon": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item pressed leading icon color"
                 }
               }
             },
@@ -486,7 +566,8 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item pressed trailing icon color"
                 }
               }
             }
@@ -496,7 +577,8 @@
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container focused expressive shape"
                 }
               }
             }
@@ -506,115 +588,136 @@
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container hovered expressive shape"
                 }
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "expressive": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.extra-small}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List list item container disabled expressive shape"
                 }
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled trailing icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled supporting text color"
               }
             },
             "overline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled overline color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled leading icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled label text color"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item disabled state layer color"
               }
             }
           },
           "leading-avatar": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading avatar shape"
             },
             "size": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading avatar size"
             },
             "color": {
               "$value": "{md.sys.color.primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item leading avatar color"
             }
           },
           "leading-image": {
             "expressive": {
               "shape": {
                 "$value": "{md.sys.shape.corner.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item leading image expressive shape"
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading image shape"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading image height"
             },
             "width": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading image width"
             }
           },
           "leading-video": {
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading video shape"
             },
             "width": {
               "$value": "100px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading video width"
             }
           },
           "trailing-icon": {
             "expressive": {
               "size": {
                 "$value": "20px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item trailing icon expressive size"
               }
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item trailing icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item trailing icon color"
             }
           },
           "leading-avatar-label": {
@@ -626,61 +729,74 @@
                 "lineHeight": "{md.comp.list.list-item.leading-avatar-label.line-height}",
                 "letterSpacing": "{md.comp.list.list-item.leading-avatar-label.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "List list item leading avatar label type"
             },
             "font": {
               "$value": "{md.sys.typescale.title-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "List list item leading avatar label font"
             },
             "weight": {
               "$value": "{md.sys.typescale.title-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "List list item leading avatar label weight"
             },
             "size": {
               "$value": "{md.sys.typescale.title-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading avatar label size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading avatar label line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading avatar label tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item leading avatar label color"
             }
           },
           "two-line": {
             "container": {
               "height": {
                 "$value": "72px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Two lines list item container height"
               }
             }
           },
           "label-text": {
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "List list item label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item label text size"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item label text tracking"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item label text line height"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "List list item label text font"
             },
             "type": {
               "$value": {
@@ -690,33 +806,40 @@
                 "lineHeight": "{md.comp.list.list-item.label-text.line-height}",
                 "letterSpacing": "{md.comp.list.list-item.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "List list item label text type"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item label text color"
             }
           },
           "trailing-supporting-text": {
             "weight": {
               "$value": "{md.sys.typescale.label-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "List list item trailing supporting text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item trailing supporting text tracking"
             },
             "size": {
               "$value": "{md.sys.typescale.label-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item trailing supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item trailing supporting text line height"
             },
             "font": {
               "$value": "{md.sys.typescale.label-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "List list item trailing supporting text font"
             },
             "type": {
               "$value": {
@@ -726,11 +849,13 @@
                 "lineHeight": "{md.comp.list.list-item.trailing-supporting-text.line-height}",
                 "letterSpacing": "{md.comp.list.list-item.trailing-supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "List list item trailing supporting text type"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item trailing supporting text color"
             }
           },
           "supporting-text": {
@@ -742,37 +867,45 @@
                 "lineHeight": "{md.comp.list.list-item.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.list.list-item.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "List list item supporting text type"
             },
             "font": {
               "$value": "{md.sys.typescale.body-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "List list item supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "List list item supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item supporting text color"
             }
           },
           "overline": {
             "tracking": {
               "$value": "{md.sys.typescale.label-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item overline tracking"
             },
             "type": {
               "$value": {
@@ -782,38 +915,46 @@
                 "lineHeight": "{md.comp.list.list-item.overline.line-height}",
                 "letterSpacing": "{md.comp.list.list-item.overline.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "List list item overline type"
             },
             "font": {
               "$value": "{md.sys.typescale.label-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "List list item overline font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "List list item overline weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item overline size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item overline line height"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item overline color"
             }
           },
           "small": {
             "leading-video": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item small leading video height"
               },
               "width": {
                 "$value": "100px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item small leading video width"
               }
             }
           },
@@ -821,35 +962,41 @@
             "leading-video": {
               "width": {
                 "$value": "114px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item large leading video width"
               },
               "height": {
                 "$value": "64px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item large leading video height"
               }
             }
           },
           "leading-icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item leading icon size"
             },
             "expressive": {
               "size": {
                 "$value": "20px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item leading icon expressive size"
               }
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item leading icon color"
             }
           },
           "three-line": {
             "container": {
               "height": {
                 "$value": "88px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Three lines list item container height"
               }
             }
           },
@@ -857,7 +1004,8 @@
             "container": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "One line list item container height"
               }
             }
           },
@@ -865,50 +1013,62 @@
             "expressive": {
               "shape": {
                 "$value": "{md.sys.shape.corner.extra-small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item container expressive shape"
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item container elevation"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item container height",
+              "$deprecated": "Removing single height value in favor of distinct height values for 1, 2, or 3 line list items."
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item container color"
             }
           },
           "between-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item between space"
           },
           "bottom-space": {
             "$value": "10px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item bottom space"
           },
           "top-space": {
             "$value": "10px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item top space"
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item focus label text color"
               }
             },
             "trailing-icon": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item focus trailing icon color"
                 }
               }
             },
@@ -916,43 +1076,51 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item focus leading icon color"
                 }
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "List list item focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "List list item hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item hover state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item hover label text color"
               }
             },
             "leading-icon": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item hover leading icon color"
                 }
               }
             },
@@ -960,7 +1128,8 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List list item hover trailing icon color"
                 }
               }
             }
@@ -969,53 +1138,62 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item segmented container color"
               }
             }
           },
           "trailing-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item trailing space"
           },
           "leading-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item leading space"
           },
           "unselected": {
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List list item unselected trailing icon color"
               }
             }
           }
         },
         "reveal": {
+          "$description": "For list items that can be swiped or tapped to reveal more actions as buttons. Only use for expressive lists.",
           "list-item": {
             "icon-button": {
               "action": {
                 "container": {
                   "shape": {
                     "$value": "{md.sys.shape.corner.large}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "List reveal list item icon button action container shape"
                   }
                 }
               },
               "container": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List reveal list item icon button container shape"
                 },
                 "color": {
                   "$value": "{md.sys.color.secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List reveal list item icon button container color"
                 }
               },
               "pressed": {
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-secondary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List reveal list item icon button pressed icon color"
                   }
                 }
               },
@@ -1023,7 +1201,8 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-secondary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List reveal list item icon button focused icon color"
                   }
                 }
               },
@@ -1031,14 +1210,16 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-secondary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List reveal list item icon button hovered icon color"
                   }
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "List reveal list item icon button icon color"
                 }
               }
             },
@@ -1046,18 +1227,21 @@
               "container": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "List reveal list item segmented container shape"
                 }
               }
             },
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List reveal list item container shape"
               },
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "List reveal list item container color"
               }
             },
             "action": {
@@ -1066,7 +1250,8 @@
                   "state-layer": {
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "List reveal list item action icon button pressed icon color"
                     }
                   }
                 },
@@ -1074,7 +1259,8 @@
                   "state-layer": {
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "List reveal list item action icon button focused icon color"
                     }
                   }
                 },
@@ -1082,20 +1268,23 @@
                   "state-layer": {
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "List reveal list item action icon button hovered icon color"
                     }
                   }
                 },
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List reveal list item action icon button icon color"
                   }
                 },
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "List reveal list item action icon button container color"
                   }
                 }
               }
@@ -1105,56 +1294,69 @@
         "container": {
           "shape": {
             "$value": "{md.sys.shape.corner.large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List container shape"
           }
         },
         "segmented": {
           "gap": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List segment gap"
           }
         },
         "divider": {
           "bottom-space": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item divider bottom space"
           },
           "top-space": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item divider top space"
           },
           "trailing-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item divider trailing space"
           },
           "leading-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item divider leading space"
           },
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "List list item divider color",
+            "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.color as a replacement"
           },
           "height": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "List list item divider height",
+            "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.thickness as a replacement"
           }
         },
         "focus": {
           "indicator": {
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "List list item focus indicator thickness"
             },
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "List list item focus indicator offset"
               }
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "List list item focus indicator color"
             }
           }
         },
@@ -1166,7 +1368,9 @@
                   "container": {
                     "height": {
                       "$value": "72px",
-                      "$type": "dimension"
+                      "$type": "dimension",
+                      "$description": "Two lines list item container height",
+                      "$deprecated": "Typo in token name. Please use `md.comp.list.md.comp.list.list-item.two-line.container.height`."
                     }
                   }
                 },
@@ -1174,7 +1378,9 @@
                   "container": {
                     "height": {
                       "$value": "88px",
-                      "$type": "dimension"
+                      "$type": "dimension",
+                      "$description": "Three lines list item container height",
+                      "$deprecated": "Typo in token name. Please use `md.comp.list.list-item.three-line.container.height`."
                     }
                   }
                 },
@@ -1182,7 +1388,9 @@
                   "container": {
                     "height": {
                       "$value": "56px",
-                      "$type": "dimension"
+                      "$type": "dimension",
+                      "$description": "One line list item container height",
+                      "$deprecated": "Typo in token name. Please use `md.comp.list.list-item.one-line.container.height `."
                     }
                   }
                 }

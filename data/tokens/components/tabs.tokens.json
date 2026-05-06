@@ -2,125 +2,163 @@
   "md": {
     "comp": {
       "secondary-navigation-tab": {
+        "$description": "For secondary tabs.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Secondary navigation tab focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Secondary navigation tab focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab focus indicator color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab focus label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Secondary navigation tab focus state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab focus state layer color"
             }
           }
         },
         "divider": {
+          "$description": "Divider",
           "height": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab divider height",
+            "$deprecated": "Please use standalone divider component tokens instead"
           },
           "color": {
             "$value": "{md.sys.color.surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Secondary navigation tab divider color",
+            "$deprecated": "Please use standalone divider component tokens instead"
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "height": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab active indicator height"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Secondary navigation tab active indicator color"
           }
         },
         "with-icon": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Secondary navigation tab with icon pressed icon color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Secondary navigation tab with icon focus icon color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Secondary navigation tab with icon hover icon color"
               }
             }
           },
           "inactive": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Secondary navigation tab with icon inactive icon color"
               }
             }
           },
           "active": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Secondary navigation tab with icon active icon color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Secondary navigation tab with icon icon size"
             }
           }
         },
         "inactive": {
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab inactive label text color"
             }
           }
         },
         "active": {
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab active label text color"
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.secondary-navigation-tab.label-text.font}",
@@ -129,183 +167,239 @@
               "lineHeight": "{md.comp.secondary-navigation-tab.label-text.line-height}",
               "letterSpacing": "{md.comp.secondary-navigation-tab.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style"
           },
           "font": {
             "$value": "{md.sys.typescale.title-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Secondary navigation tab label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.title-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Secondary navigation tab label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.title-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.title-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.title-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab label text tracking"
           }
         },
         "hover": {
+          "$description": "Hovered",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab hover label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Secondary navigation tab hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab hover state layer color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Secondary navigation tab container shadow color"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab container elevation"
           },
           "height": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab container height"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Secondary navigation tab container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Secondary navigation tab container color"
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab pressed label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Secondary navigation tab pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Secondary navigation tab pressed state layer color"
             }
           }
         }
       },
       "primary-navigation-tab": {
+        "$description": "For primary tabs.",
         "focus": {
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Primary navigation tab focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Primary navigation tab focus indicator color"
             }
           }
         },
         "divider": {
+          "$description": "Divider",
           "height": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab divider height",
+            "$deprecated": "Use standalone divider component instead of nested tokens."
           },
           "color": {
             "$value": "{md.sys.color.surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Primary navigation tab divider color",
+            "$deprecated": "Use standalone divider component instead of nested tokens."
           }
         },
         "with-label-text": {
           "inactive": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab with label text inactive color"
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text inactive focus color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text inactive hover color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text inactive pressed color"
                 }
               }
             }
           },
           "active": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab with label text active color"
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text active focus color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text active hover color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with label text active pressed color"
                 }
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.primary-navigation-tab.with-label-text.label-text.font}",
@@ -314,215 +408,280 @@
                 "lineHeight": "{md.comp.primary-navigation-tab.with-label-text.label-text.line-height}",
                 "letterSpacing": "{md.comp.primary-navigation-tab.with-label-text.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.title-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Primary navigation tab with label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.title-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Primary navigation tab with label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.title-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab with label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab with label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab with label text tracking"
             }
           }
         },
         "with-icon": {
           "inactive": {
             "focus": {
+              "$description": "Focused",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon inactive focus color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon inactive hover icon color"
                 }
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab with icon inactive color"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon inactive pressed color"
                 }
               }
             }
           },
           "active": {
             "focus": {
+              "$description": "Focused",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon active focus color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon active hover icon color"
                 }
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab with icon active color"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Primary navigation tab with icon active pressed color"
                 }
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab with icon size"
             }
           }
         },
         "inactive": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab inactive focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab inactive focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab inactive hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab inactive hover state layer color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab inactive pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab inactive pressed state layer color"
               }
             }
           }
         },
         "active": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab active focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab active focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab active hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab active hover state layer color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Primary navigation tab active pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Primary navigation tab active pressed state layer color"
               }
             }
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "shape": {
             "$value": "3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab active indicator shape"
           },
           "height": {
             "$value": "3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab active indicator height"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Primary navigation tab active indicator color"
           }
         },
         "container": {
+          "$description": "Container",
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab container elevation"
           },
           "height": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab container height"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Primary navigation tab container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Primary navigation tab container color"
           }
         },
         "with-icon-and-label-text": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Primary navigation tab with icon and label text container height"
             }
           }
         }

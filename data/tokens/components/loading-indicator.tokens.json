@@ -2,45 +2,55 @@
   "md": {
     "comp": {
       "loading-indicator": {
+        "$description": "For loading indicators.",
         "active-indicator": {
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Loading indicator active indicator color"
           },
           "size": {
             "$value": "38px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Loading indicator container width"
           }
         },
         "container": {
           "height": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Loading indicator container height"
           },
           "width": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Loading indicator active indicator size"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Loading indicator container shape"
           },
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Loading indicator container color",
+            "$deprecated": "Deprecated in favor of a distinct variant which uses a different color mapping with, and without container. "
           }
         },
         "contained": {
           "container": {
             "color": {
               "$value": "{md.sys.color.primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Loading indicator contained container color"
             }
           },
           "active-indicator": {
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Loading indicator contained active indicator color"
             }
           }
         }

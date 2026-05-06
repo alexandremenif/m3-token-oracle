@@ -4,23 +4,28 @@
       "typeface": {
         "brand": {
           "$value": "Google Sans",
-          "$type": "fontFamily"
+          "$type": "fontFamily",
+          "$description": "Brand typeface"
         },
         "weight-regular": {
           "$value": 400,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$description": "Regular weight"
         },
         "weight-medium": {
           "$value": 500,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$description": "Medium weight"
         },
         "plain": {
           "$value": "Google Sans Text",
-          "$type": "fontFamily"
+          "$type": "fontFamily",
+          "$description": "Plain typeface"
         },
         "weight-bold": {
           "$value": 700,
-          "$type": "fontWeight"
+          "$type": "fontWeight",
+          "$description": "Bold weight"
         }
       }
     }

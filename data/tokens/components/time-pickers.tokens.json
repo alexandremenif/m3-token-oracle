@@ -2,176 +2,232 @@
   "md": {
     "comp": {
       "time-input": {
+        "$description": "For input time pickers.",
         "focus": {
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time input focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input focus indicator color"
             }
           }
         },
         "surface-tint-layer": {
           "color": {
             "$value": "{md.sys.color.surface-tint}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time input surface tint layer color",
+            "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
           }
         },
         "period-selector": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "72px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector container height"
             },
             "width": {
               "$value": "52px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector container shape"
             }
           },
           "unselected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector unselected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input period selector unselected label text color"
               }
             }
           },
           "selected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time input period selector selected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input period selector selected label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input period selector selected container color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time input period selector pressed state layer opacity"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time input period selector focus state layer opacity"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time input period selector hover state layer opacity"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-input.period-selector.label-text.font}",
@@ -180,102 +236,129 @@
                 "lineHeight": "{md.comp.time-input.period-selector.label-text.line-height}",
                 "letterSpacing": "{md.comp.time-input.period-selector.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style"
             },
             "font": {
               "$value": "{md.sys.typescale.title-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time input period selector label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.title-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time input period selector label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.title-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector label text tracking"
             }
           },
           "outline": {
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input period selector outline width"
             },
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input period selector outline color"
             }
           }
         },
         "time-input-field": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "72px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field container height"
             },
             "width": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input time input field container color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input time input field focus label text color"
               }
             },
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time input time input field focus outline width"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input time input field focus outline color"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input time input field focus container color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input time input field hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time input time input field hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time input time input field hover state layer color"
               }
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-input.time-input-field.supporting-text.font}",
@@ -284,34 +367,42 @@
                 "lineHeight": "{md.comp.time-input.time-input-field.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.time-input.time-input-field.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time input time input field supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time input time input field supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input time input field supporting text color"
             }
           },
           "separator": {
+            "$description": "Separator",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-input.time-input-field.separator.font}",
@@ -320,34 +411,42 @@
                 "lineHeight": "{md.comp.time-input.time-input-field.separator.line-height}",
                 "letterSpacing": "{md.comp.time-input.time-input-field.separator.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style"
             },
             "font": {
               "$value": "{md.sys.typescale.display-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time input time input field separator font"
             },
             "weight": {
               "$value": "{md.sys.typescale.display-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time input time input field separator weight"
             },
             "size": {
               "$value": "{md.sys.typescale.display-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field separator size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.display-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field separator line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.display-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field separator tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input time input field separator color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-input.time-input-field.label-text.font}",
@@ -356,35 +455,43 @@
                 "lineHeight": "{md.comp.time-input.time-input-field.label-text.line-height}",
                 "letterSpacing": "{md.comp.time-input.time-input-field.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Time input time input field label text type"
             },
             "font": {
               "$value": "{md.sys.typescale.display-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time input time input field label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.display-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time input time input field label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.display-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.display-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.display-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time input time input field label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time input time input field label text color"
             }
           }
         },
         "headline": {
+          "$description": "Headline",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.time-input.headline.font}",
@@ -393,125 +500,159 @@
               "lineHeight": "{md.comp.time-input.headline.line-height}",
               "letterSpacing": "{md.comp.time-input.headline.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Time input headline type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Time input headline font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Time input headline weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time input headline size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time input headline line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time input headline tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time input headline color"
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.extra-large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time input container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time input container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-high}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time input container color"
           }
         }
       },
       "time-picker": {
+        "$description": "For dial time pickers.",
         "surface-tint-layer": {
           "color": {
             "$value": "{md.sys.color.surface-tint}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time picker surface tint layer color",
+            "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
           }
         },
         "clock-dial": {
           "color": {
             "$value": "{md.sys.color.surface-container-highest}",
             "$type": "color",
+            "$description": "Time picker clock dial color",
             "ignore": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time picker clock dial color ignore",
+              "$deprecated": "Deprecating token due to typo in name. Please use md.comp.time-picker.clock-dial.color instead\""
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
             "$type": "dimension",
+            "$description": "Time picker clock dial shape",
             "ignore": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker clock dial shape ignore",
+              "$deprecated": "Deprecating token due to typo in name. Please use md.comp.time-picker.clock-dial.shape instead"
             }
           },
           "selector": {
             "track": {
               "container": {
+                "$description": "Container",
                 "width": {
                   "$value": "2px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Time picker clock dial selector track container width"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker clock dial selector track container color"
                 }
               }
             },
             "center": {
               "container": {
+                "$description": "Container",
                 "size": {
                   "$value": "8px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Time picker clock dial selector center container size"
                 },
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Time picker clock dial selector center container shape"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker clock dial selector center container color"
                 }
               }
             },
             "handle": {
               "container": {
+                "$description": "Container",
                 "size": {
                   "$value": "48px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Time picker clock dial selector handle container size"
                 },
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Time picker clock dial selector handle container shape"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker clock dial selector handle container color"
                 }
               }
             }
           },
           "container": {
+            "$description": "Container",
             "size": {
               "$value": "256px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker clock dial container size"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-picker.clock-dial.label-text.font}",
@@ -520,42 +661,52 @@
                 "lineHeight": "{md.comp.time-picker.clock-dial.label-text.line-height}",
                 "letterSpacing": "{md.comp.time-picker.clock-dial.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Time picker clock dial label text type"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time picker clock dial label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time picker clock dial label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker clock dial label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker clock dial label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker clock dial label text tracking"
             }
           },
           "unselected": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker clock dial unselected label text color"
               }
             }
           },
           "selected": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker clock dial selected label text color"
               }
             }
           }
@@ -563,159 +714,211 @@
         "period-selector": {
           "horizontal": {
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "38px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time picker period selector horizontal container height"
               },
               "width": {
                 "$value": "216px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time picker period selector horizontal container width"
               }
             }
           },
           "vertical": {
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "80px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time picker period selector vertical container height"
               },
               "width": {
                 "$value": "52px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time picker period selector vertical container width"
               }
             }
           },
           "unselected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector unselected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker period selector unselected label text color"
               }
             }
           },
           "selected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker period selector selected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker period selector selected label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker period selector selected container color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker period selector pressed state layer opacity"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker period selector focus state layer opacity"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker period selector hover state layer opacity"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-picker.period-selector.label-text.font}",
@@ -724,206 +927,270 @@
                 "lineHeight": "{md.comp.time-picker.period-selector.label-text.line-height}",
                 "letterSpacing": "{md.comp.time-picker.period-selector.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Time picker period selector label text type"
             },
             "font": {
               "$value": "{md.sys.typescale.title-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time picker period selector label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.title-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time picker period selector label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.title-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker period selector label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker period selector label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker period selector label text tracking"
             }
           },
           "outline": {
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker period selector outline width"
             },
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time picker period selector outline color"
             }
           },
           "container": {
+            "$description": "Container",
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker period selector container shape"
             }
           }
         },
         "time-selector": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "80px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector container height"
             },
             "width": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector container shape"
             }
           },
           "24h-vertical": {
             "container": {
+              "$description": "Container",
               "width": {
                 "$value": "114px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Time picker time selector 24h vertical container width"
               }
             }
           },
           "unselected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector unselected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker time selector unselected label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker time selector unselected container color"
               }
             }
           },
           "selected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Time picker time selector selected hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker time selector selected label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Time picker time selector selected container color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker time selector pressed state layer opacity"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker time selector focus state layer opacity"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Time picker time selector hover state layer opacity"
               }
             }
           },
           "separator": {
+            "$description": "Separator",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-picker.time-selector.separator.font}",
@@ -932,34 +1199,42 @@
                 "lineHeight": "{md.comp.time-picker.time-selector.separator.line-height}",
                 "letterSpacing": "{md.comp.time-picker.time-selector.separator.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Time picker time selector separator type"
             },
             "font": {
               "$value": "{md.sys.typescale.display-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time picker time selector separator font"
             },
             "weight": {
               "$value": "{md.sys.typescale.display-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time picker time selector separator weight"
             },
             "size": {
               "$value": "{md.sys.typescale.display-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector separator size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.display-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector separator line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.display-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector separator tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Time picker time selector separator color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.time-picker.time-selector.label-text.font}",
@@ -968,31 +1243,38 @@
                 "lineHeight": "{md.comp.time-picker.time-selector.label-text.line-height}",
                 "letterSpacing": "{md.comp.time-picker.time-selector.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Time picker time selector label text type"
             },
             "font": {
               "$value": "{md.sys.typescale.display-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Time picker time selector label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.display-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Time picker time selector label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.display-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.display-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.display-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Time picker time selector label text tracking"
             }
           }
         },
         "headline": {
+          "$description": "Headline",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.time-picker.headline.font}",
@@ -1001,45 +1283,56 @@
               "lineHeight": "{md.comp.time-picker.headline.line-height}",
               "letterSpacing": "{md.comp.time-picker.headline.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Time picker headline type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Time picker headline font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Time picker headline weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time picker headline size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time picker headline line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time picker headline tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time picker headline color"
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.extra-large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time picker container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Time picker container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-high}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Time picker container color"
           }
         }
       }

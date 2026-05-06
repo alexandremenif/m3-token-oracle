@@ -2,132 +2,216 @@
   "md": {
     "comp": {
       "text-button": {
+        "$description": "This token set is deprecated. Use `md.comp.button.text` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.button.text` instead.",
         "with-icon": {
           "pressed": {
+            "$description": "[Deprecated] Pressed (ripple)",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Text button with icon pressed icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Text button with icon focus icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Text button with icon hover icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
               }
             }
           },
           "disabled": {
+            "$description": "[Deprecated] Disabled",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Text button with icon disabled icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
               }
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button with icon icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Text button with icon icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Text button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button pressed label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Text button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button focus label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Text button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Text button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Text button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button hover label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Text button disabled label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
             }
           }
         },
         "label-text": {
+          "$description": "[Deprecated] Label text",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Text button label color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "type": {
             "$value": {
@@ -137,199 +221,321 @@
               "lineHeight": "{md.comp.text-button.label-text.line-height}",
               "letterSpacing": "{md.comp.text-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Text button label font",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Text button label weight",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button label size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button label line height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button label tracking",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.text or md.comp.button.(size) set instead."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Text button container elevation",
+            "$deprecated": "Bug: should not have been created. Remove any shadows on navigation bars."
           }
         }
       },
       "elevated-button": {
+        "$description": "This token set is deprecated. Use `md.comp.button.elevated` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.button.elevated` instead.",
         "with-icon": {
           "pressed": {
+            "$description": "[Deprecated] Pressed (ripple)",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Elevated button with icon pressed icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Elevated button with icon focus icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Elevated button with icon hover icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
               }
             }
           },
           "disabled": {
+            "$description": "[Deprecated] Disabled",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Elevated button with icon disabled icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
               }
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button with icon icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button with icon icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button pressed label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button pressed container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button focus label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button focus container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Elevated button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button hover label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button hover container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button disabled label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated button disabled container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button disabled container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
             }
           }
         },
         "label-text": {
+          "$description": "[Deprecated] Label text",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated button label color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "type": {
             "$value": {
@@ -339,209 +545,335 @@
               "lineHeight": "{md.comp.elevated-button.label-text.line-height}",
               "letterSpacing": "{md.comp.elevated-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Label text type style",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Elevated button label font",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Elevated button label weight",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button label size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button label line height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button label tracking",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.surface-container-low}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated button container color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated button container shadow color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level1}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button container elevation",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.elevated or md.comp.button.(size) set instead."
           },
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated button container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           }
         }
       },
       "outlined-button": {
+        "$description": "This token set is deprecated. Use `md.comp.button.outlined` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.button.outlined` instead.",
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "outline": {
+            "$description": "[Deprecated] Outline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button pressed outline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button pressed label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           }
         },
         "with-icon": {
           "pressed": {
+            "$description": "[Deprecated] Pressed (ripple)",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined button with icon pressed icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined button with icon focus icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined button with icon hover icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
               }
             }
           },
           "disabled": {
+            "$description": "[Deprecated] Disabled",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined button with icon disabled icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
               }
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button with icon icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined button with icon icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "outline": {
+            "$description": "[Deprecated] Outline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button focus outline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button focus label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "outline": {
+            "$description": "[Deprecated] Outline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button hover outline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button hover label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "outline": {
+            "$description": "[Deprecated] Outline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button disabled outline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined button disabled label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
             }
           }
         },
         "label-text": {
+          "$description": "[Deprecated] Label text",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined button label color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "type": {
             "$value": {
@@ -551,206 +883,332 @@
               "lineHeight": "{md.comp.outlined-button.label-text.line-height}",
               "letterSpacing": "{md.comp.outlined-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Outlined button label font",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Outlined button label weight",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button label size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button label line height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button label tracking",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           }
         },
         "outline": {
+          "$description": "[Deprecated] Outline",
+          "$deprecated": true,
           "width": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button outline width",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined button outline color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.outlined or md.comp.button.(size) set instead."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined button container elevation",
+            "$deprecated": "Reduced redundency in the system by eliminating tokens that duplicate the default value of zero. Replace usage with the default value of zero."
           }
         }
       },
       "filled-tonal-button": {
+        "$description": "This token set is deprecated. Use `md.comp.button.tonal` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.button.tonal` instead.",
         "with-icon": {
           "pressed": {
+            "$description": "[Deprecated] Pressed (ripple)",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal button pressed icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal button focus icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal button hover icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
               }
             }
           },
           "disabled": {
+            "$description": "[Deprecated] Disabled",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal button disabled icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
               }
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button pressed label text color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button pressed container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button focus label text color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button focus container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled tonal button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button hover label text color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button hover container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button disabled label text color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal button disabled container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal button disabled container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
             }
           }
         },
         "label-text": {
+          "$description": "[Deprecated] Label text",
+          "$deprecated": true,
           "type": {
             "$value": {
               "fontFamily": "{md.comp.filled-tonal-button.label-text.font}",
@@ -759,219 +1217,353 @@
               "lineHeight": "{md.comp.filled-tonal-button.label-text.line-height}",
               "letterSpacing": "{md.comp.filled-tonal-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Filled tonal button label text type",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filled tonal button label text font",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filled tonal button label text weight",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button label text size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button label text line height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button label text tracking",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "color": {
             "$value": "{md.sys.color.on-secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled tonal button label text color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal button container elevation",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled tonal button container shadow color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           },
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled tonal button container color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.tonal or md.comp.button.(size) set instead."
           }
         }
       },
       "filled-button": {
+        "$description": "This token set is deprecated. Use `md.comp.button.filled` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.button.filled` instead.",
         "with-icon": {
           "pressed": {
+            "$description": "[Deprecated] Pressed (ripple)",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled button with icon pressed icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled button with icon focus icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled button with icon hover icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
               }
             }
           },
           "disabled": {
+            "$description": "[Deprecated] Disabled",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled button with icon disabled icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
               }
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button with icon icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button with icon icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "dragged": {
+            "$description": "[Deprecated] Dragged",
+            "$deprecated": true,
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled button with icon dragged icon color",
+                "$deprecated": "Bug fix. Filled buttons do not provide a dragged state."
               }
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button pressed label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button pressed container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button focus label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button focus container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button hover label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button hover container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button disabled label color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button disabled container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button disabled container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
             }
           }
         },
         "label-text": {
+          "$description": "[Deprecated] Label text",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.on-primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled button label color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "type": {
             "$value": {
@@ -981,104 +1573,152 @@
               "lineHeight": "{md.comp.filled-button.label-text.line-height}",
               "letterSpacing": "{md.comp.filled-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Label text type style",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filled button label font",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filled button label weight",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button label size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button label line height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button label tracking",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled button container color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled button container shadow color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button container elevation",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.button.filled or md.comp.button.(size) set instead."
           }
         },
         "dragged": {
+          "$description": "[Deprecated] Dragged",
+          "$deprecated": true,
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button dragged label color",
+              "$deprecated": "Bug fix. Filled buttons do not provide a dragged state."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled button dragged state layer opacity",
+              "$deprecated": "Bug fix. Filled buttons do not provide a dragged state."
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled button dragged state layer color",
+              "$deprecated": "Bug fix. Filled buttons do not provide a dragged state."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled button dragged container elevation",
+              "$deprecated": "Bug fix. Filled buttons do not provide a dragged state."
             }
           }
         }
       },
       "button": {
+        "$description": "This token set is no longer recommended. Baseline GM3 tokens for the button. For expressive, make the button using a size (md.comp.button.large) and color (md.comp.button.filled) token set.",
         "hovered": {
+          "$description": "Hovered",
           "state-layer": {
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Button hovered container state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button hovered container state layer color"
             }
           },
           "container": {
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button hovered container elevation",
+              "$deprecated": "No longer part of the design spec"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button hovered label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button hovered icon color"
             }
           }
         },
@@ -1087,187 +1727,225 @@
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button focus ring outline offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button focus ring indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button focus ring indicator color"
             }
           }
         },
         "trailing-space": {
           "$value": "24px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Button trailing space"
         },
         "pressed": {
+          "$description": "Pressed",
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button shape pressed morph"
             },
             "corner-size": {
               "motion": {
                 "spring": {
                   "stiffness": {
                     "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                    "$type": "duration"
+                    "$type": "duration",
+                    "$description": "Button shape spring animation stiffness"
                   },
                   "damping": {
                     "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                    "$type": "duration"
+                    "$type": "duration",
+                    "$description": "Button shape spring animation damping"
                   }
                 }
               }
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button pressed container state layer elevation"
             }
           },
           "state-layer": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button pressed container state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button pressed container state layer opacity"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button pressed label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button pressed icon color"
             }
           }
         },
         "icon-label-space": {
           "$value": "8px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Button between icon label space"
         },
         "selected": {
           "container": {
             "shape": {
               "square": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button selected container shape square"
               },
               "round": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button selected container shape round"
               }
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button container color - toggle (selected)"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button icon color - toggle (selected)"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered container state layer color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered icon color - toggle (selected)"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused container state layer color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused icon color - toggle (selected)"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed container state layer color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed icon color - toggle (selected)"
               }
             }
           }
         },
         "elevated": {
+          "$description": "For elevated buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered icon color"
               }
             }
           },
@@ -1275,78 +1953,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated label color - toggle (selected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused icon color - toggle (selected)"
                 }
               }
             }
@@ -1355,78 +2048,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated label color - toggle (unselected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused icon color - toggle (unselected)"
                 }
               }
             }
@@ -1434,235 +2142,283 @@
           "container": {
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated shadow color"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button elevated elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused icon color"
               }
             }
           }
         },
         "tonal": {
+          "$description": "For tonal buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered icon color"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal container color"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button tonal elevation"
             }
           },
           "unselected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal container color - toggle (unselected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -1671,78 +2427,93 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal container color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed icon color - toggle (selected)"
                 }
               }
             }
@@ -1750,128 +2521,155 @@
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed icon color"
               }
             }
           }
         },
         "filled": {
+          "$description": "For filled buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered icon color"
               }
             }
           },
@@ -1879,78 +2677,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled label color - toggle (selected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed icon color - toggle (selected)"
                 }
               }
             }
@@ -1959,78 +2772,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled label color - toggle (unselected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -2038,110 +2866,132 @@
           "container": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled container color"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button filled elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed icon color"
               }
             }
           }
@@ -2149,268 +2999,322 @@
         "container": {
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Button container color"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Button shadow color"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button elevation"
           },
           "shape": {
             "square": {
               "$value": "{md.sys.shape.corner.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button shape square"
             },
             "round": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button shape round"
             }
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button container height"
           }
         },
         "unselected": {
           "container": {
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button container color - toggle (unselected)"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button icon color - toggle (unselected)"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered container state layer color - toggle (unselected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button hovered icon color - toggle (unselected)"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused container state layer color - toggle (unselected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button focused icon color - toggle (unselected)"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed container state layer color - toggle (unselected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button pressed icon color - toggle (unselected)"
               }
             }
           }
         },
         "label-text": {
           "$value": "{md.sys.typescale.label-large}",
-          "$type": "other"
+          "$type": "other",
+          "$description": "Button label size"
         },
         "icon": {
           "color": {
             "$value": "{md.sys.color.on-primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Button icon color"
           },
           "size": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button icon size"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "container": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button disabled container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button disabled container elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button disabled label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button disabled icon color"
             }
           }
         },
         "focused": {
+          "$description": "Focused",
           "state-layer": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button focused container state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button focused container state layer opacity"
             }
           },
           "container": {
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button focused container state layer elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button focused label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button focused icon color"
             }
           }
         },
         "leading-space": {
           "$value": "24px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Button leading space"
         },
         "outlined": {
+          "$description": "For outlined buttons.",
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined outline color"
             }
           },
           "selected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.inverse-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined container color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed icon color - toggle (selected)"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "container": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined disabled container color (selected)"
                 }
               }
             }
@@ -2418,105 +3322,125 @@
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined label color"
             }
           },
           "unselected": {
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused container state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed container state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed icon color - toggle (unselected)"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined disabled outline color (unselected)"
                 }
               }
             }
@@ -2524,240 +3448,289 @@
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled outline color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled label color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined hovered state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined focused container state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined pressed container state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed icon color"
               }
             }
           }
         },
         "text": {
+          "$description": "For text buttons.",
           "label-text": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button text label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button text icon color"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button text hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button text focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button text pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text pressed icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text disabled icon color"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button text disabled container color"
               }
             }
           }
         },
         "xlarge": {
+          "$description": "For XL buttons.",
           "container": {
             "height": {
               "$value": "136px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button xlarge container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xlarge shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.extra-large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xlarge shape square"
               }
             }
           },
@@ -2765,48 +3738,57 @@
             "outline": {
               "width": {
                 "$value": "3px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xlarge outline width"
               }
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.headline-large}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Button xlarge label size"
           },
           "icon": {
             "size": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button xlarge icon size"
             }
           },
           "leading-space": {
             "$value": "64px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xlarge leading space"
           },
           "icon-label-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xlarge between icon label space"
           },
           "trailing-space": {
             "$value": "64px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xlarge trailing space"
           },
           "pressed": {
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xlarge shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button xlarge shape spring animation damping"
                     },
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button xlarge shape spring animation stiffness"
                     }
                   }
                 }
@@ -2818,30 +3800,36 @@
               "shape": {
                 "round": {
                   "$value": "{md.sys.shape.corner.extra-large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button xlarge selected container shape round"
                 },
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button xlarge selected container shape square"
                 }
               }
             }
           }
         },
         "large": {
+          "$description": "For large buttons.",
           "container": {
             "height": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button large container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button large shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.extra-large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button large shape square"
               }
             }
           },
@@ -2849,48 +3837,57 @@
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button large outline width"
               }
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.headline-small}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Button large label size"
           },
           "icon": {
             "size": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button large icon size"
             }
           },
           "leading-space": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button large leading space"
           },
           "icon-label-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button large between icon label space"
           },
           "trailing-space": {
             "$value": "48px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button large trailing space"
           },
           "pressed": {
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button large shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button large shape spring animation damping"
                     },
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button large shape spring animation stiffness"
                     }
                   }
                 }
@@ -2902,30 +3899,36 @@
               "shape": {
                 "round": {
                   "$value": "{md.sys.shape.corner.extra-large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button large selected container shape round"
                 },
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button large selected container shape square"
                 }
               }
             }
           }
         },
         "medium": {
+          "$description": "For medium buttons.",
           "container": {
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button medium container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button medium shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button medium shape square"
               }
             }
           },
@@ -2933,48 +3936,57 @@
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button medium outline width"
               }
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.title-medium}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Button medium label size"
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button medium icon size"
             }
           },
           "leading-space": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button medium leading space"
           },
           "icon-label-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button medium between icon label space"
           },
           "trailing-space": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button medium trailing space"
           },
           "pressed": {
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button medium shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button medium shape spring animation damping"
                     },
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button medium shape spring animation stiffness"
                     }
                   }
                 }
@@ -2986,30 +3998,36 @@
               "shape": {
                 "round": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button medium selected container shape round"
                 },
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button medium selected container shape square"
                 }
               }
             }
           }
         },
         "small": {
+          "$description": "For small buttons.",
           "container": {
             "height": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button small container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button small shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button small shape square"
               }
             }
           },
@@ -3017,48 +4035,57 @@
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button small outline width"
               }
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.label-large}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Button small label size"
           },
           "icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button small icon size"
             }
           },
           "leading-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button small leading space"
           },
           "icon-label-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button small between icon label space"
           },
           "trailing-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button small trailing space"
           },
           "pressed": {
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button small shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button small shape spring animation damping"
                     },
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button small shape spring animation stiffness"
                     }
                   }
                 }
@@ -3070,30 +4097,36 @@
               "shape": {
                 "round": {
                   "$value": "{md.sys.shape.corner.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button small selected container shape round"
                 },
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button small selected container shape square"
                 }
               }
             }
           }
         },
         "xsmall": {
+          "$description": "For XS buttons.",
           "container": {
             "height": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button xsmall container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xsmall shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xsmall shape square"
               }
             }
           },
@@ -3101,48 +4134,57 @@
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xsmall outline width"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button xsmall icon size"
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.label-large}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Button xsmall label size"
           },
           "leading-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xsmall leading space"
           },
           "icon-label-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xsmall between icon label space"
           },
           "trailing-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Button xsmall trailing space"
           },
           "pressed": {
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button xsmall shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button xsmall shape spring animation damping"
                     },
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Button xsmall shape spring animation stiffness"
                     }
                   }
                 }
@@ -3154,11 +4196,13 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button xsmall selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button xsmall selected container shape round"
                 }
               }
             }

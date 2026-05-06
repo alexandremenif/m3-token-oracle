@@ -2,408 +2,513 @@
   "md": {
     "comp": {
       "nav-bar": {
+        "$description": "Common tokens for navigation bars.",
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav bar shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav bar container elevation"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Nav bar container shadow color"
           },
           "color": {
             "$value": "{md.sys.color.surface-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Nav bar container color"
           },
           "height": {
             "$value": "64px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav bar height"
           }
         },
         "item": {
           "inactive": {
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item inactive pressed state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item inactive focused state layer color"
                 }
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav bar item inactive label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav bar item inactive icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item inactive hovered state layer color"
                 }
               }
             }
           },
           "active": {
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav bar item active pressed state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item active pressed state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav bar item active focused state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item active focused state layer color"
                 }
               }
             },
             "indicator": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav bar item indicator color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav bar item active label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav bar item active icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav bar item active hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav bar item active hovered state layer opacity"
                 }
               }
             }
           },
           "between-space": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav bar space between items"
           },
           "active-indicator": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav bar item shape"
             },
             "icon-label-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav bar item space between icon label space"
             }
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav bar item icon size"
             }
           },
           "vertical": {
+            "$description": "For vertical nav items, where elements are stacked.",
             "label-text": {
               "font": {
                 "$value": "{md.sys.typescale.label-medium}",
-                "$type": "other"
+                "$type": "other",
+                "$description": "Nav bar item vertical label text"
               }
             },
             "active-indicator": {
               "height": {
                 "$value": "32px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item vertical active indicator height"
               },
               "width": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item vertical active indicator width"
               },
               "icon-label-space": {
                 "$value": "4px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item vertical active indicator icon label space"
               }
             },
             "container": {
               "between-space": {
                 "$value": "6px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item vertical container between space"
               }
             }
           },
           "horizontal": {
+            "$description": "For horizontal nav items, where elements are side-by-side.",
             "label-text": {
               "font": {
                 "$value": "{md.sys.typescale.label-medium}",
-                "$type": "other"
+                "$type": "other",
+                "$description": "Nav bar item horizontal label text text"
               }
             },
             "active-indicator": {
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item horizontal active indicator height"
               },
               "leading-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item horizontal active indicator leading space"
               },
               "trailing-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item horizontal active indicator trailing space"
               },
               "icon-label-space": {
                 "$value": "4px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav bar item horizontal active indicator icon label space"
               }
             }
           }
         }
       },
       "navigation-bar": {
+        "$description": "For baseline navigation bar. For expressive, use `md.comp.nav-bar` and corresponding `.item` token sets instead.",
         "focus": {
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Navigation bar focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation bar focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation bar focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Opacity"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Surface tint color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation bar container shadow color",
+            "$deprecated": "Bug: should not have been created. Remove any shadows on navigation bars."
           },
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevation"
           },
           "height": {
             "$value": "80px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Height"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Shape"
           },
           "color": {
             "$value": "{md.sys.color.surface-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Color"
           }
         },
         "active": {
           "label-text": {
+            "$description": "Label text",
             "weight": {
               "$value": "{md.sys.typescale.label-medium.weight.prominent}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Weight (active)"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Color (active)"
             }
           },
           "pressed": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             }
           },
           "hover": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             }
           },
           "focus": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Size"
             }
           }
         },
         "inactive": {
           "pressed": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (active)"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Color (inactive)"
             }
           },
           "hover": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             }
           },
           "focus": {
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Color (inactive)"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Size"
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "tracking": {
             "$value": "{md.sys.typescale.label-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Tracking"
           },
           "type": {
             "$value": {
@@ -413,91 +518,123 @@
               "lineHeight": "{md.comp.navigation-bar.label-text.line-height}",
               "letterSpacing": "{md.comp.navigation-bar.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style"
           },
           "font": {
             "$value": "{md.sys.typescale.label-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Line height"
           }
         },
         "large-badge": {
+          "$description": "[Deprecated] Large badge",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Color",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "shape": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Shape",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "size": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Size",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           }
         },
         "badge": {
+          "$description": "[Deprecated] Badge",
+          "$deprecated": true,
           "shape": {
             "$value": "3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Shape",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           },
           "size": {
             "$value": "6px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Size",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           },
           "color": {
             "$value": "{md.sys.color.error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Color",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           }
         },
         "pressed": {
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Opacity"
             }
           }
         },
         "hover": {
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Opacity"
             }
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Shape"
           },
           "width": {
             "$value": "64px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Width"
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Height"
           },
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Color"
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Size"
           }
         }
       }

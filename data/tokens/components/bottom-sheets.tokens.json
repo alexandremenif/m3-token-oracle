@@ -3,76 +3,95 @@
     "comp": {
       "sheet": {
         "bottom": {
+          "$description": "For bottom sheets.",
           "focus": {
             "indicator": {
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet bottom focus indicator offset"
                 }
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet bottom focus indicator thickness"
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet bottom focus indicator color"
               }
             }
           },
           "docked": {
             "container": {
+              "$description": "Container",
               "surface-tint-layer": {
                 "color": {
                   "$value": "{md.sys.color.surface-tint}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Sheet bottom docked container surface tint layer color",
+                  "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
                 }
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.extra-large.top}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet bottom docked container shape"
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet bottom docked container color"
               }
             },
             "drag-handle": {
+              "$description": "Drag handle",
               "height": {
                 "$value": "4px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet bottom docked drag handle height"
               },
               "width": {
                 "$value": "32px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet bottom docked drag handle width"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet bottom docked drag handle color"
               }
             },
             "minimized": {
               "container": {
+                "$description": "Container",
                 "shape": {
                   "$value": "{md.sys.shape.corner.none}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet bottom docked minimized container shape"
                 }
               }
             },
             "standard": {
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet bottom docked standard container elevation"
                 }
               }
             },
             "modal": {
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet bottom docked modal container elevation"
                 }
               }
             }

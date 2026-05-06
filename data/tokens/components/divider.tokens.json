@@ -2,13 +2,16 @@
   "md": {
     "comp": {
       "divider": {
+        "$description": "For dividers.",
         "color": {
           "$value": "{md.sys.color.outline-variant}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Divider color"
         },
         "thickness": {
           "$value": "1px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Divider thickness"
         }
       }
     }

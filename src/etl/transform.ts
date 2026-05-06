@@ -99,15 +99,51 @@ function mapType(rawType: string, resolvedValue: any): string {
   }
 }
 
-function nestToken(obj: any, tokenName: string, value: any, type: string) {
+function slugify(name: string): string {
+  return name.toLowerCase()
+    .replace(/\[.*\]/g, '')
+    .replace(/\(.*\)/g, '')
+    .trim()
+    .replace(/\s+/g, '-')
+    .replace(/[^a-z0-9-]/g, '');
+}
+
+function nestToken(obj: any, tokenName: string, value: any, type: string, description?: string, groupMetadata?: Map<string, string>, deprecatedMetadata?: Map<string, boolean | string>) {
   const parts = tokenName.split('.');
   let current = obj;
+  let currentPath = '';
   for (let i = 0; i < parts.length; i++) {
     const part = parts[i];
+    currentPath = currentPath ? `${currentPath}.${part}` : part;
+
     if (i === parts.length - 1) {
-      current[part] = { $value: value, $type: type };
+      current[part] = { 
+        $value: value, 
+        $type: type,
+        ...(description ? { $description: description } : {})
+      };
+      
+      const deprecated = deprecatedMetadata?.get(currentPath);
+      if (deprecated !== undefined) {
+        current[part].$deprecated = deprecated;
+      }
     } else {
       if (!current[part]) current[part] = {};
+      
+      if (!current[part].$description) {
+        const groupDesc = groupMetadata?.get(currentPath);
+        if (groupDesc) {
+          current[part].$description = groupDesc;
+        }
+      }
+
+      if (current[part].$deprecated === undefined) {
+        const deprecated = deprecatedMetadata?.get(currentPath);
+        if (deprecated !== undefined) {
+          current[part].$deprecated = deprecated;
+        }
+      }
+
       current = current[part];
     }
   }
@@ -118,6 +154,8 @@ async function main() {
 
   const globalTokens = new Map<string, any>();
   const globalValues = new Map<string, any[]>();
+  const globalGroupMetadata = new Map<string, string>();
+  const globalDeprecatedMetadata = new Map<string, boolean | string>();
   const lightTagIds = new Set<string>();
   const darkTagIds = new Set<string>();
 
@@ -134,9 +172,67 @@ async function main() {
       if (t.tagName === 'dark') darkTagIds.add(t.name);
     });
 
-    // Collect tokens
+    // Map displayGroups by ID
+    const dgMap = new Map<string, any>();
+    const collectDGs = (groups: any[]) => {
+      groups.forEach(dg => dgMap.set(dg.name, dg));
+    };
+    collectDGs(system.displayGroups || []);
+    (system.tokenSets || []).forEach((ts: any) => {
+      collectDGs(ts.displayGroups || []);
+      if (ts.description || ts.displayName) {
+        globalGroupMetadata.set(ts.tokenSetName, ts.description || ts.displayName);
+      }
+      
+      // Check for deprecated token sets
+      if (ts.displayName?.toLowerCase().includes('deprecated') || ts.description?.toLowerCase().includes('deprecated')) {
+        globalDeprecatedMetadata.set(ts.tokenSetName, ts.description || true);
+      }
+    });
+
+    // Trace token hierarchies for group descriptions and deprecations
     (system.tokens || []).forEach((t: any) => {
       globalTokens.set(t.tokenName, t);
+      
+      if (t.deprecationMessage?.message) {
+        globalDeprecatedMetadata.set(t.tokenName, t.deprecationMessage.message);
+      }
+
+      let currentDgId = t.displayGroup;
+      const parts = t.tokenName.split('.');
+      let partIdx = parts.length - 2; // Start from parent segment
+
+      while (currentDgId && partIdx >= 0) {
+        const dg = dgMap.get(currentDgId);
+        if (!dg) break;
+
+        const pathPrefix = parts.slice(0, partIdx + 1).join('.');
+        const segment = parts[partIdx];
+        const slug = slugify(dg.displayName);
+        
+        // Match segment to displayGroup (with common variations)
+        const isMatch = slug === segment || 
+                       (slug === 'focused' && segment === 'focus') || 
+                       (slug === 'hovered' && segment === 'hover') ||
+                       (slug === 'pressed' && segment === 'ripple'); // Sometimes it's .ripple instead of .pressed
+        
+        if (isMatch) {
+          const desc = dg.description || dg.displayName;
+          if (desc && !globalGroupMetadata.has(pathPrefix)) {
+            globalGroupMetadata.set(pathPrefix, desc);
+          }
+          
+          if (dg.displayName.includes('[Deprecated]')) {
+            globalDeprecatedMetadata.set(pathPrefix, true);
+          }
+
+          currentDgId = dg.parentGroup;
+          partIdx--;
+        } else {
+          // If segment doesn't match, try previous segment (some groups might be skipped in name)
+          partIdx--;
+        }
+      }
     });
 
     // Collect values
@@ -171,6 +267,7 @@ async function main() {
     const lightValue = resolveValue(lightValueRaw);
     const darkValue = resolveValue(darkValueRaw);
     const type = mapType(token.tokenValueType, lightValue);
+    const description = token.description || token.displayName;
 
     if (tokenName.startsWith('md.ref.')) {
       let target = foundations.palette; // Default
@@ -181,10 +278,10 @@ async function main() {
       else if (token.tokenValueType === 'DURATION') target = foundations.motion;
       else if (token.tokenValueType === 'LENGTH') target = foundations.dimensions;
 
-      nestToken(target, tokenName, lightValue, type);
+      nestToken(target, tokenName, lightValue, type, description, globalGroupMetadata, globalDeprecatedMetadata);
     } else if (tokenName.startsWith('md.sys.')) {
-      nestToken(themeLight, tokenName, lightValue, type);
-      nestToken(themeDark, tokenName, darkValue, type);
+      nestToken(themeLight, tokenName, lightValue, type, description, globalGroupMetadata, globalDeprecatedMetadata);
+      nestToken(themeDark, tokenName, darkValue, type, description, globalGroupMetadata, globalDeprecatedMetadata);
     }
   }
 
@@ -229,8 +326,9 @@ async function main() {
 
           const val = resolveValue(valRaw);
           const type = mapType(t.tokenValueType, val);
+          const description = t.description || t.displayName;
           if (val !== undefined) {
-            nestToken(componentTokens, t.tokenName, val, type);
+            nestToken(componentTokens, t.tokenName, val, type, description, globalGroupMetadata, globalDeprecatedMetadata);
             count++;
           }
         }

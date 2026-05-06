@@ -3,10 +3,16 @@
     "comp": {
       "top-app-bar": {
         "large": {
+          "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.large` tokens instead. Original tokens for the large top app bar.",
+          "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.large` tokens instead. Original tokens for the large top app bar.",
           "headline": {
+            "$description": "[Deprecated] Headline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (large) headline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "type": {
               "$value": {
@@ -16,79 +22,121 @@
                 "lineHeight": "{md.comp.top-app-bar.large.headline.line-height}",
                 "letterSpacing": "{md.comp.top-app-bar.large.headline.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "font": {
               "$value": "{md.sys.typescale.headline-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Top app bar (large) headline font",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "weight": {
               "$value": "{md.sys.typescale.headline-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Top app bar (large) headline weight",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "size": {
               "$value": "{md.sys.typescale.headline-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) headline size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "line-height": {
               "$value": "{md.sys.typescale.headline-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) headline height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "tracking": {
               "$value": "{md.sys.typescale.headline-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) headline tracking",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             }
           },
           "trailing-icon": {
+            "$description": "[Deprecated] Trailing icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (large) trailing icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) trailing icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             }
           },
           "leading-icon": {
+            "$description": "[Deprecated] Leading icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (large) leading icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) leading icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "height": {
               "$value": "152px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) container height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (large) container shape",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (large) container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (large) container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             }
           }
         },
         "medium": {
+          "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.medium` tokens instead. Original tokens for the medium top app bar.",
+          "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.medium` tokens instead. Original tokens for the medium top app bar.",
           "headline": {
+            "$description": "[Deprecated] Headline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (medium) headline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "type": {
               "$value": {
@@ -98,95 +146,147 @@
                 "lineHeight": "{md.comp.top-app-bar.medium.headline.line-height}",
                 "letterSpacing": "{md.comp.top-app-bar.medium.headline.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "font": {
               "$value": "{md.sys.typescale.headline-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Top app bar (medium) headline font",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "weight": {
               "$value": "{md.sys.typescale.headline-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Top app bar (medium) headline weight",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "size": {
               "$value": "{md.sys.typescale.headline-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) headline size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "line-height": {
               "$value": "{md.sys.typescale.headline-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) headline height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "tracking": {
               "$value": "{md.sys.typescale.headline-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) headline tracking",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             }
           },
           "trailing-icon": {
+            "$description": "[Deprecated] Trailing icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (medium) trailing icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) trailing icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             }
           },
           "leading-icon": {
+            "$description": "[Deprecated] Leading icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (medium) leading icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) leading icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "height": {
               "$value": "112px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) container height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (medium) container shape",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (medium) container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (medium) container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             }
           }
         },
         "small": {
+          "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead.\n\nOriginal tokens for the small top app bar.",
+          "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead.\n\nOriginal tokens for the small top app bar.",
           "on-scroll": {
+            "$description": "[Deprecated] On scroll",
+            "$deprecated": true,
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small) on scroll container elevation",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small) on-scroll container color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small) on scroll container shadow color",
+                "$deprecated": "Bug: should not have been created. Remove any shadows on navigation bars."
               }
             }
           },
           "headline": {
+            "$description": "[Deprecated] Headline",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (small) headline color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "type": {
               "$value": {
@@ -196,94 +296,143 @@
                 "lineHeight": "{md.comp.top-app-bar.small.headline.line-height}",
                 "letterSpacing": "{md.comp.top-app-bar.small.headline.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "font": {
               "$value": "{md.sys.typescale.title-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Top app bar (small) headline font",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "weight": {
               "$value": "{md.sys.typescale.title-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Top app bar (small) headline weight",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "size": {
               "$value": "{md.sys.typescale.title-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) headline size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) headline height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) headline tracking",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             }
           },
           "trailing-icon": {
+            "$description": "[Deprecated] Trailing icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (small) trailing icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) trailing icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             }
           },
           "leading-icon": {
+            "$description": "[Deprecated] Leading icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (small) leading icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) leading icon size",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) container elevation",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) container height",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Top app bar (small) container shape",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Top app bar (small) container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small) container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             }
           },
           "centered": {
+            "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead. \n\nOriginal component tokens for the center-aligned top app bar. ",
+            "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead. \n\nOriginal component tokens for the center-aligned top app bar. ",
             "on-scroll": {
+              "$description": "On scroll",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Top app bar (small) on scroll container elevation",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
                 },
                 "color": {
                   "$value": "{md.sys.color.surface-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Top app bar (small centered) on-scroll container color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
                 },
                 "shadow-color": {
                   "$value": "{md.sys.color.shadow}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Top app bar (small) on scroll container shadow color",
+                  "$deprecated": "Bug: should not have been created. Remove any shadows on navigation bars."
                 }
               }
             },
             "headline": {
+              "$description": "Headline",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small centered) headline color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "type": {
                 "$value": {
@@ -293,341 +442,432 @@
                   "lineHeight": "{md.comp.top-app-bar.small.centered.headline.line-height}",
                   "letterSpacing": "{md.comp.top-app-bar.small.centered.headline.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Type style",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "font": {
                 "$value": "{md.sys.typescale.title-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Top app bar (small centered) headline font",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "weight": {
                 "$value": "{md.sys.typescale.title-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Top app bar (small centered) headline weight",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "size": {
                 "$value": "{md.sys.typescale.title-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) headline size",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "line-height": {
                 "$value": "{md.sys.typescale.title-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) headline height",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "tracking": {
                 "$value": "{md.sys.typescale.title-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) headline tracking",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small centered) trailing icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) trailing icon size",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small centered) leading icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) leading icon size",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               }
             },
             "container": {
+              "$description": "Container",
               "surface-tint-layer": {
                 "color": {
                   "$value": "{md.sys.color.surface-tint}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Top app bar (small centered) container surface tint layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
                 }
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) container elevation",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "height": {
                 "$value": "64px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) container height",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.none}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small centered) container shape",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Top app bar (small centered) container color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               }
             },
             "avatar": {
+              "$description": "Avatar",
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small) on scroll avatar shape",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               },
               "size": {
                 "$value": "30px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Top app bar (small) on scroll avatar size",
+                "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
               }
             }
           }
         }
       },
       "app-bar": {
+        "$description": "Common tokens for all app bars.",
         "small": {
+          "$description": "For the expressive small app bar and search app bar.",
           "search": {
             "label-text": {
               "font": {
                 "$value": "{md.sys.typescale.body-large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search title font"
               }
             },
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search container shape"
               },
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search container height"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar small icon button size",
+              "$deprecated": "Please use icon size token in the common app bar set"
             }
           },
           "container": {
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar small container height"
             }
           },
           "title": {
             "font": {
               "$value": "{md.sys.typescale.title-large}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar small title font"
             }
           },
           "subtitle": {
             "font": {
               "$value": "{md.sys.typescale.label-medium}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar small subtitle font"
             }
           }
         },
         "search": {
           "trailing-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search right padding"
           },
           "leading-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search left padding"
           },
           "on-scroll": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Search container color on scroll"
               }
             }
           },
           "label": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search label color"
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search container color"
             }
           }
         },
         "subtitle": {
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "App bar subtitle text"
           }
         },
         "container": {
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "App bar container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "App bar container color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "App bar container shape"
           }
         },
         "title": {
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "App bar title text"
           }
         },
         "on-scroll": {
           "container": {
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar container elevation on scroll"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "App bar container color on scroll"
             }
           }
         },
         "leading-icon": {
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "App bar leading icon "
           }
         },
         "trailing-icon": {
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "App bar trailing icon "
           }
         },
         "medium-flexible": {
+          "$description": "For the medium flexible app bar.",
           "with-subtitle": {
             "container": {
               "height": {
                 "$value": "136px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "App bar medium flexible container height with subtitle"
               }
             }
           },
           "container": {
             "height": {
               "$value": "112px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar medium flexible container height"
             }
           },
           "title": {
             "font": {
               "$value": "{md.sys.typescale.headline-medium}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar medium Title font"
             }
           },
           "subtitle": {
             "font": {
               "$value": "{md.sys.typescale.label-large}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar medium Subtitle font"
             }
           }
         },
         "large-flexible": {
+          "$description": "For the large flexible app bar.",
           "with-subtitle": {
             "container": {
               "height": {
                 "$value": "152px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "App bar large flexible container height with subtitle"
               }
             }
           },
           "container": {
             "height": {
               "$value": "120px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar large flexible container height"
             }
           },
           "title": {
             "font": {
               "$value": "{md.sys.typescale.display-small}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar large Title font"
             }
           },
           "subtitle": {
             "font": {
               "$value": "{md.sys.typescale.title-medium}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar large Subtitle font"
             }
           }
         },
         "large": {
+          "$description": "For the baseline large app bar. In expressive, consider using large flexible instead `md.comp.app-bar.large-flexible`.\n",
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar large icon button size",
+              "$deprecated": "Please use icon size token in the common app bar set"
             }
           },
           "subtitle": {
             "font": {
               "$value": "{md.sys.typescale.title-medium}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar large subtitle font",
+              "$deprecated": "No subtitle support on the legacy app bar. Please use the new, flexible variant instead. "
             }
           },
           "container": {
             "height": {
               "$value": "152px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar large container height"
             }
           },
           "title": {
             "font": {
               "$value": "{md.sys.typescale.headline-medium}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar large title font"
             }
           }
         },
         "medium": {
+          "$description": "For the baseline medium app bar. In expressive, consider using medium flexible instead `md.comp.app-bar.medium-flexible`.",
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar medium icon button size",
+              "$deprecated": "Please use icon size token in the common app bar set"
             }
           },
           "subtitle": {
             "font": {
               "$value": "{md.sys.typescale.label-large}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar medium subtitle font",
+              "$deprecated": "No subtitle support on the legacy app bar. Please use the new, flexible variant instead. "
             }
           },
           "container": {
             "height": {
               "$value": "112px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "App bar medium container height"
             }
           },
           "title": {
             "font": {
               "$value": "{md.sys.typescale.headline-small}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "App bar medium title font"
             }
           }
         },
         "leading-space": {
           "$value": "4px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "App bar left padding"
         },
         "trailing-space": {
           "$value": "4px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "App bar right padding"
         },
         "icon-button-space": {
           "$value": "undefinedpx",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "App bar icon spacing"
         },
         "avatar": {
           "size": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "App bar avatar size"
           }
         },
         "icon": {
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "App bar icon size"
           }
         }
       }

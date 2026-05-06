@@ -2,34 +2,43 @@
   "md": {
     "comp": {
       "slider": {
+        "$description": "Common tokens for all expressive slider sizes, and baseline sliders.",
         "xlarge": {
+          "$description": "For expressive XL sliders.",
           "icon": {
+            "$description": "Icon",
             "padding": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider xlarge icon padding"
             },
             "size": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider xlarge icon size"
             }
           },
           "active": {
             "handle": {
+              "$description": "Handle",
               "height": {
                 "$value": "108px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xlarge active handle height"
               }
             },
             "track": {
               "shape": {
                 "leading": {
                   "$value": "28px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider xlarge active track leading shape"
                 }
               },
               "height": {
                 "$value": "96px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xlarge active track height"
               }
             }
           },
@@ -38,44 +47,54 @@
               "shape": {
                 "trailing": {
                   "$value": "28px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider xlarge inactive track trailing shape"
                 }
               },
               "height": {
                 "$value": "96px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xlarge inactive track height"
               }
             }
           }
         },
         "large": {
+          "$description": "For expressive large sliders.",
           "icon": {
+            "$description": "Icon",
             "padding": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider large icon padding"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider large icon size"
             }
           },
           "active": {
             "handle": {
+              "$description": "Handle",
               "height": {
                 "$value": "68px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider large active handle height"
               }
             },
             "track": {
               "shape": {
                 "leading": {
                   "$value": "16px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider large active track leading shape"
                 }
               },
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider large active track height"
               }
             }
           },
@@ -84,44 +103,54 @@
               "shape": {
                 "trailing": {
                   "$value": "16px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider large inactive track trailing shape"
                 }
               },
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider large inactive track trailing shape"
               }
             }
           }
         },
         "medium": {
+          "$description": "For expressive medium sliders.",
           "icon": {
+            "$description": "Icon",
             "padding": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider medium icon padding"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider medium icon size"
             }
           },
           "active": {
             "handle": {
+              "$description": "Handle",
               "height": {
                 "$value": "44px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider medium active handle height"
               }
             },
             "track": {
               "shape": {
                 "leading": {
                   "$value": "12px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider medium active track leading shape"
                 }
               },
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider medium active track height"
               }
             }
           },
@@ -130,165 +159,205 @@
               "shape": {
                 "trailing": {
                   "$value": "12px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider medium inactive track trailing shape"
                 }
               },
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider medium inactive track height"
               }
             }
           }
         },
         "small": {
+          "$description": "For expressive small sliders.",
           "inactive": {
             "track": {
               "shape": {
                 "trailing": {
                   "$value": "8px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider small inactive track trailing shape"
                 }
               },
               "height": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider small inactive track height"
               }
             }
           },
           "active": {
             "handle": {
+              "$description": "Handle",
               "height": {
                 "$value": "44px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider small active handle height"
               }
             },
             "track": {
               "shape": {
                 "leading": {
                   "$value": "8px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider small active track leading shape"
                 }
               },
               "height": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider small active track height"
               }
             }
           }
         },
         "xsmall": {
+          "$description": "For expressive XS sliders.",
           "inactive": {
             "track": {
               "shape": {
                 "trailing": {
                   "$value": "8px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider xsmall inactive track trailing shape"
                 }
               },
               "height": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xsmall inactive track height"
               }
             }
           },
           "active": {
             "handle": {
+              "$description": "Handle",
               "height": {
                 "$value": "44px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xsmall active handle height"
               }
             },
             "track": {
               "shape": {
                 "leading": {
                   "$value": "8px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Slider xsmall active track leading shape"
                 }
               },
               "height": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider xsmall active track height"
               }
             }
           }
         },
         "active": {
           "track": {
+            "$description": "Track",
             "outer-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider active track outer corner size"
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "0px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider active track inner corner size"
               }
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider active track color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active track shape"
             },
             "height": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active track height"
             }
           },
           "stop-indicator": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider active stop indicator container color"
               }
             }
           },
           "handle": {
+            "$description": "Handle",
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle shape"
             },
             "padding": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle padding"
             },
             "trailing-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle trailing space"
             },
             "leading-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle leading space"
             },
             "width": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle width"
             },
             "height": {
               "$value": "44px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider active handle height"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "stop-indicator": {
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider disabled stop indicator container color",
+                "$deprecated": "Replacing with 2 tokens active and inactive stop indicator color"
               }
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider disabled stop color inactive track",
+              "$deprecated": "Replacing with: Slider disabled inactive stop indicator container color"
             },
             "color-selected": {
               "$value": "{md.sys.color.inverse-on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider disabled stop color active track",
+              "$deprecated": "Replacing with: Slider disabled active stop indicator container color"
             }
           },
           "inactive": {
@@ -296,14 +365,17 @@
               "container": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Slider disabled inactive stop indicator container color"
                 }
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider disabled inactive track color"
               }
             }
           },
@@ -312,133 +384,180 @@
               "container": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Slider disabled active stop indicator container color"
                 }
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider disabled active track color"
               }
             }
           },
           "handle": {
+            "$description": "Handle",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider disabled handle elevation",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "width": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider disabled handle width"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider disabled handle color"
             }
           }
         },
         "inactive": {
           "stop-indicator": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider inactive stop indicator container color"
               }
             }
           },
           "track": {
+            "$description": "Track",
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider inactive track color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider inactive track shape"
             },
             "height": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider inactive track height"
             }
           }
         },
         "stop-indicator": {
+          "$description": "Stop indicator",
           "color-selected": {
             "$value": "{md.sys.color.on-primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Slider stop indicator color selected"
           },
           "color": {
             "$value": "{md.sys.color.on-secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Slider stop indicator color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider stop indicator shape"
           },
           "size": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider stop indicator size"
           },
           "trailing-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider stop indicator trailing space"
           }
         },
         "with-tick-marks": {
           "inactive": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider with tick marks inactive container color",
+                "$deprecated": "Deprecated for less confusing token name"
               }
             }
           },
           "active": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider with tick marks active container color",
+                "$deprecated": "Deprecated for less confusing token name"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider with tick marks disabled container color",
+                "$deprecated": "Deprecated for new token with less confusion"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "size": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider with tick marks container size",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider with tick marks container shape",
+              "$deprecated": "Deprecating per b/323475024"
             }
           }
         },
         "label": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "28px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label container height",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider label container color",
+              "$deprecated": "Deprecate per NTC update"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label container elevation",
+              "$deprecated": "Deprecating per b/323475024"
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.inverse-on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider label label text color",
+              "$deprecated": "No longer needed"
             },
             "type": {
               "$value": {
@@ -448,246 +567,343 @@
                 "lineHeight": "{md.comp.slider.label.label-text.line-height}",
                 "letterSpacing": "{md.comp.slider.label.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style",
+              "$deprecated": "Deprecating per b/298282669"
             },
             "font": {
               "$value": "{md.sys.typescale.label-medium.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Slider label label text font",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-medium.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Slider label label text weight",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "size": {
               "$value": "{md.sys.typescale.label-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label label text font size",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-medium.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label label text line height",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-medium.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label label text tracking",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "font-size": {
               "$value": "{md.sys.typescale.label-medium.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider label label text font size",
+              "$deprecated": "For consistency, we have standardized on `size` instead of `font-size`. Replace usage with the suggested token."
             }
           }
         },
         "focus": {
+          "$description": "Focused",
           "stop": {
+            "$description": "[Deprecated] Stop",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider focus stop color",
+              "$deprecated": "No longer needed"
             }
           },
           "inactive": {
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider focus inactive track color"
               }
             }
           },
           "active": {
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider focus active track color"
               }
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Slider focus state layer opacity",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider focus state layer color",
+              "$deprecated": "Deprecating per b/323475024"
             }
           },
           "handle": {
+            "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider focus handle color",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "width": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider focus handle width"
             }
           }
         },
         "value-indicator": {
+          "$description": "Value indicator",
           "label": {
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider value indicator label font color"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider value indicator label size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider value indicator label line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.body-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider value indicator label tracking"
               },
               "weight": {
                 "$value": "{md.sys.typescale.body-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Slider value indicator label weight"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Slider value indicator label font"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.inverse-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider value indicator container color"
             }
           },
           "active": {
             "bottom-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider value indicator active bottom space"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "stop": {
+            "$description": "[Deprecated] Stop",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider pressed stop color",
+              "$deprecated": "Deprecating per NTC update"
             }
           },
           "inactive": {
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider pressed inactive track color"
               }
             }
           },
           "active": {
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider pressed active track color"
               }
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Slider pressed state layer opacity",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider pressed state layer color",
+              "$deprecated": "Deprecating per b/323475024"
             }
           },
           "handle": {
+            "$description": "Handle",
             "width": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider pressed handle width"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider pressed handle color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "stop": {
+            "$description": "[Deprecated] Stop",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider hover stop color",
+              "$deprecated": "Deprecate per NTC update"
             }
           },
           "handle": {
+            "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider hover handle color",
+              "$deprecated": "Deprecate per NTC update"
             },
             "width": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Slider hover handle width"
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Slider hover state layer opacity",
+              "$deprecated": "Deprecating per b/323475024"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Slider hover state layer color",
+              "$deprecated": "Deprecating per b/323475024"
             }
           }
         },
         "slider-active-handle-color": {
           "$value": "{md.sys.color.primary}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Slider active handle color"
         },
         "with-overlap": {
           "handle": {
+            "$description": "Handle",
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Slider with overlap handle outline width",
+                "$deprecated": "Deprecating per b/323475024"
               },
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Slider with overlap handle outline color",
+                "$deprecated": "Deprecating per b/323475024"
               }
             }
           }
         },
         "handle": {
+          "$description": "Handle",
           "elevation": {
             "$value": "{md.sys.elevation.level1}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider handle elevation",
+            "$deprecated": "Deprecating per b/323475024"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Slider handle shadow color",
+            "$deprecated": "Deprecating per b/323475024"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Slider handle color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider handle shape"
           },
           "width": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider handle width"
           },
           "height": {
             "$value": "44px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider handle height"
           }
         },
         "state-layer": {
+          "$description": "[Deprecated] State layer",
+          "$deprecated": true,
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider state layer size",
+            "$deprecated": "Deprecating per b/323475024"
           }
         },
         "track": {
+          "$description": "Track",
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Slider track elevation",
+            "$deprecated": "Deprecating per b/323475024"
           }
         }
       }

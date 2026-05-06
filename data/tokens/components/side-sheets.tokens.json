@@ -3,140 +3,180 @@
     "comp": {
       "sheet": {
         "side": {
+          "$description": "For side sheets.",
           "docked": {
             "focus": {
               "indicator": {
                 "outline": {
                   "offset": {
                     "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Sheet side docked focus indicator offset"
                   }
                 },
                 "thickness": {
                   "$value": "{md.sys.state.focus-indicator.thickness}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet side docked focus indicator thickness"
                 },
                 "color": {
                   "$value": "{md.sys.color.secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Sheet side docked focus indicator color"
                 }
               }
             },
             "container": {
+              "$description": "Container",
               "width": {
                 "$value": "256px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked container width"
               },
               "height": {
                 "$value": "100px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked container height"
               },
               "surface-tint-layer": {
                 "color": {
                   "$value": "{md.sys.color.surface-tint}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Sheet side docked container surface tint layer color",
+                  "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
                 }
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.none}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked container shape"
               },
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet side docked container color",
+                "$deprecated": " Deprecated as part of the update from opacity based surfaces to tonal surfaces. Use “md.comp.sheet.side.docked.modal.container.color” or “md.comp.sheet.side.docked.standard.container.color” depending on intended configuration."
               }
             },
             "standard": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Sheet side docked standard container color"
                 },
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet side docked standard container elevation"
                 }
               }
             },
             "modal": {
               "container": {
+                "$description": "Container",
                 "shape": {
                   "$value": "{md.sys.shape.corner.large.start}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet side docked modal container shape"
                 },
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Sheet side docked modal container elevation"
                 },
                 "color": {
                   "$value": "{md.sys.color.surface-container-low}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Sheet side docked modal container color"
                 }
               }
             },
             "action": {
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action pressed label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Sheet side docked action pressed state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action focus label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Sheet side docked action focus state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action hover label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Sheet side docked action hover state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Sheet side docked action hover state layer color"
                   }
                 }
               }
             },
             "divider": {
+              "$description": "Divider",
               "color": {
                 "$value": "{md.sys.color.outline}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet side docked divider color"
               }
             },
             "headline": {
+              "$description": "Headline",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.sheet.side.docked.headline.font}",
@@ -145,39 +185,48 @@
                   "lineHeight": "{md.comp.sheet.side.docked.headline.line-height}",
                   "letterSpacing": "{md.comp.sheet.side.docked.headline.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Sheet side docked headline type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.title-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Sheet side docked headline font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.title-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Sheet side docked headline weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.title-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked headline size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.title-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked headline line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.title-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side docked headline tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Sheet side docked headline color"
               }
             }
           },
           "detached": {
             "container": {
+              "$description": "Container",
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Sheet side detached container shape"
               }
             }
           }

@@ -2,37 +2,44 @@
   "md": {
     "comp": {
       "search-view": {
+        "$description": "For baseline search view and expressive search when activated.",
         "contained": {
+          "$description": "Contained (expressive)",
           "background": {
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view contained background color"
             }
           },
           "docked": {
             "results": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search view contained docked results shape"
               }
             },
             "bar": {
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search view contained docked bar shape"
               }
             },
             "bar-results": {
               "gap": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search view contained docked bar results gap"
               }
             }
           },
           "icon-label": {
             "gap": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view contained icon label gap"
             }
           },
           "full-screen": {
@@ -40,33 +47,40 @@
               "container": {
                 "height": {
                   "$value": "56px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Search view contained full screen bar container height"
                 }
               }
             }
           },
           "trailing-margin": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search view contained trailing margin"
           },
           "leading-margin": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search view contained leading margin"
           }
         },
         "container": {
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search view container background elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-high}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search view container color"
           },
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           }
         },
@@ -74,27 +88,33 @@
           "input-text": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view header input text color"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header input text size"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Search view header input text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header input text tracking"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header input text line height"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Search view header input text font"
             },
             "type": {
               "$value": {
@@ -104,25 +124,30 @@
                 "lineHeight": "{md.comp.search-view.header.input-text.line-height}",
                 "letterSpacing": "{md.comp.search-view.header.input-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Search view header input text type"
             }
           },
           "supporting-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view header supporting text color"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Search view header supporting text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header supporting text tracking"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header supporting text size"
             },
             "type": {
               "$value": {
@@ -132,27 +157,32 @@
                 "lineHeight": "{md.comp.search-view.header.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.search-view.header.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Search view header supporting text type"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Search view header supporting text font"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view header supporting text line height"
             }
           },
           "leading-icon": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view header leading icon color"
             }
           },
           "trailing-icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search view header trailing icon color"
             }
           }
         },
@@ -160,14 +190,16 @@
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view full screen container shape"
             }
           },
           "header": {
             "container": {
               "height": {
                 "$value": "72px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search view full screen header container height"
               }
             }
           }
@@ -175,47 +207,55 @@
         "trailing-icon": {
           "label-trailing-icon-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search view trailing icon label trailing icon space"
           }
         },
         "leading-icon": {
           "leading-icon-label-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search view leading icon leading icon label space"
           }
         },
         "trailing-space": {
           "$value": "16px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Search view trailing space"
         },
         "leading-space": {
           "$value": "16px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Search view leading space"
         },
         "docked": {
           "header": {
             "container": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search view docked header container height"
               }
             }
           },
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.extra-large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search view docked container shape"
             }
           }
         },
         "divider": {
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search view divider color"
           }
         }
       },
       "search-bar": {
+        "$description": "For baseline search bar and expressive search.",
         "supporting-text": {
           "type": {
             "$value": {
@@ -225,120 +265,146 @@
               "lineHeight": "{md.comp.search-bar.supporting-text.line-height}",
               "letterSpacing": "{md.comp.search-bar.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Search bar supporting text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Search bar supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Search bar supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search bar supporting text color"
           }
         },
         "contained": {
+          "$description": "Contained (expressive)",
           "motion": {
             "spring": {
               "$value": "{md.sys.motion.spring.fast.spatial}",
-              "$type": "other"
+              "$type": "other",
+              "$description": "Search bar contained motion"
             }
           },
           "trailing-actions": {
             "trailing-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained trailing actions trailing space"
             },
             "leading-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained trailing actions leading space"
             },
             "gap": {
               "$value": "undefinedpx",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained trailing actions gap"
             }
           },
           "avatar": {
             "target-size": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained avatar target size"
             }
           },
           "no-actions": {
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained no actions trailing space"
             },
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained no actions leading space"
             }
           },
           "icon-label": {
             "gap": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar contained icon label gap"
             }
           },
           "trailing-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar contained trailing space"
           },
           "leading-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar contained leading space"
           },
           "trailing-margin": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar contained pane trailing margin"
           },
           "leading-margin": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar contained pane leading margin"
           }
         },
         "trailing-icon": {
           "label-trailing-icon-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar trailing icon label trailing icon space"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search bar trailing icon color"
           }
         },
         "leading-icon": {
           "leading-icon-label-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar leading icon leading icon label space"
           },
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search bar leading icon color"
           }
         },
         "trailing-space": {
           "$value": "16px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Search bar trailing space"
         },
         "leading-space": {
           "$value": "16px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Search bar leading space"
         },
         "input-text": {
           "type": {
@@ -349,124 +415,152 @@
               "lineHeight": "{md.comp.search-bar.input-text.line-height}",
               "letterSpacing": "{md.comp.search-bar.input-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Search bar input text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Search bar input text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Search bar input text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar input text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar input text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar input text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search bar input text color"
           }
         },
         "icon": {
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar icon size"
           }
         },
         "container": {
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar container shape"
           },
           "height": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar container height"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-high}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Search bar container color"
           }
         },
         "avatar": {
           "size": {
             "$value": "30px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar avatar size"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Search bar avatar shape"
           }
         },
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Search bar focus indicator thickness"
             },
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Search bar focus indicator offset"
               }
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar focus indicator color"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed",
           "state-layer": {
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Search bar pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar pressed state layer color"
             }
           },
           "supporting-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar pressed supporting text color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Search bar hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar hover state layer color"
             }
           },
           "supporting-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Search bar hover supporting text color"
             }
           }
         }

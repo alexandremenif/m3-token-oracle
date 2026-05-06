@@ -2,34 +2,43 @@
   "md": {
     "comp": {
       "button": {
+        "$description": "This token set is no longer recommended. Baseline GM3 tokens for the button. For expressive, make the button using a size (md.comp.button.large) and color (md.comp.button.filled) token set.",
         "elevated": {
+          "$description": "For elevated buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated hovered icon color"
               }
             }
           },
@@ -37,78 +46,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated label color - toggle (selected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused icon color - toggle (selected)"
                 }
               }
             }
@@ -117,78 +141,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated label color - toggle (unselected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated hovered icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated pressed icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button elevated focused icon color - toggle (unselected)"
                 }
               }
             }
@@ -196,235 +235,283 @@
           "container": {
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated shadow color"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button elevated elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button elevated icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated disabled icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button elevated focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button elevated focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button elevated focused icon color"
               }
             }
           }
         },
         "tonal": {
+          "$description": "For tonal buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal hovered icon color"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal container color"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button tonal elevation"
             }
           },
           "unselected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal container color - toggle (unselected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -433,78 +520,93 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal container color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button tonal pressed icon color - toggle (selected)"
                 }
               }
             }
@@ -512,128 +614,155 @@
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button tonal icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal disabled icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button tonal pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button tonal pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button tonal pressed icon color"
               }
             }
           }
         },
         "filled": {
+          "$description": "For filled buttons.",
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled hovered container elevation",
+                "$deprecated": "No longer part of the design spec"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled hovered container state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled hovered icon color"
               }
             }
           },
@@ -641,78 +770,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled label color - toggle (selected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed icon color - toggle (selected)"
                 }
               }
             }
@@ -721,78 +865,93 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled label color - toggle (unselected)"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed container state layer color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button filled pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -800,205 +959,246 @@
           "container": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled container color"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button filled elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button filled icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled disabled container elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled disabled icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled focused container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled focused container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button filled pressed container state layer opacity"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button filled pressed container state layer elevation"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button filled pressed icon color"
               }
             }
           }
         },
         "outlined": {
+          "$description": "For outlined buttons.",
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined outline color"
             }
           },
           "selected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.inverse-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined container color - toggle (selected)"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined label color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed container state layer color - toggle (selected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed label color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed icon color - toggle (selected)"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "container": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined disabled container color (selected)"
                 }
               }
             }
@@ -1006,105 +1206,125 @@
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined label color"
             }
           },
           "unselected": {
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined label color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused container state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed container state layer color - toggle (unselected)"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed outline color - toggle (unselected)"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed label color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined pressed icon color - toggle (unselected)"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Button outlined disabled outline color (unselected)"
                 }
               }
             }
@@ -1112,116 +1332,139 @@
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Button outlined icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled outline color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined disabled label color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined hovered state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined focused container state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed container state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Button outlined pressed container state layer opacity"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed outline color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Button outlined pressed icon color"
               }
             }
           }
@@ -1229,299 +1472,356 @@
       },
       "split-button": {
         "xsmall": {
+          "$description": "For XS split buttons.",
           "trailing-button": {
             "inner-corner": {
               "selected": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Split button xsmall trailing button inner corner selected size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "22px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xsmall trailing button icon size"
               }
             },
             "trailing-space": {
               "$value": "13px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall trailing button trailing space"
             },
             "leading-space": {
               "$value": "13px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall trailing button leading space"
             }
           },
           "inner-corner": {
             "pressed": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xsmall inner corner pressed size"
               }
             },
             "hovered": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xsmall inner corner hovered size"
               }
             },
             "corner-size": {
               "$value": "{md.sys.shape.corner-value.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall inner corner size"
             }
           },
           "outer-corner": {
             "corner-size": {
               "$value": "50px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall outer corner size"
             }
           },
           "leading-button": {
             "leading-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall leading button leading space"
             },
             "trailing-space": {
               "$value": "10px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall leading button trailing space"
             }
           },
           "container": {
             "height": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xsmall container shape"
             }
           },
           "between-space": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Split button xsmall between space"
           }
         },
         "small": {
+          "$description": "For small split buttons.",
           "trailing-button": {
             "inner-corner": {
               "selected": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Split button small trailing button inner corner selected size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "22px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button small trailing button icon size"
               }
             },
             "leading-space": {
               "$value": "13px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small trailing button leading space"
             },
             "trailing-space": {
               "$value": "13px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small trailing button trailing space"
             }
           },
           "inner-corner": {
             "pressed": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button small inner corner pressed size"
               }
             },
             "hovered": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button small inner corner hovered size"
               }
             },
             "corner-size": {
               "$value": "{md.sys.shape.corner-value.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small inner corner size"
             }
           },
           "container": {
             "height": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small container shape"
             }
           },
           "between-space": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Split button small between space"
           },
           "leading-button": {
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small leading button leading space"
             },
             "trailing-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button small leading button trailing space"
             }
           }
         },
         "medium": {
+          "$description": "For medium split buttons.",
           "trailing-button": {
             "inner-corner": {
               "selected": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Split button medium trailing button inner corner selected size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "26px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button medium trailing button icon size"
               }
             },
             "leading-space": {
               "$value": "15px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium trailing button leading space"
             },
             "trailing-space": {
               "$value": "15px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium trailing button trailing space"
             }
           },
           "inner-corner": {
             "pressed": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button medium inner corner pressed size"
               }
             },
             "hovered": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button medium inner corner hovered size"
               }
             },
             "corner-size": {
               "$value": "{md.sys.shape.corner-value.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium inner corner size"
             }
           },
           "container": {
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium container shape"
             }
           },
           "between-space": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Split button medium between space"
           },
           "leading-button": {
             "leading-space": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium leading button leading space"
             },
             "trailing-space": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button medium leading button trailing space"
             }
           }
         },
         "large": {
+          "$description": "For large split buttons.",
           "trailing-button": {
             "inner-corner": {
               "selected": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Split button large trailing button inner corner selected size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "38px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button large trailing button icon size"
               }
             },
             "leading-space": {
               "$value": "29px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large trailing button leading space"
             },
             "trailing-space": {
               "$value": "29px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large trailing button trailing space"
             }
           },
           "inner-corner": {
             "pressed": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button large inner corner pressed size"
               }
             },
             "hovered": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button large inner corner hovered size"
               }
             },
             "corner-size": {
               "$value": "{md.sys.shape.corner-value.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large inner corner size"
             }
           },
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large container shape"
             },
             "height": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large container height"
             }
           },
           "between-space": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Split button large between space"
           },
           "leading-button": {
             "leading-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large leading button leading space"
             },
             "trailing-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button large leading button trailing space"
             }
           }
         },
         "xlarge": {
+          "$description": "For XL split buttons.",
           "inner-corner": {
             "corner-size": {
               "$value": "{md.sys.shape.corner-value.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge inner corner size"
             },
             "hovered": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xlarge inner corner hovered size"
               }
             },
             "pressed": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xlarge inner corner pressed size"
               }
             }
           },
@@ -1530,47 +1830,56 @@
               "selected": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Split button xlarge trailing button inner corner selected size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "50px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Split button xlarge trailing button icon size"
               }
             },
             "leading-space": {
               "$value": "43px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge trailing button leading space"
             },
             "trailing-space": {
               "$value": "43px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge trailing button trailing space"
             }
           },
           "container": {
             "height": {
               "$value": "136px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge container shape"
             }
           },
           "between-space": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Split button xlarge between space"
           },
           "leading-button": {
             "leading-space": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge leading button leading space"
             },
             "trailing-space": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Split button xlarge leading button trailing space"
             }
           }
         }

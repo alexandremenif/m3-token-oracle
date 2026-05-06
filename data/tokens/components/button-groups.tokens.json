@@ -4,11 +4,13 @@
       "button-group": {
         "connected": {
           "xlarge": {
+            "$description": "For XL connected button groups.",
             "selected": {
               "inner-corner": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected xlarge selected inner corner size"
                 }
               }
             },
@@ -16,37 +18,44 @@
               "inner-corner": {
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected xlarge pressed inner corner size"
                 }
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xlarge inner corner size"
               }
             },
             "container": {
               "height": {
                 "$value": "136px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xlarge container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xlarge container shape"
               }
             },
             "between-space": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group connected xlarge space between buttons"
             }
           },
           "large": {
+            "$description": "For large connected button groups.",
             "pressed": {
               "inner-corner": {
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected large pressed inner corner size"
                 }
               }
             },
@@ -54,37 +63,44 @@
               "inner-corner": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected large selected inner corner size"
                 }
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected large inner corner size"
               }
             },
             "container": {
               "height": {
                 "$value": "96px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected large container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected large container shape"
               }
             },
             "between-space": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group connected large space between buttons"
             }
           },
           "medium": {
+            "$description": "For medium connected button groups.",
             "selected": {
               "inner-corner": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected medium selected inner corner size"
                 }
               }
             },
@@ -92,37 +108,44 @@
               "inner-corner": {
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected medium pressed inner corner size"
                 }
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected medium inner corner size"
               }
             },
             "container": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected medium container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected medium container shape"
               }
             },
             "between-space": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group connected medium space between buttons"
             }
           },
           "small": {
+            "$description": "For small connected button groups.",
             "selected": {
               "inner-corner": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected small selected inner corner size"
                 }
               }
             },
@@ -130,37 +153,44 @@
               "inner-corner": {
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected small pressed inner corner size"
                 }
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected small inner corner size"
               }
             },
             "container": {
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected small container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected small container shape"
               }
             },
             "between-space": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group connected small space between buttons"
             }
           },
           "xsmall": {
+            "$description": "For XS connected button groups.",
             "selected": {
               "inner-corner": {
                 "corner-size": {
                   "$value": "50px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected xsmall selected inner corner size"
                 }
               }
             },
@@ -168,52 +198,62 @@
               "inner-corner": {
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Button group connected xsmall pressed inner corner size"
                 }
               }
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xsmall inner corner size"
               }
             },
             "container": {
               "height": {
                 "$value": "32px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xsmall container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group connected xsmall container shape"
               }
             },
             "between-space": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group connected xsmall space between buttons"
             }
           }
         },
         "standard": {
           "xsmall": {
+            "$description": "For XS standard button groups.",
             "pressed": {
+              "$description": "Pressed",
               "item": {
                 "width": {
                   "motion": {
                     "spring": {
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group xsmall pressed motion spring dampening"
                       },
                       "stiffness": {
                         "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group xsmall pressed motion spring stiffness"
                       }
                     }
                   },
                   "multiplier": {
                     "$value": "15px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Button group xsmall pressed width multiplier"
                   }
                 }
               }
@@ -221,33 +261,40 @@
             "container": {
               "height": {
                 "$value": "32px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group xsmall container height"
               }
             },
             "between-space": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group xsmall between space"
             }
           },
           "small": {
+            "$description": "For small standard button groups.",
             "pressed": {
+              "$description": "Pressed",
               "item": {
                 "width": {
                   "motion": {
                     "spring": {
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group small pressed motion spring dampening"
                       },
                       "stiffness": {
                         "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group small pressed motion spring stiffness"
                       }
                     }
                   },
                   "multiplier": {
                     "$value": "15px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Button group small pressed width multiplier"
                   }
                 }
               }
@@ -255,33 +302,40 @@
             "container": {
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group small container height"
               }
             },
             "between-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group small between space"
             }
           },
           "medium": {
+            "$description": "For medium standard button groups.",
             "pressed": {
+              "$description": "Pressed",
               "item": {
                 "width": {
                   "motion": {
                     "spring": {
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group medium pressed motion spring dampening"
                       },
                       "stiffness": {
                         "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group medium pressed motion spring stiffness"
                       }
                     }
                   },
                   "multiplier": {
                     "$value": "15px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Button group medium pressed width multiplier"
                   }
                 }
               }
@@ -289,33 +343,40 @@
             "container": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group medium container height"
               }
             },
             "between-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group medium between space"
             }
           },
           "large": {
+            "$description": "For large standard button groups.",
             "pressed": {
+              "$description": "Pressed",
               "item": {
                 "width": {
                   "motion": {
                     "spring": {
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group large pressed motion spring dampening"
                       },
                       "stiffness": {
                         "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group large pressed motion spring stiffness"
                       }
                     }
                   },
                   "multiplier": {
                     "$value": "15px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Button group large pressed width multiplier"
                   }
                 }
               }
@@ -323,33 +384,40 @@
             "container": {
               "height": {
                 "$value": "96px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group large container height"
               }
             },
             "between-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group large between space"
             }
           },
           "xlarge": {
+            "$description": "For XL standard button groups.",
             "pressed": {
+              "$description": "Pressed",
               "item": {
                 "width": {
                   "motion": {
                     "spring": {
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group xlarge pressed motion spring dampening"
                       },
                       "stiffness": {
                         "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                        "$type": "duration"
+                        "$type": "duration",
+                        "$description": "Button group xlarge pressed motion spring stiffness"
                       }
                     }
                   },
                   "multiplier": {
                     "$value": "15px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Button group xlarge pressed width multiplier"
                   }
                 }
               }
@@ -357,12 +425,14 @@
             "container": {
               "height": {
                 "$value": "136px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Button group xlarge container height"
               }
             },
             "between-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Button group xlarge between space"
             }
           }
         }

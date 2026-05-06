@@ -2,35 +2,43 @@
   "md": {
     "comp": {
       "checkbox": {
+        "$description": "For checkboxes.",
         "unselected": {
           "error": {
             "focus": {
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox unselected error focus outline color"
                 },
                 "width": {
                   "$value": "2px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox unselected error focusd outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 }
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected error outline color"
               }
             },
             "pressed": {
               "outline": {
                 "width": {
                   "$value": "2px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox unselected error pressed outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 },
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox unselected error pressed outline color"
                 }
               }
             },
@@ -38,11 +46,14 @@
               "outline": {
                 "width": {
                   "$value": "2px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox unselected error hover outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 },
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox unselected error hover outline color"
                 }
               }
             }
@@ -50,112 +61,147 @@
           "outline": {
             "width": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Checkbox unselected outline width"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Checkbox unselected outline color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected pressed icon color",
+                "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
               }
             },
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox unselected pressed outline width"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected pressed outline color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox unselected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected pressed state layer color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected focus icon color",
+                "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
               }
             },
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox unselected focus outline width"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected focus outline color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox unselected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected hover icon color",
+                "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
               }
             },
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox unselected hover outline width"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected hover outline color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox unselected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Checkbox unselected icon color",
+              "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox unselected disabled outline width"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox unselected disabled outline color"
               }
             }
           }
@@ -165,311 +211,408 @@
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Checkbox focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Checkbox focus indicator color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "width": {
             "$value": "18px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox container width",
+            "$deprecated": "Combining height and width into a single size token"
           },
           "height": {
             "$value": "18px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox container height",
+            "$deprecated": "Combining height and width into a single size token"
           },
           "shape": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox container shape"
           },
           "size": {
             "$value": "18px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox container size"
           }
         },
         "selected": {
           "error": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected error container color"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "outline": {
                 "width": {
                   "$value": "undefinedpx",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox selected error pressed outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 }
               },
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error pressed icon color"
                 }
               },
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error pressed container color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "outline": {
                 "width": {
                   "$value": "undefinedpx",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox selected error focus outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 }
               },
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error focus icon color"
                 }
               },
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error focus container color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "outline": {
                 "width": {
                   "$value": "undefinedpx",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox selected error hover outline width",
+                  "$deprecated": "Redundant values. Please use md.comp.checkbox.unselected.outline.width or md.comp.checkbox.selected.outline.width tokens instead."
                 }
               },
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error hover icon color"
                 }
               },
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Checkbox selected error hover container color"
                 }
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected error icon color"
               }
             }
           },
           "outline": {
             "width": {
               "$value": "undefinedpx",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Checkbox selected outline width"
             }
           },
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Checkbox selected container color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "outline": {
               "width": {
                 "$value": "undefinedpx",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox selected pressed outline width"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected pressed container color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox selected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected pressed state layer color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected pressed icon color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "outline": {
               "width": {
                 "$value": "undefinedpx",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox selected focus outline width"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected focus container color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox selected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "outline": {
               "width": {
                 "$value": "undefinedpx",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Checkbox selected hover outline width"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected hover container color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox selected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected hover state layer color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected disabled icon color"
               }
             },
             "container": {
+              "$description": "Container",
               "outline": {
                 "width": {
                   "$value": "undefinedpx",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Checkbox selected disabled container outline width"
                 }
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox selected disabled container color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Checkbox selected icon color"
             }
           }
         },
         "error": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox error focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox error focus state layer color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox error pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox error pressed state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Checkbox error hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox error hover state layer color"
               }
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "unselected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox disabled unselected icon color",
+                "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
               }
             }
           },
           "selected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Checkbox disabled selected icon color",
+                "$deprecated": "Checkbox changed how rendering was specified, if these are needed, copy to your own tokens."
               }
             }
           }
         },
         "state-layer": {
+          "$description": "State layer",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox state layer shape"
           },
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox state layer size"
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "18px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Checkbox icon size"
           }
         }
       }

@@ -2,149 +2,190 @@
   "md": {
     "comp": {
       "switch": {
+        "$description": "For switches.",
         "unselected": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "track": {
+              "$description": "Track",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Switch unselected pressed track outline color"
                 }
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected pressed track color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected pressed icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch unselected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected pressed state layer color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected pressed handle color"
               }
             }
           },
           "track": {
+            "$description": "Track",
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch unselected track color"
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch track outline color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected focus icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch unselected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected focus state layer color"
               }
             },
             "track": {
+              "$description": "Track",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Switch unselected focus track outline color"
                 }
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected focus track color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected focus handle color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected hover icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch unselected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected hover state layer color"
               }
             },
             "track": {
+              "$description": "Track",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Switch unselected hover track outline color"
                 }
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected hover track color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch unselected hover handle color"
               }
             }
           },
           "handle": {
+            "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch unselected handle color"
             },
             "width": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch unselected handle width"
             },
             "height": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch unselected handle height"
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch unselected icon size"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch unselected icon color"
             }
           }
         },
@@ -152,267 +193,347 @@
           "indicator": {
             "offset": {
               "$value": "{md.sys.state.focus-indicator.outer-offset}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch focus indicator offset"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch focus indicator color"
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch focus indicator thickness"
             }
           }
         },
         "selected": {
           "track": {
+            "$description": "Track",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch selected track color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected pressed icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch selected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected pressed state layer color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected pressed handle color"
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected pressed track color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected focus icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch selected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected focus state layer color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected focus handle color"
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected focus track color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected hover icon color"
               }
             },
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Switch selected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected hover state layer color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected hover handle color"
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch selected hover track color"
               }
             }
           },
           "handle": {
+            "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch selected handle color"
             },
             "width": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch selected handle width"
             },
             "height": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch selected handle height"
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch selected icon size"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Switch selected icon color"
             }
           }
         },
         "track": {
+          "$description": "Track",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch track shape"
           },
           "outline": {
             "width": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch track outline width"
             }
           },
           "width": {
             "$value": "52px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch track width"
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch track height"
           }
         },
         "handle": {
+          "$description": "Handle",
           "width": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch handle width",
+            "$deprecated": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
           },
           "height": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch handle height",
+            "$deprecated": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level1}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch handle elevation",
+            "$deprecated": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Switch handle shadow color",
+            "$deprecated": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch handle shape"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "handle": {
+            "$description": "Handle",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch disabled handle elevation",
+              "$deprecated": "The Material Switch component has been updated to a new design. Deprecated tokens are no longer required, new tokens have been added and token values updated. The new tokens only correspond to the new design"
             }
           },
           "unselected": {
             "track": {
+              "$description": "Track",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Switch disabled unselected track outline color"
                 }
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled unselected track color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled unselected icon color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled unselected handle color"
               }
             }
           },
           "selected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled selected icon color"
               }
             },
             "handle": {
+              "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled selected handle color"
               }
             },
             "track": {
+              "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Switch disabled selected track color"
               }
             }
           }
         },
         "state-layer": {
+          "$description": "State layer",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch state layer shape"
           },
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Switch state layer size"
           }
         },
         "pressed": {
           "handle": {
+            "$description": "Handle",
             "width": {
               "$value": "28px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch pressed handle width"
             },
             "height": {
               "$value": "28px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch pressed handle height"
             }
           }
         },
         "with-icon": {
           "handle": {
+            "$description": "Handle",
             "width": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch with icon handle width"
             },
             "height": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Switch with icon handle height"
             }
           }
         }

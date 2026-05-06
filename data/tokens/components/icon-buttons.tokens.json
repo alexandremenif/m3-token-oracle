@@ -2,684 +2,1022 @@
   "md": {
     "comp": {
       "filled-tonal-icon-button": {
+        "$description": "This token set is deprecated. Use `md.comp.icon-button.tonal` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.icon-button.tonal` instead.",
         "toggle": {
           "selected": {
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected pressed icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected pressed state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected focus icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected focus state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected hover icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle selected hover state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal icon button toggle selected icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
               }
             }
           },
           "unselected": {
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected pressed icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected pressed state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected focus icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected focus state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected hover icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled tonal icon button toggle unselected hover state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled tonal icon button toggle unselected icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
               }
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button pressed icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal icon button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button focus icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal icon button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled tonal icon button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled tonal icon button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button hover icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled tonal icon button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button disabled icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button disabled container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "icon": {
+          "$description": "[Deprecated] Icon",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.on-secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled tonal icon button icon color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           },
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal icon button icon size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           }
         },
         "selected": {
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button selected container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "unselected": {
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled tonal icon button unselected container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled tonal icon button container color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal icon button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal icon button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           },
           "width": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal icon button container width",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.tonal or md.comp.icon-button.(size) set instead."
           },
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled tonal icon button container size",
+            "$deprecated": "Deprecating in place of width and height tokens"
           }
         }
       },
       "filled-icon-button": {
+        "$description": "This token set is deprecated. Use `md.comp.icon-button.filled` instead.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.icon-button.filled` instead.",
         "toggle": {
           "selected": {
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle selected pressed icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle selected pressed state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle selected focus icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle selected focus state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle selected hover icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button hover state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled icon button toggle selected icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
               }
             }
           },
           "unselected": {
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle unselected pressed icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle unselected pressed state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle unselected focus icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle unselected focus state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "icon": {
+                "$description": "[Deprecated] Icon",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button toggle unselected hover icon color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               },
               "state-layer": {
+                "$description": "[Deprecated] State layer",
+                "$deprecated": true,
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled icon button hover state layer color",
+                  "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
                 }
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled icon button toggle unselected icon color",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
               }
             }
           }
         },
         "pressed": {
+          "$description": "[Deprecated] Pressed (ripple)",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button pressed icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button pressed state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled icon button pressed state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "focus": {
+          "$description": "[Deprecated] Focused",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button focus icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button focus state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled icon button focus state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled icon button focus indicator offset",
+                "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled icon button focus indicator thickness",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button focus indicator color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "hover": {
+          "$description": "[Deprecated] Hovered",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button hover icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           },
           "state-layer": {
+            "$description": "[Deprecated] State layer",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button hover state layer color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             },
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled icon button hover state layer opacity",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "disabled": {
+          "$description": "[Deprecated] Disabled",
+          "$deprecated": true,
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button disabled icon color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           },
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button disabled container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "icon": {
+          "$description": "[Deprecated] Icon",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.on-primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled icon button icon color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           },
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled icon button icon size",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           }
         },
         "selected": {
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button selected container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "unselected": {
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled icon button unselected container color",
+              "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
             }
           }
         },
         "container": {
+          "$description": "[Deprecated] Container",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled icon button container color",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled icon button container shape",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled icon button container height",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           },
           "width": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled icon button container width",
+            "$deprecated": "This token is deprecated. Use the corresponding token from either the md.comp.icon-button.filled or md.comp.icon-button.(size) set instead."
           },
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled icon button container size",
+            "$deprecated": "Deprecating in place of width and height tokens"
           }
         }
       },
       "icon-button": {
+        "$description": "This token set is not recommended. For baseline icon buttons. For expressive, use a size `md.comp.icon-button.small` and color `md.comp.icon-button.filled` token set instead.",
         "outlined": {
+          "$description": "For outlined icon buttons.",
           "selected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.inverse-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined hovered state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined focused state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined pressed state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined pressed icon color - toggle (selected)"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "container": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined disabled container color (selected)"
                 }
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button outlined hovered state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button outlined focused state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined focused icon color"
               }
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button outlined icon color"
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button outlined color"
             }
           },
           "unselected": {
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined hovered state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined focused state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined pressed state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined pressed icon color - toggle (unselected)"
                 }
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined color - toggle (unselected)"
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.outline-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button outlined disabled outline color (unselected)"
                 }
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button outlined pressed state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined pressed icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined disabled outline color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button outlined disabled icon color"
               }
             }
           }
@@ -689,45 +1027,54 @@
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button focus indicator color"
             }
           }
         },
         "selected": {
           "hovered": {
+            "$description": "Hovered",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered icon color - toggle (selected)"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered state layer color - toggle (selected)"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused icon color - toggle (selected)"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused state layer color - toggle (selected)"
               }
             }
           },
@@ -735,299 +1082,400 @@
             "shape": {
               "square": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button selected container shape square"
               },
               "round": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button selected container shape round"
               }
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button container color - toggle (selected)"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button icon color - toggle (selected)"
             }
           },
           "pressed": {
+            "$description": "Pressed",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed state layer color - toggle (selected)"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button selected pressed state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed icon color - toggle (selected)"
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button selected hover state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button selected hover state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button selected hover icon color",
+                "$deprecated": "Token is deprecated."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button selected focus state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button selected focus state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button selected focus icon color",
+                "$deprecated": "Token is deprecated."
               }
             }
           }
         },
         "unselected": {
           "hovered": {
+            "$description": "Hovered",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered icon color - toggle (unselected)"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered state layer color - toggle (unselected)"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused icon color - toggle (unselected)"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused state layer color - toggle (unselected)"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button container color - toggle (unselected)"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button icon color - toggle (unselected)"
             }
           },
           "pressed": {
+            "$description": "Pressed",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed state layer color - toggle (unselected)"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button unselected pressed state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed icon color - toggle (unselected)"
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button unselected hover state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button icon unselected hover state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button unselected hover icon color",
+                "$deprecated": "Token is deprecated."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button unselected focus state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button unselected focus state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button unselected focus icon color",
+                "$deprecated": "Token is deprecated."
               }
             }
           }
         },
         "focused": {
+          "$description": "Focused",
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button focused icon color"
             }
           },
           "state-layer": {
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Icon button focused state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button focused state layer color"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed",
           "container": {
             "corner-size": {
               "motion": {
                 "spring": {
                   "stiffness": {
                     "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                    "$type": "duration"
+                    "$type": "duration",
+                    "$description": "Icon button shape spring animation stiffness"
                   },
                   "damping": {
                     "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                    "$type": "duration"
+                    "$type": "duration",
+                    "$description": "Icon button shape spring animation damping"
                   }
                 }
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button shape pressed morph"
             }
           },
           "state-layer": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button pressed state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Icon button pressed state layer opacity"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button pressed icon color"
             }
           }
         },
         "default": {
           "trailing-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button default trailing space"
           },
           "leading-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button default leading space"
           }
         },
         "xsmall": {
+          "$description": "For XS icon buttons.",
           "default": {
             "leading-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall default leading space"
             },
             "trailing-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall default trailing space"
             }
           },
           "container": {
             "shape": {
               "square": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xsmall container shape square"
               },
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xsmall container shape round"
               }
             },
             "height": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall container height"
             }
           },
           "wide": {
             "trailing-space": {
               "$value": "10px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall wide trailing space"
             },
             "leading-space": {
               "$value": "10px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall wide leading space"
             }
           },
           "narrow": {
             "trailing-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall narrow trailing space"
             },
             "leading-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall narrow leading space"
             }
           },
           "icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xsmall icon size"
             }
           },
           "outlined": {
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xsmall outline width"
               }
             }
           },
@@ -1035,18 +1483,21 @@
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xsmall shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button xsmall shape spring animation stiffness"
                     },
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button xsmall shape spring animation damping"
                     }
                   }
                 }
@@ -1058,74 +1509,88 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button xsmall selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button xsmall selected container shape round"
                 }
               }
             }
           }
         },
         "small": {
+          "$description": "For small icon buttons.",
           "default": {
             "trailing-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small default trailing space"
             },
             "leading-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small default leading space"
             }
           },
           "container": {
             "height": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button small container shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button small container shape square"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small icon size"
             }
           },
           "narrow": {
             "leading-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small narrow leading space"
             },
             "trailing-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small narrow trailing space"
             }
           },
           "wide": {
             "leading-space": {
               "$value": "14px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small wide leading space"
             },
             "trailing-space": {
               "$value": "14px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button small wide trailing space"
             }
           },
           "outlined": {
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button small outline width"
               }
             }
           },
@@ -1133,18 +1598,21 @@
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button small shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button small shape spring animation stiffness"
                     },
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button small shape spring animation damping"
                     }
                   }
                 }
@@ -1156,74 +1624,88 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button small selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.medium}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button small selected container shape round"
                 }
               }
             }
           }
         },
         "medium": {
+          "$description": "For medium icon buttons.",
           "default": {
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium default trailing space"
             },
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium default leading space"
             }
           },
           "container": {
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button medium container shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button medium container shape square"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium icon size"
             }
           },
           "narrow": {
             "trailing-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium narrow trailing space"
             },
             "leading-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium narrow leading space"
             }
           },
           "wide": {
             "leading-space": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium wide leading space"
             },
             "trailing-space": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button medium wide trailing space"
             }
           },
           "outlined": {
             "outline": {
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button medium outline width"
               }
             }
           },
@@ -1231,18 +1713,21 @@
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button medium shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button medium shape spring animation stiffness"
                     },
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button medium shape spring animation damping"
                     }
                   }
                 }
@@ -1254,74 +1739,88 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button medium selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button medium selected container shape round"
                 }
               }
             }
           }
         },
         "large": {
+          "$description": "For large icon buttons.",
           "default": {
             "trailing-space": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large default trailing space"
             },
             "leading-space": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large default leading space"
             }
           },
           "container": {
             "height": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button large container shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.extra-large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button large container shape square"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large icon size"
             }
           },
           "narrow": {
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large narrow leading space"
             },
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large narrow trailing space"
             }
           },
           "wide": {
             "leading-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large wide leading space"
             },
             "trailing-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button large wide trailing space"
             }
           },
           "outlined": {
             "outline": {
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button large outline width"
               }
             }
           },
@@ -1329,18 +1828,21 @@
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button large shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button large shape spring animation stiffness"
                     },
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button large shape spring animation damping"
                     }
                   }
                 }
@@ -1352,74 +1854,88 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button large selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.extra-large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button large selected container shape round"
                 }
               }
             }
           }
         },
         "xlarge": {
+          "$description": "For XL icon buttons.",
           "default": {
             "trailing-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge default trailing space"
             },
             "leading-space": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge default leading space"
             }
           },
           "container": {
             "height": {
               "$value": "136px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge container height"
             },
             "shape": {
               "round": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xlarge container shape round"
               },
               "square": {
                 "$value": "{md.sys.shape.corner.extra-large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xlarge container shape square"
               }
             }
           },
           "icon": {
             "size": {
               "$value": "40px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge icon size"
             }
           },
           "narrow": {
             "leading-space": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge narrow leading space"
             },
             "trailing-space": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge narrow trailing space"
             }
           },
           "wide": {
             "leading-space": {
               "$value": "72px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge wide leading space"
             },
             "trailing-space": {
               "$value": "72px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button xlarge wide trailing space"
             }
           },
           "outlined": {
             "outline": {
               "width": {
                 "$value": "3px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xlarge outline width"
               }
             }
           },
@@ -1427,18 +1943,21 @@
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Icon button xlarge shape pressed morph"
               },
               "corner-size": {
                 "motion": {
                   "spring": {
                     "stiffness": {
                       "$value": "{md.sys.motion.spring.fast.spatial.stiffness}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button xlarge shape spring animation stiffness"
                     },
                     "damping": {
                       "$value": "{md.sys.motion.spring.fast.spatial.damping}",
-                      "$type": "duration"
+                      "$type": "duration",
+                      "$description": "Icon button xlarge shape spring animation damping"
                     }
                   }
                 }
@@ -1450,75 +1969,90 @@
               "shape": {
                 "square": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button xlarge selected container shape square"
                 },
                 "round": {
                   "$value": "{md.sys.shape.corner.extra-large}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Icon button xlarge selected container shape round"
                 }
               }
             }
           }
         },
         "filled": {
+          "$description": "For filled icon buttons.",
           "container": {
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button filled container color"
             }
           },
           "unselected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled hovered state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled focused state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled pressed state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -1527,54 +2061,65 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled hovered state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled focused state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled pressed state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button filled pressed icon color - toggle (selected)"
                 }
               }
             }
@@ -1582,74 +2127,90 @@
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button filled icon color"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled disabled container color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled disabled icon color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button filled hovered state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button filled focused state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button filled pressed state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button filled pressed icon color"
               }
             }
           }
@@ -1657,236 +2218,292 @@
         "container": {
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Icon button container color"
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button container height"
           },
           "shape": {
             "round": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button container shape round"
             },
             "square": {
               "$value": "{md.sys.shape.corner.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Icon button container shape square"
             }
           }
         },
         "icon": {
           "color": {
             "$value": "{md.sys.color.on-primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Icon button icon color"
           },
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button icon size"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "container": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button disabled container color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button disabled icon color"
             }
           }
         },
         "hovered": {
+          "$description": "Hovered",
           "state-layer": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button hovered state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Icon button hovered state layer opacity"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button hovered icon color"
             }
           }
         },
         "narrow": {
           "leading-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button narrow leading space"
           },
           "trailing-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button narrow trailing space"
           }
         },
         "wide": {
           "leading-space": {
             "$value": "14px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button wide leading space"
           },
           "trailing-space": {
             "$value": "14px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button wide trailing space"
           }
         },
         "state-layer": {
+          "$description": "[Deprecated] State layer",
+          "$deprecated": true,
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button state layer size",
+            "$deprecated": "Token is deprecated."
           },
           "width": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button state layer width",
+            "$deprecated": "Token is deprecated."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button state layer shape",
+            "$deprecated": "Token is deprecated."
           },
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Icon button state layer height",
+            "$deprecated": "Token is deprecated."
           }
         },
         "tonal": {
+          "$description": "For tonal icon buttons.",
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button tonal pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal pressed state layer color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button tonal focused state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal focused icon color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button tonal hovered state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal hovered icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal disabled icon color"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal disabled container color"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button tonal container color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button tonal icon color"
             }
           },
           "unselected": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal container color - toggle (unselected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal icon color - toggle (unselected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal hovered state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal focused state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal pressed state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal pressed icon color - toggle (unselected)"
                 }
               }
             }
@@ -1895,225 +2512,272 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal container color - toggle (selected)"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button tonal icon color - toggle (selected)"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal hovered state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal focused state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal pressed state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button tonal pressed icon color - toggle (selected)"
                 }
               }
             }
           }
         },
         "standard": {
+          "$description": "For standard icon buttons.",
           "disabled": {
+            "$description": "Disabled",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button disabled icon color"
               }
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Icon button icon color"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button hovered state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button focused state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Icon button pressed state layer opacity"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button pressed icon color"
               }
             }
           },
           "unselected": {
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button hovered state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button hovered icon color - toggle (unselected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button focused state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button focused icon color - toggle (unselected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button pressed state layer color - toggle (unselected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button pressed icon color - toggle (unselected)"
                 }
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button icon color - toggle (unselected)"
               }
             }
           },
           "selected": {
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button hovered state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button hovered icon color - toggle (selected)"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button focused state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button focused icon color - toggle (selected)"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button pressed state layer color - toggle (selected)"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Icon button pressed icon color - toggle (selected)"
                 }
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Icon button icon color - toggle (selected)"
               }
             }
           }

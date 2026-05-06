@@ -3,94 +3,112 @@
     "comp": {
       "toolbar": {
         "vibrant": {
+          "$description": "For vibrant docked and floating toolbars.",
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Toolbar vibrant container shape"
             },
             "color": {
               "$value": "{md.sys.color.primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar standard container color"
             }
           },
           "selected": {
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant selected label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant selected icon color"
               }
             },
             "button": {
               "container": {
                 "color": {
                   "$value": "{md.sys.color.surface-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": " Toolbar vibrant selected button container color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected pressed label color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected pressed icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected pressed state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected focused label color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected focused icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected focused state layer color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected hovered label color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected hovered icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar vibrant selected hovered state layer color"
                 }
               }
             }
@@ -98,177 +116,213 @@
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar vibrant label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar vibrant icon color"
             }
           },
           "button": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant button container color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar vibrant pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant pressed state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar vibrant focused state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant focused state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant focused icon color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar vibrant hovered state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant hovered state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant hovered label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant hovered icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar vibrant disabled icon color"
               }
             }
           }
         },
         "floating": {
+          "$description": "For floating toolbars.",
           "fab": {
+            "$description": "For floating toolbars with a FAB in them.",
             "medium": {
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Toolbar floating FAB medium container elevation"
                 },
                 "shape": {
                   "$value": "{md.sys.shape.corner.large-increased}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Toolbar floating FAB medium container shape"
                 },
                 "width": {
                   "$value": "80px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Toolbar floating FAB medium container width"
                 },
                 "height": {
                   "$value": "80px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Toolbar floating FAB medium container height"
                 }
               },
               "icon": {
                 "size": {
                   "$value": "28px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Toolbar floating FAB medium icon size"
                 }
               }
             },
             "icon": {
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Toolbar floating FAB icon size"
               }
             },
             "container": {
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Toolbar floating FAB container shape"
               },
               "width": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Toolbar floating FAB container width"
               },
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Toolbar floating FAB container height"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Toolbar floating FAB container elevation"
               }
             },
             "between-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Toolbar floating FAB space between toolbar and FAB"
             },
             "vibrant": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar floating FAB vibrant icon color"
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar floating FAB vibrant container color"
                 }
               }
             },
@@ -276,13 +330,15 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar floating FAB standard icon color"
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar floating FAB standard container color"
                 }
               }
             }
@@ -290,42 +346,53 @@
           "container": {
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar container elevation"
             },
             "leading-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar leading space"
             },
             "between-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar space between actions"
             },
             "external-padding": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar margin from screen edge",
+              "$deprecated": "Deprecating for a vertical and horizontal option"
             },
             "trailing-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar trailing space"
             },
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar container height",
+              "$deprecated": "Deprecating this for a vertical and horizontal variant"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Floating toolbar container shape"
             }
           },
           "vertical": {
             "container": {
               "width": {
                 "$value": "64px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Floating toolbar container height - vertical"
               },
               "external-space": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Floating toolbar margin from screen edge - vertical"
               }
             }
           },
@@ -333,11 +400,13 @@
             "container": {
               "height": {
                 "$value": "64px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Floating toolbar container height - horizontal"
               },
               "external-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Floating toolbar margin from screen edge - horizontal"
               }
             }
           },
@@ -347,19 +416,25 @@
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.surface-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Floating toolbar vibrant selected button container color",
+                    "$deprecated": "Deprecating this token here and putting it into the color token set"
                   }
                 },
                 "text": {
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Floating toolbar vibrant selected button text color",
+                    "$deprecated": "Deprecating this token here and putting it into the color token set"
                   }
                 },
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Floating toolbar vibrant selected button icon color",
+                    "$deprecated": "Deprecating this token here and putting it into the color token set"
                   }
                 }
               },
@@ -367,13 +442,17 @@
                 "text": {
                   "color": {
                     "$value": "{md.sys.color.on-primary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Floating toolbar vibrant unselected button text color ",
+                    "$deprecated": "Deprecating this token here and putting it into the color token set"
                   }
                 },
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-primary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Floating toolbar vibrant unselected button icon color ",
+                    "$deprecated": "Deprecating this token here and putting it into the color token set"
                   }
                 }
               }
@@ -381,7 +460,9 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Floating toolbar vibrant color",
+                "$deprecated": "Deprecating this token here and putting it into the color token set"
               }
             }
           },
@@ -389,33 +470,41 @@
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Floating toolbar standard color",
+                "$deprecated": "Deprecating this token here and putting it into the color token set"
               }
             }
           }
         },
         "standard": {
+          "$description": "For standard docked and floating toolbars.",
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar standard hovered state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard hovered state layer color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard hovered icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard hovered label color"
               }
             }
           },
@@ -424,239 +513,292 @@
               "container": {
                 "color": {
                   "$value": "{md.sys.color.secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": " Toolbar standard selected button container color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected pressed label color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected pressed icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected pressed state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected focused label color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected focused icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected focused state layer color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected hovered state layer color"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected hovered icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Toolbar standard selected hovered label color"
                 }
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard selected label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard selected icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar standard pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard pressed state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard pressed label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Toolbar standard focused state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard focused state layer color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard focused label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard focused icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard disabled label color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard disabled icon color"
               }
             }
           },
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Toolbar standard container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar standard container color"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar standard label color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Toolbar standard icon color"
             }
           },
           "button": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Toolbar standard button container color"
               }
             }
           }
         },
         "docked": {
+          "$description": "For docked toolbars.",
           "container": {
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Docked toolbar container color",
+              "$deprecated": "Moving this token to the color token set"
             },
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar container height"
             },
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar leading padding"
             },
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar trailing padding"
             },
             "max-spacing": {
               "$value": "32px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar max space between actions"
             },
             "min-spacing": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar min space between actions"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Docked toolbar container shape"
             }
           }
         }
       },
       "bottom-app-bar": {
+        "$description": "Baseline bottom app bar container tokens. For expressive, use `md.comp.toolbar.docked` and `md.comp.toolbar.standard` instead.",
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Bottom app bar container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "height": {
             "$value": "80px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Bottom app bar container height"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Bottom app bar container elevation"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Bottom app bar container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Bottom app bar container color"
           }
         },
         "with-fab": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "72px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Bottom app bar with FAB container height",
+              "$deprecated": "Bottom app bar design updated to use a single height for all configurations, with vertically centered content. Please use md.comp.bottom-app-bar.container.height instead"
             }
           }
         }

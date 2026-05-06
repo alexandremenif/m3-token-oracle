@@ -2,156 +2,206 @@
   "md": {
     "comp": {
       "radio-button": {
+        "$description": "For radio buttons.",
         "unselected": {
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button unselected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button unselected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Radio button icon unselected color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button unselected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button unselected pressed state layer color"
               }
             }
           }
         },
         "selected": {
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button selected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button selected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Radio button icon selected color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Radio button selected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button selected pressed state layer color"
               }
             }
           }
         },
         "state-layer": {
+          "$description": "State layer",
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Radio button state layer size"
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Radio button icon size"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "unselected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button disabled unselected icon color"
               }
             }
           },
           "selected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Radio button disabled selected icon color"
               }
             }
           }

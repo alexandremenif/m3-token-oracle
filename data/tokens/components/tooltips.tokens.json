@@ -2,26 +2,34 @@
   "md": {
     "comp": {
       "rich-tooltip": {
+        "$description": "For rich tooltips.",
         "action": {
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Rich tooltip action hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action hover state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action hover label text color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.rich-tooltip.action.label-text.font}",
@@ -30,95 +38,122 @@
                 "lineHeight": "{md.comp.rich-tooltip.action.label-text.line-height}",
                 "letterSpacing": "{md.comp.rich-tooltip.action.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Type style"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Rich tooltip action label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Rich tooltip action label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Rich tooltip action label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Rich tooltip action label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Rich tooltip action label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Rich tooltip action label text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Rich tooltip action focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action focus state layer color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Rich tooltip action pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Rich tooltip action pressed state layer color"
               }
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Rich tooltip container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.medium}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip container shape"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Rich tooltip container shadow color"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Rich tooltip container color"
           }
         },
         "supporting-text": {
+          "$description": "Supporting text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.rich-tooltip.supporting-text.font}",
@@ -127,34 +162,42 @@
               "lineHeight": "{md.comp.rich-tooltip.supporting-text.line-height}",
               "letterSpacing": "{md.comp.rich-tooltip.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style"
           },
           "font": {
             "$value": "{md.sys.typescale.body-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Rich tooltip supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Rich tooltip supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Rich tooltip supporting text color"
           }
         },
         "subhead": {
+          "$description": "Subhead",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.rich-tooltip.subhead.font}",
@@ -163,39 +206,49 @@
               "lineHeight": "{md.comp.rich-tooltip.subhead.line-height}",
               "letterSpacing": "{md.comp.rich-tooltip.subhead.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style"
           },
           "font": {
             "$value": "{md.sys.typescale.title-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Rich tooltip subhead font"
           },
           "weight": {
             "$value": "{md.sys.typescale.title-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Rich tooltip subhead weight"
           },
           "size": {
             "$value": "{md.sys.typescale.title-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip subhead size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.title-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip subhead line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.title-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Rich tooltip subhead tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Rich tooltip subhead color"
           }
         }
       },
       "plain-tooltip": {
+        "$description": "For plain tooltips.",
         "supporting-text": {
+          "$description": "Supporting text",
           "color": {
             "$value": "{md.sys.color.inverse-on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Plain tooltip supporting text color"
           },
           "type": {
             "$value": {
@@ -205,37 +258,46 @@
               "lineHeight": "{md.comp.plain-tooltip.supporting-text.line-height}",
               "letterSpacing": "{md.comp.plain-tooltip.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Supporting text type style"
           },
           "font": {
             "$value": "{md.sys.typescale.body-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Plain tooltip supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Plain tooltip supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Plain tooltip supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Plain tooltip supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Plain tooltip supporting text tracking"
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Plain tooltip container shape"
           },
           "color": {
             "$value": "{md.sys.color.inverse-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Plain tooltip container color"
           }
         }
       }

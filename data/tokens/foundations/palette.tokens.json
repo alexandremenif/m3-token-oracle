@@ -4,259 +4,323 @@
       "palette": {
         "neutral100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 100"
         },
         "neutral0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 0"
         },
         "neutral90": {
           "$value": "#E3E3E3",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 90"
         },
         "neutral10": {
           "$value": "#1F1F1F",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 10"
         },
         "neutral-variant100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 100"
         },
         "neutral-variant90": {
           "$value": "#E1E3E1",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 90"
         },
         "neutral-variant0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 0"
         },
         "neutral-variant20": {
           "$value": "#2D312F",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 20"
         },
         "neutral-variant80": {
           "$value": "#C4C7C5",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 80"
         },
         "neutral-variant30": {
           "$value": "#444746",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 30"
         },
         "neutral6": {
           "$value": "#141218",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 6"
         },
         "neutral98": {
           "$value": "#FEF7FF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 98"
         },
         "neutral12": {
           "$value": "#211F26",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 12"
         },
         "neutral94": {
           "$value": "#F3EDF7",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 94"
         },
         "primary95": {
           "$value": "#ECF3FE",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 95"
         },
         "primary90": {
           "$value": "#D3E3FD",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 90"
         },
         "primary80": {
           "$value": "#A8C7FA",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 80"
         },
         "primary20": {
           "$value": "#062E6F",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 20"
         },
         "primary30": {
           "$value": "#0842A0",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 30"
         },
         "primary40": {
           "$value": "#0B57D0",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 40"
         },
         "neutral22": {
           "$value": "#36343B",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 22"
         },
         "error0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 0"
         },
         "error10": {
           "$value": "#410E0B",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 10"
         },
         "error100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 100"
         },
         "error20": {
           "$value": "#601410",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 20"
         },
         "error95": {
           "$value": "#FCEEEE",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 95"
         },
         "error90": {
           "$value": "#F9DEDC",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 90"
         },
         "error30": {
           "$value": "#8C1D18",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 30"
         },
         "error80": {
           "$value": "#F2B8B5",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 80"
         },
         "error40": {
           "$value": "#B3261E",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Error 40"
         },
         "secondary95": {
           "$value": "#DFF3FF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 95"
         },
         "secondary90": {
           "$value": "#C2E7FF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 90"
         },
         "secondary20": {
           "$value": "#003355",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 20"
         },
         "secondary30": {
           "$value": "#004A77",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 30"
         },
         "secondary80": {
           "$value": "#7FCFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 80"
         },
         "secondary40": {
           "$value": "#00639B",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 40"
         },
         "neutral96": {
           "$value": "#F7F2FA",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 96"
         },
         "neutral-variant95": {
           "$value": "#EFF2EF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 95"
         },
         "neutral-variant70": {
           "$value": "#A9ACAA",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 70"
         },
         "neutral-variant60": {
           "$value": "#8E918F",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 60"
         },
         "neutral-variant50": {
           "$value": "#747775",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral Variant 50"
         },
         "secondary0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 0"
         },
         "secondary100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 100"
         },
         "secondary60": {
           "$value": "#3998D3",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 60"
         },
         "primary0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 0"
         },
         "primary10": {
           "$value": "#041E49",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 10"
         },
         "primary100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 100"
         },
         "secondary10": {
           "$value": "#001D35",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Secondary 10"
         },
         "neutral20": {
           "$value": "#303030",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 20"
         },
         "neutral95": {
           "$value": "#F2F2F2",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 95"
         },
         "neutral17": {
           "$value": "#2B2930",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 17"
         },
         "neutral92": {
           "$value": "#ECE6F0",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Neutral 92"
         },
         "tertiary95": {
           "$value": "#E7F8ED",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 95"
         },
         "tertiary90": {
           "$value": "#C4EED0",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 90"
         },
         "tertiary20": {
           "$value": "#0A3818",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 20"
         },
         "tertiary30": {
           "$value": "#0F5223",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 30"
         },
         "tertiary80": {
           "$value": "#6DD58C",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 80"
         },
         "tertiary40": {
           "$value": "#146C2E",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 40"
         },
         "tertiary0": {
           "$value": "#000000",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 0"
         },
         "tertiary10": {
           "$value": "#072711",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 10"
         },
         "tertiary100": {
           "$value": "#FFFFFF",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 100"
         },
         "primary60": {
           "$value": "#4C8DF6",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 60"
         },
         "tertiary60": {
           "$value": "#1EA446",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Tertiary 60"
         },
         "primary50": {
           "$value": "#1B6EF3",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Primary 50"
         }
       }
     }

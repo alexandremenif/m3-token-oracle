@@ -3,12 +3,15 @@
     "comp": {
       "date-picker": {
         "docked": {
+          "$description": "For docked date pickers.",
           "menu": {
             "list-item": {
               "label-text": {
+                "$description": "Label text",
                 "font": {
                   "$value": "{md.sys.typescale.body-large.font}",
-                  "$type": "fontFamily"
+                  "$type": "fontFamily",
+                  "$description": "Menu list item label text font"
                 },
                 "type": {
                   "$value": {
@@ -18,128 +21,168 @@
                     "lineHeight": "{md.comp.date-picker.docked.menu.list-item.label-text.line-height}",
                     "letterSpacing": "{md.comp.date-picker.docked.menu.list-item.label-text.tracking}"
                   },
-                  "$type": "typography"
+                  "$type": "typography",
+                  "$description": "Menu list item label text type style"
                 },
                 "weight": {
                   "$value": "{md.sys.typescale.body-large.weight}",
-                  "$type": "fontWeight"
+                  "$type": "fontWeight",
+                  "$description": "Menu list item label text weight"
                 },
                 "size": {
                   "$value": "{md.sys.typescale.body-large.size}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu list item label text size"
                 },
                 "line-height": {
                   "$value": "{md.sys.typescale.body-large.line-height}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu list item label text line height"
                 },
                 "tracking": {
                   "$value": "{md.sys.typescale.body-large.tracking}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu list item label text tracking"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item label text color"
                 }
               },
               "container": {
+                "$description": "Container",
                 "height": {
                   "$value": "48px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu list item container height"
                 }
               },
               "selected": {
                 "leading-icon": {
+                  "$description": "Leading icon",
                   "size": {
                     "$value": "24px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Menu list item selected leading icon size"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item selected leading icon color"
                   }
                 },
                 "pressed": {
+                  "$description": "Pressed (ripple)",
                   "leading-icon": {
+                    "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Menu list item selected pressed leading icon color"
                     }
                   }
                 },
                 "focus": {
+                  "$description": "Focused",
                   "leading-icon": {
+                    "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Menu list item selected focus leading icon color"
                     }
                   }
                 },
                 "hover": {
+                  "$description": "Hovered",
                   "leading-icon": {
+                    "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Menu list item selected hover leading icon color"
                     }
                   }
                 },
                 "container": {
+                  "$description": "Container",
                   "color": {
                     "$value": "{md.sys.color.surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item selected container color"
                   }
                 }
               },
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item pressed label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu list item pressed state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item focus label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu list item focus state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item hover label text color"
                   }
                 },
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu list item hover state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu list item hover state layer color"
                   }
                 }
               }
@@ -147,17 +190,21 @@
           },
           "menu-button": {
             "label-text": {
+              "$description": "Label text",
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button label text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu button label text color"
               },
               "type": {
                 "$value": {
@@ -167,255 +214,336 @@
                   "lineHeight": "{md.comp.date-picker.docked.menu-button.label-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.docked.menu-button.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Menu button label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Menu button label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Menu button label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button label text size"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button container height"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button container shape"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button pressed icon color"
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu button pressed state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button pressed state layer color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button focus icon color"
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu button focus state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button hover icon color"
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu button hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button hover state layer color"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button disabled icon color"
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu button disabled label text color"
                 }
               }
             },
             "icon": {
+              "$description": "Icon",
               "size": {
                 "$value": "18px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu button icon size"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu button icon color"
               }
             }
           },
           "date": {
             "today": {
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date today label text color"
                 }
               },
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today hover state layer color"
                   }
                 }
               },
               "container": {
+                "$description": "Container",
                 "outline": {
                   "width": {
                     "$value": "1px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Date today container outline width"
                   },
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today container outline color"
                   }
                 }
               }
             },
             "selected": {
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date selected label text color"
                 }
               },
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected hover state layer color"
                   }
                 }
               },
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date selected container color"
                 }
               }
             },
             "unselected": {
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date unselected label text color"
                 }
               },
               "outside-month": {
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected outside month label text color"
                   }
                 }
               },
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected hover state layer color"
                   }
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "size": {
                 "$value": "{md.sys.typescale.body-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text size"
               },
               "type": {
                 "$value": {
@@ -425,114 +553,147 @@
                   "lineHeight": "{md.comp.date-picker.docked.date.label-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.docked.date.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Date label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.body-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Date label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.body-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Date label text weight"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.body-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text tracking"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container height"
               },
               "width": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container width"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container shape"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer height"
               },
               "width": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer width"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer shape"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date pressed state layer opacity"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date focus state layer opacity"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date hover state layer opacity"
                 }
               }
             }
           },
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "height": {
               "$value": "456px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container height"
             },
             "width": {
               "$value": "360px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-high}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Container color"
             }
           },
           "header": {
+            "$description": "Header",
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Header height"
             }
           },
           "weekdays": {
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-picker.docked.weekdays.label-text.font}",
@@ -541,147 +702,190 @@
                   "lineHeight": "{md.comp.date-picker.docked.weekdays.label-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.docked.weekdays.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Weekdays label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.body-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Weekdays label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.body-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Weekdays label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.body-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.body-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Weekdays label text color"
               }
             }
           }
         },
         "modal": {
+          "$description": "For modal calendar date pickers.",
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "height": {
               "$value": "524px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container height"
             },
             "width": {
               "$value": "360px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-high}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Container color"
             }
           },
           "range-selection": {
             "date": {
               "in-range": {
                 "hover": {
+                  "$description": "Hovered",
                   "state-layer": {
+                    "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.hover.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range hover state layer opacity"
                     },
                     "opcaity": {
                       "$value": "{md.sys.state.hover.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range hover state layer opcaity",
+                      "$deprecated": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
                     },
                     "color": {
                       "$value": "{md.sys.color.on-primary-container}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Range selection date in range hover state layer color"
                     }
                   }
                 },
                 "focus": {
+                  "$description": "Focused",
                   "state-layer": {
+                    "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.focus.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range focus state layer opacity"
                     },
                     "opcaity": {
                       "$value": "{md.sys.state.focus.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range focus state layer opcaity",
+                      "$deprecated": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
                     },
                     "color": {
                       "$value": "{md.sys.color.on-primary-container}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Range selection date in range focus state layer color"
                     }
                   }
                 },
                 "pressed": {
+                  "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range pressed state layer opacity"
                     },
                     "opcaity": {
                       "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                      "$type": "number"
+                      "$type": "number",
+                      "$description": "Range selection date in range pressed state layer opcaity",
+                      "$deprecated": "Fixed spelling (was \".opcaity\" should be \".opacity\")"
                     },
                     "color": {
                       "$value": "{md.sys.color.on-primary-container}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Range selection date in range pressed state layer color"
                     }
                   }
                 },
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-secondary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Range selection date in range label text color"
                   }
                 }
               }
             },
             "active-indicator": {
               "container": {
+                "$description": "Container",
                 "height": {
                   "$value": "40px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection active indicator container height"
                 },
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection active indicator container shape"
                 },
                 "color": {
                   "$value": "{md.sys.color.secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Range selection active indicator container color"
                 }
               }
             },
             "header": {
               "container": {
+                "$description": "Container",
                 "height": {
                   "$value": "128px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection header container height"
                 }
               },
               "headline": {
+                "$description": "Headline",
                 "type": {
                   "$value": {
                     "fontFamily": "{md.comp.date-picker.modal.range-selection.header.headline.font}",
@@ -690,32 +894,39 @@
                     "lineHeight": "{md.comp.date-picker.modal.range-selection.header.headline.line-height}",
                     "letterSpacing": "{md.comp.date-picker.modal.range-selection.header.headline.tracking}"
                   },
-                  "$type": "typography"
+                  "$type": "typography",
+                  "$description": "Range selection header headline type style"
                 },
                 "font": {
                   "$value": "{md.sys.typescale.title-large.font}",
-                  "$type": "fontFamily"
+                  "$type": "fontFamily",
+                  "$description": "Range selection header headline font"
                 },
                 "weight": {
                   "$value": "{md.sys.typescale.title-large.weight}",
-                  "$type": "fontWeight"
+                  "$type": "fontWeight",
+                  "$description": "Range selection header headline weight"
                 },
                 "size": {
                   "$value": "{md.sys.typescale.title-large.size}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection header headline size"
                 },
                 "line-height": {
                   "$value": "{md.sys.typescale.title-large.line-height}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection header headline line height"
                 },
                 "tracking": {
                   "$value": "{md.sys.typescale.title-large.tracking}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection header headline tracking"
                 }
               }
             },
             "month": {
               "subhead": {
+                "$description": "Subhead",
                 "type": {
                   "$value": {
                     "fontFamily": "{md.comp.date-picker.modal.range-selection.month.subhead.font}",
@@ -724,166 +935,217 @@
                     "lineHeight": "{md.comp.date-picker.modal.range-selection.month.subhead.line-height}",
                     "letterSpacing": "{md.comp.date-picker.modal.range-selection.month.subhead.tracking}"
                   },
-                  "$type": "typography"
+                  "$type": "typography",
+                  "$description": "Range selection month subhead type style"
                 },
                 "font": {
                   "$value": "{md.sys.typescale.title-small.font}",
-                  "$type": "fontFamily"
+                  "$type": "fontFamily",
+                  "$description": "Range selection month subhead font"
                 },
                 "weight": {
                   "$value": "{md.sys.typescale.title-small.weight}",
-                  "$type": "fontWeight"
+                  "$type": "fontWeight",
+                  "$description": "Range selection month subhead weight"
                 },
                 "size": {
                   "$value": "{md.sys.typescale.title-small.size}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection month subhead size"
                 },
                 "line-height": {
                   "$value": "{md.sys.typescale.title-small.line-height}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection month subhead line height"
                 },
                 "tracking": {
                   "$value": "{md.sys.typescale.title-small.tracking}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Range selection month subhead tracking"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Range selection month subhead color"
                 }
               }
             },
             "container": {
+              "$description": "Container",
               "shape": {
                 "$value": "{md.sys.shape.corner.none}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Range selection container shape"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Range selection container elevation"
               }
             }
           },
           "year-selection": {
             "year": {
               "state-layer": {
+                "$description": "State layer",
                 "height": {
                   "$value": "36px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year state layer height"
                 },
                 "width": {
                   "$value": "72px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year state layer width"
                 },
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year state layer shape"
                 }
               },
               "container": {
+                "$description": "Container",
                 "height": {
                   "$value": "36px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year container height"
                 },
                 "width": {
                   "$value": "72px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year container width"
                 }
               },
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Year selection year pressed state layer opacity"
                   }
                 }
               },
               "selected": {
                 "pressed": {
+                  "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year selected pressed state layer color"
                     }
                   }
                 },
                 "focus": {
+                  "$description": "Focused",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year selected focus state layer color"
                     }
                   }
                 },
                 "hover": {
+                  "$description": "Hovered",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year selected hover state layer color"
                     }
                   }
                 },
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Year selection year selected label text color"
                   }
                 },
                 "container": {
+                  "$description": "Container",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Year selection year selected container color"
                   }
                 }
               },
               "unselected": {
                 "pressed": {
+                  "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year unselected pressed state layer color"
                     }
                   }
                 },
                 "focus": {
+                  "$description": "Focused",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year unselected focus state layer color"
                     }
                   }
                 },
                 "hover": {
+                  "$description": "Hovered",
                   "state-layer": {
+                    "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
-                      "$type": "color"
+                      "$type": "color",
+                      "$description": "Year selection year unselected hover state layer color"
                     }
                   }
                 },
                 "label-text": {
+                  "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Year selection year unselected label text color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Year selection year focus state layer opacity"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Year selection year hover state layer opacity"
                   }
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "type": {
                   "$value": {
                     "fontFamily": "{md.comp.date-picker.modal.year-selection.year.label-text.font}",
@@ -892,199 +1154,261 @@
                     "lineHeight": "{md.comp.date-picker.modal.year-selection.year.label-text.line-height}",
                     "letterSpacing": "{md.comp.date-picker.modal.year-selection.year.label-text.tracking}"
                   },
-                  "$type": "typography"
+                  "$type": "typography",
+                  "$description": "Year selection year label text type style"
                 },
                 "font": {
                   "$value": "{md.sys.typescale.body-large.font}",
-                  "$type": "fontFamily"
+                  "$type": "fontFamily",
+                  "$description": "Year selection year label text font"
                 },
                 "weight": {
                   "$value": "{md.sys.typescale.body-large.weight}",
-                  "$type": "fontWeight"
+                  "$type": "fontWeight",
+                  "$description": "Year selection year label text weight"
                 },
                 "size": {
                   "$value": "{md.sys.typescale.body-large.size}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year label text size"
                 },
                 "line-height": {
                   "$value": "{md.sys.typescale.body-large.line-height}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year label text line height"
                 },
                 "tracking": {
                   "$value": "{md.sys.typescale.body-large.tracking}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Year selection year label text tracking"
                 }
               }
             }
           },
           "date": {
             "state-layer": {
+              "$description": "State layer",
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer height"
               },
               "width": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer width"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date state layer shape"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container height"
               },
               "width": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container width"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date container shape"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date pressed state layer opacity"
                 }
               }
             },
             "today": {
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today hover state layer color"
                   }
                 }
               },
               "container": {
+                "$description": "Container",
                 "outline": {
                   "width": {
                     "$value": "1px",
-                    "$type": "dimension"
+                    "$type": "dimension",
+                    "$description": "Date today container outline width"
                   },
                   "color": {
                     "$value": "{md.sys.color.primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date today container outline color"
                   }
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date today label text color"
                 }
               }
             },
             "selected": {
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date selected hover state layer color"
                   }
                 }
               },
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date selected container color"
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date selected label text color"
                 }
               }
             },
             "unselected": {
               "pressed": {
+                "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected pressed state layer color"
                   }
                 }
               },
               "focus": {
+                "$description": "Focused",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected focus state layer color"
                   }
                 }
               },
               "hover": {
+                "$description": "Hovered",
                 "state-layer": {
+                  "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Date unselected hover state layer color"
                   }
                 }
               },
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Date unselected label text color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date focus state layer opacity"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Date hover state layer opacity"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-picker.modal.date.label-text.font}",
@@ -1093,42 +1417,53 @@
                   "lineHeight": "{md.comp.date-picker.modal.date.label-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.modal.date.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Date label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.body-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Date label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.body-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Date label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.body-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.body-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Date label text tracking"
               }
             }
           },
           "header": {
+            "$description": "Header",
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "120px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header container height"
               },
               "width": {
                 "$value": "360px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header container width"
               }
             },
             "headline": {
+              "$description": "Headline",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-picker.modal.header.headline.font}",
@@ -1137,34 +1472,42 @@
                   "lineHeight": "{md.comp.date-picker.modal.header.headline.line-height}",
                   "letterSpacing": "{md.comp.date-picker.modal.header.headline.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Header headline type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.headline-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Header headline font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.headline-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Header headline weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.headline-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.headline-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.headline-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Header headline color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-picker.modal.header.supporting-text.font}",
@@ -1173,36 +1516,44 @@
                   "lineHeight": "{md.comp.date-picker.modal.header.supporting-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.modal.header.supporting-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Header supporting text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Header supporting text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Header supporting text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Header supporting text color"
               }
             }
           },
           "weekdays": {
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-picker.modal.weekdays.label-text.font}",
@@ -1211,31 +1562,38 @@
                   "lineHeight": "{md.comp.date-picker.modal.weekdays.label-text.line-height}",
                   "letterSpacing": "{md.comp.date-picker.modal.weekdays.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Weekdays label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.body-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Weekdays label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.body-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Weekdays label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.body-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.body-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Weekdays label text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Weekdays label text color"
               }
             }
           }
@@ -1243,46 +1601,59 @@
       },
       "date-input": {
         "modal": {
+          "$description": "For modal input date pickers.",
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "height": {
               "$value": "512px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container height"
             },
             "width": {
               "$value": "328px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-high}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Container color"
             }
           },
           "header": {
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "120px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header container height"
               },
               "width": {
                 "$value": "328px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header container width"
               }
             },
             "headline": {
+              "$description": "Headline",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-input.modal.header.headline.font}",
@@ -1291,34 +1662,42 @@
                   "lineHeight": "{md.comp.date-input.modal.header.headline.line-height}",
                   "letterSpacing": "{md.comp.date-input.modal.header.headline.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Header headline type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.headline-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Header headline font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.headline-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Header headline weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.headline-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.headline-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.headline-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header headline tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Header headline color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.date-input.modal.header.supporting-text.font}",
@@ -1327,31 +1706,38 @@
                   "lineHeight": "{md.comp.date-input.modal.header.supporting-text.line-height}",
                   "letterSpacing": "{md.comp.date-input.modal.header.supporting-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Header supporting text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Header supporting text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Header supporting text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Header supporting text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Header supporting text color"
               }
             }
           }

@@ -2,26 +2,34 @@
   "md": {
     "comp": {
       "dialog": {
+        "$description": "For basic dialogs.",
         "action": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Dialog action focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action focus state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action focus label text color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.dialog.action.label-text.font}",
@@ -30,106 +38,139 @@
                 "lineHeight": "{md.comp.dialog.action.label-text.line-height}",
                 "letterSpacing": "{md.comp.dialog.action.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Dialog action label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Dialog action label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Dialog action label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Dialog action label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Dialog action label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Dialog action label text color"
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Dialog action hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action hover state layer color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Dialog action pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Dialog action pressed state layer color"
               }
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Dialog container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-high}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Dialog container color"
           }
         },
         "with-divider": {
           "divider": {
+            "$description": "Divider",
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Dialog divider color",
+              "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.color as a replacement"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Dialog divider color",
+              "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.thickness as a replacement"
             }
           }
         },
         "subhead": {
+          "$description": "Subhead",
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Dialog subhead color",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "type": {
             "$value": {
@@ -139,33 +180,47 @@
               "lineHeight": "{md.comp.dialog.subhead.line-height}",
               "letterSpacing": "{md.comp.dialog.subhead.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Subhead type style",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "font": {
             "$value": "{md.sys.typescale.headline-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Dialog subhead font",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "weight": {
             "$value": "{md.sys.typescale.headline-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Dialog subhead weight",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "size": {
             "$value": "{md.sys.typescale.headline-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog subhead size",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "line-height": {
             "$value": "{md.sys.typescale.headline-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog subhead line height",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           },
           "tracking": {
             "$value": "{md.sys.typescale.headline-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog subhead tracking",
+            "$deprecated": "Tokens deprecated to align taxonomy with full-screen dialogs. Please use md.comp.dialog.headline.… instead"
           }
         },
         "headline": {
+          "$description": "Headline",
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Dialog headline color"
           },
           "type": {
             "$value": {
@@ -175,30 +230,37 @@
               "lineHeight": "{md.comp.dialog.headline.line-height}",
               "letterSpacing": "{md.comp.dialog.headline.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "headline type style"
           },
           "font": {
             "$value": "{md.sys.typescale.headline-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Dialog headline font"
           },
           "weight": {
             "$value": "{md.sys.typescale.headline-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Dialog headline weight"
           },
           "size": {
             "$value": "{md.sys.typescale.headline-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog headline size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.headline-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog headline line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.headline-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog headline tracking"
           }
         },
         "supporting-text": {
+          "$description": "Supporting text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.dialog.supporting-text.font}",
@@ -207,81 +269,102 @@
               "lineHeight": "{md.comp.dialog.supporting-text.line-height}",
               "letterSpacing": "{md.comp.dialog.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Supporting text type style"
           },
           "font": {
             "$value": "{md.sys.typescale.body-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Dialog supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Dialog supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Dialog supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Dialog supporting text color"
           }
         },
         "with-icon": {
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Dialog icon color"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Dialog icon size"
             }
           }
         }
       },
       "full-screen-dialog": {
+        "$description": "For full-screen dialogs.",
         "header": {
           "on-scroll": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog on-scroll container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Full screen dialog header on scroll container elevation"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog header container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog header container color"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header container height"
             }
           },
           "headline": {
+            "$description": "Headline",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.full-screen-dialog.header.headline.font}",
@@ -290,74 +373,95 @@
                 "lineHeight": "{md.comp.full-screen-dialog.header.headline.line-height}",
                 "letterSpacing": "{md.comp.full-screen-dialog.header.headline.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Header type style"
             },
             "font": {
               "$value": "{md.sys.typescale.title-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Full screen dialog header headline font"
             },
             "weight": {
               "$value": "{md.sys.typescale.title-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Full screen dialog header headline weight"
             },
             "size": {
               "$value": "{md.sys.typescale.title-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header headline size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.title-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header headline line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.title-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header headline tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog header headline color"
             }
           },
           "action": {
             "focus": {
+              "$description": "Focused",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action focus label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Full screen dialog header action focus state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action focus state layer color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action hover label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Full screen dialog header action hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action hover state layer color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog header action label text color"
               },
               "type": {
                 "$value": {
@@ -367,130 +471,180 @@
                   "lineHeight": "{md.comp.full-screen-dialog.header.action.label-text.line-height}",
                   "letterSpacing": "{md.comp.full-screen-dialog.header.action.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Full screen dialog header action label text type"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Full screen dialog header action label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Full screen dialog header action label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Full screen dialog header action label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Full screen dialog header action label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Full screen dialog header action label text tracking"
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "label-text": {
+                "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action pressed label text color"
                 }
               },
               "state-layer": {
+                "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Full screen dialog header action pressed state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Full screen dialog header action pressed state layer color"
                 }
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog header icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog header icon color"
             }
           }
         },
         "with-divider": {
           "divider": {
+            "$description": "Divider",
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog divider color",
+              "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.color as a replacement"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog divider height",
+              "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.thickness as a replacement"
             }
           }
         },
         "action-bar": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar pressed label text color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Full screen dialog action bar pressed state layer opacity",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar pressed state layer color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar focus label text color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Full screen dialog action bar focus state layer opacity",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar focus state layer color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar hover label text color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Full screen dialog action bar hover state layer opacity",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Full screen dialog action bar hover state layer color",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog action bar label text color",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "type": {
               "$value": {
@@ -500,64 +654,90 @@
                 "lineHeight": "{md.comp.full-screen-dialog.action-bar.label-text.line-height}",
                 "letterSpacing": "{md.comp.full-screen-dialog.action-bar.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Full screen dialog action bar label text type",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Full screen dialog action bar label text font",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Full screen dialog action bar label text weight",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog action bar label text size",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog action bar label text line height",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog action bar label text tracking",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             }
           },
           "on-scroll": {
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Full screen dialog action bar on scroll container elevation",
+                "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
               }
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog action bar container elevation",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Full screen dialog action bar container color",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Full screen dialog action bar container height",
+              "$deprecated": "Bug: should not have been created. If needed, copy to your own tokens."
             }
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Full screen dialog container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Full screen dialog container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Full screen dialog container color"
           }
         }
       }

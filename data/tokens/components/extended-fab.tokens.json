@@ -2,33 +2,47 @@
   "md": {
     "comp": {
       "extended-fab": {
+        "$description": "For baseline extended FABs. For expressive, use the small extended FAB token set `md.comp.extended-fab.small` instead.",
         "primary": {
+          "$description": "For primary color extended FABs.",
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB primary container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB primary container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB primary container shadow color"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) container height",
+              "$deprecated": "Token is deprecated."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) container shape",
+              "$deprecated": "Token is deprecated."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB primary label text color"
             },
             "type": {
               "$value": {
@@ -38,285 +52,411 @@
                 "lineHeight": "{md.comp.extended-fab.primary.label-text.line-height}",
                 "letterSpacing": "{md.comp.extended-fab.primary.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style",
+              "$deprecated": "Token is deprecated."
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Extended FAB (primary) font",
+              "$deprecated": "Token is deprecated."
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Extended FAB (primary) weight",
+              "$deprecated": "Token is deprecated."
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) size",
+              "$deprecated": "Token is deprecated."
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) height",
+              "$deprecated": "Token is deprecated."
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) tracking",
+              "$deprecated": "Token is deprecated."
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB primary container icon color"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) icon size",
+              "$deprecated": "Token is deprecated."
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB primary hovered container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB primary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB primary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB primary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB primary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB primary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB primary pressed icon color"
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "indicator": {
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (primary) focus indicator offset",
+                  "$deprecated": "Token is deprecated."
                 }
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (primary) focus indicator thickness",
+                "$deprecated": "Token is deprecated."
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus indicator color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Primary extended FAB focus container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus label text color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus icon color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (primary) focus state layer opacity",
+                "$deprecated": "Token is deprecated."
               },
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus state layer color",
+                "$deprecated": "Token is deprecated."
               }
             }
           },
           "lowered": {
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Primary extended FAB lowered focus container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Primary extended FAB lowered hover container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Primary extended FAB lowered container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Primary extended FAB lowered pressed container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover label text color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover icon color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (primary) hover state layer opacity",
+                "$deprecated": "Token is deprecated."
               },
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover state layer color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (primary) hover container elevation",
+                "$deprecated": "Token is deprecated."
               }
             }
           }
         },
         "secondary": {
+          "$description": "For secondary color extended FABs.",
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB secondary container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB secondary container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB secondary container shadow color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) container shape",
+              "$deprecated": "Token is deprecated."
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) container height",
+              "$deprecated": "Token is deprecated."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB secondary label text color"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Extended FAB (secondary) font",
+              "$deprecated": "Token is deprecated."
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) height",
+              "$deprecated": "Token is deprecated."
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) size",
+              "$deprecated": "Token is deprecated."
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Extended FAB (secondary) weight",
+              "$deprecated": "Token is deprecated."
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) tracking",
+              "$deprecated": "Token is deprecated."
             },
             "type": {
               "$value": {
@@ -326,265 +466,381 @@
                 "lineHeight": "{md.comp.extended-fab.secondary.label-text.line-height}",
                 "letterSpacing": "{md.comp.extended-fab.secondary.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style",
+              "$deprecated": "Token is deprecated."
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB secondary container icon color"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (secondary) icon size",
+              "$deprecated": "Token is deprecated."
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB secondary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB secondary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary pressed icon color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB secondary hovered container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB secondary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB secondary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB secondary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB secondary focused icon color"
               }
             }
           },
           "lowered": {
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Secondary extended FAB lowered pressed container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Secondary extended FAB lowered container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Secondary extended FAB lowered hover container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Secondary extended FAB lowered focus container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (secondary) hover container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) hover state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (secondary) hover state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) hover icon color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) hover color",
+                "$deprecated": "Token is deprecated."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) focus state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (secondary) focus state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) focus icon color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) focus color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Secondary extended FAB focus container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "indicator": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (secondary) focus indicator color",
+                "$deprecated": "Token is deprecated."
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (secondary) focus indicator thickness",
+                "$deprecated": "Token is deprecated."
               },
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (secondary) focus indicator offset",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             }
           }
         },
         "tertiary": {
+          "$description": "For tertiary color extended FABs.",
           "container": {
+            "$description": "[Deprecated] Container",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.tertiary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tertiary container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB tertiary container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tertiary container shadow color"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) container height",
+              "$deprecated": "Token is deprecated."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) container shape",
+              "$deprecated": "Token is deprecated."
             }
           },
           "label-text": {
+            "$description": "[Deprecated] Label text",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-tertiary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tertiary label text color"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Extended FAB (tertiary) label text font",
+              "$deprecated": "Token is deprecated."
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) label text line height",
+              "$deprecated": "Token is deprecated."
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) label text size",
+              "$deprecated": "Token is deprecated."
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) label text tracking",
+              "$deprecated": "Token is deprecated."
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Extended FAB (tertiary) label text weight",
+              "$deprecated": "Token is deprecated."
             },
             "type": {
               "$value": {
@@ -594,818 +850,1049 @@
                 "lineHeight": "{md.comp.extended-fab.tertiary.label-text.line-height}",
                 "letterSpacing": "{md.comp.extended-fab.tertiary.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style",
+              "$deprecated": "Token is deprecated."
             }
           },
           "icon": {
+            "$description": "[Deprecated] Icon",
+            "$deprecated": true,
             "color": {
               "$value": "{md.sys.color.on-tertiary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tertiary container icon color"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (tertiary) icon size",
+              "$deprecated": "Token is deprecated."
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tertiary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tertiary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary pressed icon color"
               }
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tertiary hovered container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tertiary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tertiary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tertiary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tertiary focused icon color"
               }
             }
           },
           "lowered": {
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (tertiary) lowered container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "hover": {
+              "$description": "[Deprecated] Hovered",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (tertiary) lowered hover container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "focus": {
+              "$description": "[Deprecated] Focused",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (tertiary) lowered focus container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             },
             "pressed": {
+              "$description": "[Deprecated] Pressed (ripple)",
+              "$deprecated": true,
               "container": {
+                "$description": "[Deprecated] Container",
+                "$deprecated": true,
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (tertiary) lowered pressed container elevation",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             }
           },
           "hover": {
+            "$description": "[Deprecated] Hovered",
+            "$deprecated": true,
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (tertiary) hover container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) hover state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (tertiary) hover state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) hover label text color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) hover icon color",
+                "$deprecated": "Token is deprecated."
               }
             }
           },
           "focus": {
+            "$description": "[Deprecated] Focused",
+            "$deprecated": true,
             "container": {
+              "$description": "[Deprecated] Container",
+              "$deprecated": true,
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (tertiary) focus container elevation",
+                "$deprecated": "Token is deprecated."
               }
             },
             "state-layer": {
+              "$description": "[Deprecated] State layer",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) focus state layer color",
+                "$deprecated": "Token is deprecated."
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (tertiary) focus state layer opacity",
+                "$deprecated": "Token is deprecated."
               }
             },
             "label-text": {
+              "$description": "[Deprecated] Label text",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) focus label text color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "icon": {
+              "$description": "[Deprecated] Icon",
+              "$deprecated": true,
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) focus icon color",
+                "$deprecated": "Token is deprecated."
               }
             },
             "indicator": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (tertiary) focus indicator color",
+                "$deprecated": "Token is deprecated."
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (tertiary) focus indicator thickness",
+                "$deprecated": "Token is deprecated."
               },
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (tertiary) focus indicator offset",
+                  "$deprecated": "Token is deprecated."
                 }
               }
             }
           }
         },
         "primary-container": {
+          "$description": "For tonal primary container extended FABs.",
           "container": {
             "color": {
               "$value": "{md.sys.color.primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal primary container color"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal primary container shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB tonal primary container elevation"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal primary label text color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal primary container icon color"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal primary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary hovered icon color"
               }
             },
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal primary hovered container elevation"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal primary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal primary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary pressed icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal primary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal primary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal primary focused icon color"
               }
             }
           }
         },
         "secondary-container": {
+          "$description": "For tonal secondary container extended FABs.",
           "container": {
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal secondary container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB tonal secondary container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal secondary container shadow color"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal secondary label text color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal secondary container icon color"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal secondary hovered container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal secondary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal secondary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal secondary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal secondary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal secondary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal secondary pressed icon color"
               }
             }
           }
         },
         "tertiary-container": {
+          "$description": "For tonal tertiary container extended FABs.",
           "container": {
             "color": {
               "$value": "{md.sys.color.tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal tertiary container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB tonal tertiary container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal tertiary container shadow color"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.on-tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal tertiary label text color"
             }
           },
           "icon": {
             "color": {
               "$value": "{md.sys.color.on-tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB tonal tertiary container icon color"
             }
           },
           "hovered": {
+            "$description": "Hovered",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal tertiary hovered container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary hovered state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal tertiary hovered state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary hovered label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary hovered icon color"
               }
             }
           },
           "focused": {
+            "$description": "Focused",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal tertiary focused container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary focused state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal tertiary focused state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary focused label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary focused icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "container": {
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB tonal tertiary pressed container elevation"
               }
             },
             "state-layer": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB tonal tertiary pressed state layer opacity"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary pressed label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB tonal tertiary pressed icon color"
               }
             }
           }
         },
         "large": {
+          "$description": "For large extended FABs.",
           "container": {
             "height": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB large container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB large container shape"
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.headline-small}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Extended FAB large label text"
           },
           "icon": {
             "size": {
               "$value": "36px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB large icon size"
             }
           },
           "leading-space": {
             "$value": "28px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB large leading space"
           },
           "icon-label-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB large icon label space"
           },
           "trailing-space": {
             "$value": "28px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB large trailing space"
           }
         },
         "medium": {
+          "$description": "For medium extended FABs.",
           "container": {
             "height": {
               "$value": "80px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB medium container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large-increased}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB medium container shape"
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.title-large}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Extended FAB medium label text"
           },
           "icon": {
             "size": {
               "$value": "28px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB medium icon size"
             }
           },
           "leading-space": {
             "$value": "26px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB medium leading space"
           },
           "icon-label-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB medium icon label space"
           },
           "trailing-space": {
             "$value": "26px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB medium trailing space"
           }
         },
         "small": {
+          "$description": "For expressive small extended FABs.",
           "container": {
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB small container height"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB small container shape"
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.title-medium}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "Extended FAB small label text"
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB small icon size"
             }
           },
           "leading-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB small leading space"
           },
           "icon-label-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB small icon label space"
           },
           "trailing-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB small trailing space"
           }
         },
         "container": {
           "height": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB container height"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB container shape"
           }
         },
         "leading-space": {
           "$value": "16px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Extended FAB leading space"
         },
         "icon-label-space": {
           "$value": "12px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Extended FAB icon label space"
         },
         "trailing-space": {
           "$value": "20px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Extended FAB trailing space"
         },
         "label-text": {
           "$value": "{md.sys.typescale.label-large}",
-          "$type": "other"
+          "$type": "other",
+          "$description": "Extended FAB label text"
         },
         "icon": {
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extended FAB icon size"
           }
         },
         "surface": {
+          "$description": "For surface color extended FABs. Not recommended with expressive extended FABs.",
           "focus": {
+            "$description": "Focused",
             "indicator": {
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (primary) focus indicator offset"
                 }
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (primary) focus indicator thickness"
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus indicator color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Surface extended FAB focus container elevation"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (primary) focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) focus state layer color"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Surface extended FAB container shadow color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) container elevation"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) container height"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-high}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB (primary) container color"
             }
           },
           "lowered": {
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Surface extended FAB lowered container elevation"
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (surface) lowered container color"
               }
             },
             "focus": {
+              "$description": "Focused",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Surface extended FAB lowered focus container elevation"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Surface extended FAB lowered hover container elevation"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Surface extended FAB lowered pressed container elevation"
                 }
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.extended-fab.surface.label-text.font}",
@@ -1414,210 +1901,273 @@
                 "lineHeight": "{md.comp.extended-fab.surface.label-text.line-height}",
                 "letterSpacing": "{md.comp.extended-fab.surface.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Extended FAB (primary) font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Extended FAB (primary) weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) tracking"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB (primary) color"
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (primary) hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) hover state layer color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (primary) hover container elevation"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB (primary) icon color"
             },
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (primary) icon size"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) pressed color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (primary) pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (primary) pressed state layer color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (primary) pressed container elevation"
               }
             }
           }
         },
         "branded": {
+          "$description": "For branded color extended FABs. Not recommended with expressive extended FABs.",
           "focus": {
+            "$description": "Focused",
             "indicator": {
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Extended FAB (branded) focus indicator offset"
                 }
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (branded) focus indicator thickness"
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) focus indicator color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Branded extended FAB focus container elevation"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) focus color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (branded) focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) focus state layer color"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Branded extended FAB container shadow color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) container shape"
             },
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) container height"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-high}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB (branded) container color"
             }
           },
           "lowered": {
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Branded extended FAB lowered container elevation"
               },
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) lowered container color"
               }
             },
             "focus": {
+              "$description": "Focused",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Branded extended FAB lowered focus container elevation"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Branded extended FAB lowered hover container elevation"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Branded extended FAB lowered pressed container elevation"
                 }
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.extended-fab.branded.label-text.font}",
@@ -1626,84 +2176,109 @@
                 "lineHeight": "{md.comp.extended-fab.branded.label-text.line-height}",
                 "letterSpacing": "{md.comp.extended-fab.branded.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Extended FAB (branded) font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Extended FAB (branded) weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Extended FAB (branded) color"
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) hover color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (branded) hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) hover state layer color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level4}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (branded) hover container elevation"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "36px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extended FAB (branded) icon size"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) pressed color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Extended FAB (branded) pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Extended FAB (branded) pressed state layer color"
               }
             },
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level3}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Extended FAB (branded) pressed container elevation"
               }
             }
           }

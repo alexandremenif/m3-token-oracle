@@ -2,215 +2,267 @@
   "md": {
     "comp": {
       "outlined-text-field": {
+        "$description": "For outlined text fields.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined text field focus indicator thickness",
+                "$deprecated": "Deprecating - instead use focus outline tokens"
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field focus indicator color",
+                "$deprecated": "Deprecating - instead use focus outline tokens"
               }
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus label text color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field focus outline color"
             },
             "width": {
               "$value": "3px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined text field focus outline width"
             }
           }
         },
         "error": {
+          "$description": "Error",
           "focus": {
+            "$description": "Focus",
             "indicator": {
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined text field focus indicator color - error",
+                  "$deprecated": "Deprecating - instead use focus outline tokens"
                 }
               }
             },
             "caret": {
+              "$description": "Caret",
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus caret color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error focus outline color"
               }
             }
           },
           "hover": {
+            "$description": "Hover",
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined text field error hover outline color"
               }
             }
           },
           "trailing-icon": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error trailing icon color"
             }
           },
           "leading-icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error leading icon color"
             }
           },
           "supporting-text": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error supporting text color"
             }
           },
           "input-text": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error input text color"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error label text color"
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field error outline color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "height": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field container height",
+            "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field container shape"
           }
         },
         "input-text": {
+          "$description": "Input text",
           "placeholder": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field input text placeholder color"
             }
           },
           "prefix": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field input text prefix color"
             }
           },
           "suffix": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field input text suffix color"
             }
           },
           "type": {
@@ -221,144 +273,188 @@
               "lineHeight": "{md.comp.outlined-text-field.input-text.line-height}",
               "letterSpacing": "{md.comp.outlined-text-field.input-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Outlined text field input text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Outlined text field input text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Outlined text field input text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field input text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field input text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field input text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field input text color"
           }
         },
         "hover": {
+          "$description": "Hovered",
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover label text color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field hover outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined text field hover outline width"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled trailing-icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled label text color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined text field disabled outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined text field disabled outline width"
             }
           }
         },
         "caret": {
+          "$description": "Caret",
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field caret color"
           }
         },
         "trailing-icon": {
+          "$description": "Trailing icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field trailing icon size"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field trailing icon color"
           }
         },
         "leading-icon": {
+          "$description": "Leading icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field leading icon size"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field leading icon color"
           }
         },
         "supporting-text": {
+          "$description": "Supporting text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.outlined-text-field.supporting-text.font}",
@@ -367,42 +463,52 @@
               "lineHeight": "{md.comp.outlined-text-field.supporting-text.line-height}",
               "letterSpacing": "{md.comp.outlined-text-field.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Outlined text field supporting text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Outlined text field supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Outlined text field supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field supporting text color"
           }
         },
         "label-text": {
+          "$description": "Label text",
           "populated": {
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined text field label text populated size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined text field label text populated line height"
             }
           },
           "type": {
@@ -413,92 +519,119 @@
               "lineHeight": "{md.comp.outlined-text-field.label-text.line-height}",
               "letterSpacing": "{md.comp.outlined-text-field.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Outlined text field label text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Outlined text field label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Outlined text field label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field label text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field label text color"
           }
         },
         "outline": {
+          "$description": "Outline",
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined text field outline color"
           },
           "width": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined text field outline width"
           }
         }
       },
       "filled-text-field": {
+        "$description": "For filled text fields.",
         "focus": {
+          "$description": "Focused",
           "active-indicator": {
+            "$description": "Active indicator",
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field focus active indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus active indicator color"
             },
             "height": {
               "$value": "2px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field focus active indicator height"
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field focus label text color"
             }
           }
         },
         "supporting-text": {
+          "$description": "Supporting text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.filled-text-field.supporting-text.font}",
@@ -507,64 +640,80 @@
               "lineHeight": "{md.comp.filled-text-field.supporting-text.line-height}",
               "letterSpacing": "{md.comp.filled-text-field.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Filled text field supporting text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filled text field supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filled text field supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field supporting text color"
           }
         },
         "container": {
+          "$description": "Container",
           "height": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field container height",
+            "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small.top}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-highest}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field container color"
           }
         },
         "input-text": {
+          "$description": "Input text",
           "placeholder": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field input text placeholder color"
             }
           },
           "suffix": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field input text suffix color"
             }
           },
           "prefix": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field input text prefix color"
             }
           },
           "type": {
@@ -575,34 +724,42 @@
               "lineHeight": "{md.comp.filled-text-field.input-text.line-height}",
               "letterSpacing": "{md.comp.filled-text-field.input-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Filled text field input text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filled text field input text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filled text field input text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field input text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field input text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field input text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field input text color"
           }
         },
         "label-text": {
+          "$description": "Label text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.filled-text-field.label-text.font}",
@@ -611,314 +768,393 @@
               "lineHeight": "{md.comp.filled-text-field.label-text.line-height}",
               "letterSpacing": "{md.comp.filled-text-field.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Filled text field label text type"
           },
           "font": {
             "$value": "{md.sys.typescale.body-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filled text field label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filled text field label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field label text tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field label text color"
           },
           "populated": {
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field label text populated size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field label text populated line height"
             }
           }
         },
         "error": {
+          "$description": "Error",
           "hover": {
+            "$description": "Hover",
             "state-layer": {
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filled text field error hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover state layer color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover label text color"
               }
             },
             "active-indicator": {
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error hover active indicator color"
               }
             }
           },
           "focus": {
+            "$description": "Focus",
             "caret": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus caret color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus label text color"
               }
             },
             "active-indicator": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled text field error focus active indicator color"
               }
             }
           },
           "trailing-icon": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error trailing icon color"
             }
           },
           "leading-icon": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error leading icon color"
             }
           },
           "supporting-text": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error supporting text color"
             }
           },
           "input-text": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error input text color"
             }
           },
           "label-text": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error label text color"
             }
           },
           "active-indicator": {
             "color": {
               "$value": "{md.sys.color.error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field error active indicator color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled text field hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover state layer color"
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover label text color"
             }
           },
           "active-indicator": {
+            "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field hover active indicator color"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field hover active indicator height"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled supporting text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled input text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled label text color"
             }
           },
           "active-indicator": {
+            "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled active indicator color"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled text field disabled active indicator height"
             }
           },
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled text field disabled container color"
             }
           }
         },
         "caret": {
+          "$description": "Caret",
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field caret color"
           }
         },
         "trailing-icon": {
+          "$description": "Trailing icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field trailing icon size"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field trailing icon color"
           }
         },
         "leading-icon": {
+          "$description": "Leading icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field leading icon size"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field leading icon color"
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled text field active indicator color"
           },
           "height": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled text field active indicator height"
           }
         }
       },
       "outlined-autocomplete": {
+        "$description": "For outlined autocomplete text fields.",
         "menu": {
           "list-item": {
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.outlined-autocomplete.menu.list-item.label-text.font}",
@@ -927,403 +1163,518 @@
                   "lineHeight": "{md.comp.outlined-autocomplete.menu.list-item.label-text.line-height}",
                   "letterSpacing": "{md.comp.outlined-autocomplete.menu.list-item.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Outlined autocomplete menu list item label text type style",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Outlined autocomplete menu list item label text font",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Outlined autocomplete menu list item label text weight",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete menu list item label text size",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete menu list item label text line height",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete menu list item label text tracking",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete menu list item label text color",
+                "$deprecated": "Deprecating per b/262592125"
               }
             },
             "selected": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete menu list item selected container color",
+                  "$deprecated": "Deprecating per b/262592125"
                 }
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete menu list item container height",
+                "$deprecated": "Deprecating per b/262592125"
               }
             }
           },
           "divider": {
+            "$description": "Divider",
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete menu divider height",
+              "$deprecated": "Deprecating per b/262592125"
             },
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete menu divider color",
+              "$deprecated": "Deprecating per b/262592125"
             }
           },
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete menu container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete menu container shape"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete menu container shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete menu container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete menu container color"
             }
           },
           "cascading-menu-indicator": {
             "icon": {
+              "$description": "Icon",
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete menu cascading menu indicator icon size"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete menu cascading menu indicator icon color"
               }
             }
           }
         },
         "text-field": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field container height",
+              "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field container color"
             }
           },
           "error": {
+            "$description": "Error",
             "hover": {
+              "$description": "Hover",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Outlined autocomplete text field error hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover label text color"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error hover outline color"
                 }
               }
             },
             "focus": {
+              "$description": "Focus",
               "caret": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus caret color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlinedfield error focus trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus label text color"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined autocomplete text field error focus outline color"
                 }
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field error trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field error leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field error supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field error input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field error label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "text field error outline color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Outlined autocomplete text field hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover state layer color"
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field hover outline color"
               },
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete text field hover outline width"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field focus outline color"
               },
               "width": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete text field focus outline width"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined autocomplete text field disabled outline color"
               },
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete text field disabled outline width"
               }
             }
           },
           "caret": {
+            "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field caret color"
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field trailing icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field leading icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.outlined-autocomplete.text-field.supporting-text.font}",
@@ -1332,42 +1683,52 @@
                 "lineHeight": "{md.comp.outlined-autocomplete.text-field.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-autocomplete.text-field.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined autocomplete text field supporting text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined autocomplete text field supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined autocomplete text field supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field supporting text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "populated": {
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete text field label text populated size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-small.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined autocomplete text field label text populated line height"
               }
             },
             "type": {
@@ -1378,34 +1739,42 @@
                 "lineHeight": "{md.comp.outlined-autocomplete.text-field.label-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-autocomplete.text-field.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined autocomplete text field label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined autocomplete text field label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined autocomplete text field label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field label text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.outlined-autocomplete.text-field.input-text.font}",
@@ -1414,49 +1783,60 @@
                 "lineHeight": "{md.comp.outlined-autocomplete.text-field.input-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-autocomplete.text-field.input-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined autocomplete text field input text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined autocomplete text field input text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined autocomplete text field input text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field input text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field input text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field input text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field input text color"
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined autocomplete text field outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined autocomplete text field outline width"
             }
           }
         }
       },
       "filled-autocomplete": {
+        "$description": "For filled autocomplete text fields.",
         "menu": {
           "list-item": {
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.filled-autocomplete.menu.list-item.label-text.font}",
@@ -1465,409 +1845,529 @@
                   "lineHeight": "{md.comp.filled-autocomplete.menu.list-item.label-text.line-height}",
                   "letterSpacing": "{md.comp.filled-autocomplete.menu.list-item.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Filled autocomplete menu list item label text type style",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Filled autocomplete menu list item label text font",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Filled autocomplete menu list item label text weight",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete menu list item label text size",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete menu list item label text line height",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete menu list item label text tracking",
+                "$deprecated": "Deprecating per b/262592125"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete menu list item label text color",
+                "$deprecated": "Deprecating per b/262592125"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete menu list item container height",
+                "$deprecated": "Deprecating per b/262592125"
               }
             },
             "selected": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete menu list item selected container color",
+                  "$deprecated": "Deprecating per bug b/262592125"
                 }
               }
             }
           },
           "divider": {
+            "$description": "Divider",
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete menu divider height",
+              "$deprecated": "Deprecating per b/262592125"
             },
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete menu divider color",
+              "$deprecated": "Deprecating per b/262592125"
             }
           },
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete menu container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete menu container shape"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete menu container shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete menu container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete menu container color"
             }
           },
           "cascading-menu-indicator": {
             "icon": {
+              "$description": "Icon",
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete menu cascading menu indicator icon size"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete menu cascading menu indicator icon color"
               }
             }
           }
         },
         "text-field": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field container height",
+              "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small.top}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field container color"
             }
           },
           "error": {
+            "$description": "Error",
             "hover": {
+              "$description": "Hover",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Filled autocomplete text field error hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover label text color"
                 }
               },
               "active-indicator": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error hover active indicator color"
                 }
               }
             },
             "focus": {
+              "$description": "Focus",
               "caret": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "error.Filled focus caret color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus label text color"
                 }
               },
               "active-indicator": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled autocomplete text field error focus active indicator color"
                 }
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error label text color"
               }
             },
             "active-indicator": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field error active indicator color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filled autocomplete text field hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover state layer color"
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field hover active indicator color"
               },
               "height": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete text field hover active indicator height"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field focus active indicator color"
               },
               "height": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete text field focus active indicator height"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled active indicator color"
               },
               "height": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete text field disabled active indicator height"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled autocomplete text field disabled container color"
               }
             }
           },
           "caret": {
+            "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field caret color"
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field trailing icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field leading icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.filled-autocomplete.text-field.supporting-text.font}",
@@ -1876,42 +2376,52 @@
                 "lineHeight": "{md.comp.filled-autocomplete.text-field.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.filled-autocomplete.text-field.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled autocomplete text field supporting text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled autocomplete text field supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled autocomplete text field supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field supporting text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "populated": {
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete text field label text populated size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-small.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled autocomplete text field label text populated line height"
               }
             },
             "type": {
@@ -1922,34 +2432,42 @@
                 "lineHeight": "{md.comp.filled-autocomplete.text-field.label-text.line-height}",
                 "letterSpacing": "{md.comp.filled-autocomplete.text-field.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled autocomplete text field label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled autocomplete text field label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled autocomplete text field label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field label text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.filled-autocomplete.text-field.input-text.font}",
@@ -1958,127 +2476,160 @@
                 "lineHeight": "{md.comp.filled-autocomplete.text-field.input-text.line-height}",
                 "letterSpacing": "{md.comp.filled-autocomplete.text-field.input-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled autocomplete text field input text type styl"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled autocomplete text field input text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled autocomplete text field input text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field input text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field input text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field input text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field input text color"
             }
           },
           "active-indicator": {
+            "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled autocomplete text field active indicator color"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled autocomplete text field active indicator height"
             }
           }
         }
       },
       "outlined-select": {
+        "$description": "For outlined select text fields.",
         "menu": {
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select menu container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color."
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select menu container shape"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select menu container shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select menu container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select menu container color"
             }
           },
           "cascading-menu-indicator": {
             "icon": {
+              "$description": "Icon",
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select menu cascading menu indicator icon size"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select menu cascading menu indicator icon color"
               }
             }
           },
           "divider": {
+            "$description": "Divider",
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select menu divider height"
             },
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select menu divider color"
             }
           },
           "list-item": {
             "with-trailing-icon": {
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select menu list item with trailing icon trailing icon color"
                 },
                 "size": {
                   "$value": "24px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Outlined select menu list item with trailing icon trailing icon size"
                 }
               }
             },
             "with-leading-icon": {
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select menu list item with leading icon leading icon color"
                 },
                 "size": {
                   "$value": "24px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Outlined select menu list item with leading icon leading icon size"
                 }
               }
             },
             "selected": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select menu list item selected container color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.outlined-select.menu.list-item.label-text.font}",
@@ -2087,349 +2638,440 @@
                   "lineHeight": "{md.comp.outlined-select.menu.list-item.label-text.line-height}",
                   "letterSpacing": "{md.comp.outlined-select.menu.list-item.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Outlined select menu list item label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Outlined select menu list item label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Outlined select menu list item label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select menu list item label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select menu list item label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select menu list item label text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select menu list item label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select menu list item container height"
               }
             }
           }
         },
         "text-field": {
           "caret": {
+            "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field caret color",
+              "$deprecated": "Removed caret related tokens from Select variants as these components don't support entering free text."
             }
           },
           "error": {
+            "$description": "Error",
             "focus": {
+              "$description": "Focus",
               "caret": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus caret color",
+                  "$deprecated": "Removed caret related tokens from Select variants as these components don't support entering free text."
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus label text color"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error focus outline color"
                 }
               }
             },
             "hover": {
+              "$description": "Hover",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Outlined select text field error hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover label text color"
                 }
               },
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Outlined select text field error hover outline color"
                 }
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field error outline color"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field container height",
+              "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field container color"
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Outlined select text field hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover state layer color"
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field hover outline color"
               },
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select text field hover outline width"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field focus outline color"
               },
               "width": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select text field focus outline width"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined select text field disabled outline color"
               },
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select text field disabled outline width"
               }
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field trailing icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field leading icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.outlined-select.text-field.supporting-text.font}",
@@ -2438,42 +3080,52 @@
                 "lineHeight": "{md.comp.outlined-select.text-field.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-select.text-field.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined select text field supporting text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined select text field supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined select text field supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field supporting text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "populated": {
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select text field label text populated size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-small.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined select text field label text populated line height"
               }
             },
             "type": {
@@ -2484,34 +3136,42 @@
                 "lineHeight": "{md.comp.outlined-select.text-field.label-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-select.text-field.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined select text field label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined select text field label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined select text field label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field label text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.outlined-select.text-field.input-text.font}",
@@ -2520,127 +3180,159 @@
                 "lineHeight": "{md.comp.outlined-select.text-field.input-text.line-height}",
                 "letterSpacing": "{md.comp.outlined-select.text-field.input-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Outlined select text field input text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Outlined select text field input text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Outlined select text field input text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field input text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field input text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field input text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field input text color"
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined select text field outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined select text field outline width"
             }
           }
         }
       },
       "filled-select": {
+        "$description": "For filled select text fields.",
         "menu": {
           "container": {
+            "$description": "Container",
             "surface-tint-layer": {
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select menu container surface tint layer color",
+                "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select menu container shape"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select menu container shadow color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select menu container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select menu container color"
             }
           },
           "cascading-menu-indicator": {
             "icon": {
+              "$description": "Icon",
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select menu cascading menu indicator icon size"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select menu cascading menu indicator icon color"
               }
             }
           },
           "divider": {
+            "$description": "Divider",
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select menu divider height"
             },
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select menu divider color"
             }
           },
           "list-item": {
             "with-trailing-icon": {
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select menu list item with trailing icon trailing icon color"
                 },
                 "size": {
                   "$value": "24px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filled select menu list item with trailing icon trailing icon size"
                 }
               }
             },
             "with-leading-icon": {
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select menu list item with leading icon leading icon color"
                 },
                 "size": {
                   "$value": "24px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filled select menu list item with leading icon leading icon size"
                 }
               }
             },
             "selected": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select menu list item selected container color"
                 }
               }
             },
             "label-text": {
+              "$description": "Label text",
               "type": {
                 "$value": {
                   "fontFamily": "{md.comp.filled-select.menu.list-item.label-text.font}",
@@ -2649,355 +3341,451 @@
                   "lineHeight": "{md.comp.filled-select.menu.list-item.label-text.line-height}",
                   "letterSpacing": "{md.comp.filled-select.menu.list-item.label-text.tracking}"
                 },
-                "$type": "typography"
+                "$type": "typography",
+                "$description": "Filled select menu list item label text type style"
               },
               "font": {
                 "$value": "{md.sys.typescale.label-large.font}",
-                "$type": "fontFamily"
+                "$type": "fontFamily",
+                "$description": "Filled select menu list item label text font"
               },
               "weight": {
                 "$value": "{md.sys.typescale.label-large.weight}",
-                "$type": "fontWeight"
+                "$type": "fontWeight",
+                "$description": "Filled select menu list item label text weight"
               },
               "size": {
                 "$value": "{md.sys.typescale.label-large.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select menu list item label text size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select menu list item label text line height"
               },
               "tracking": {
                 "$value": "{md.sys.typescale.label-large.tracking}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select menu list item label text tracking"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select menu list item label text color"
               }
             },
             "container": {
+              "$description": "Container",
               "height": {
                 "$value": "48px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select menu list item container height"
               }
             }
           }
         },
         "text-field": {
           "caret": {
+            "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field caret color",
+              "$deprecated": "Removed caret related tokens from Select variants as these components don't support entering free text."
             }
           },
           "error": {
+            "$description": "Error",
             "focus": {
+              "$description": "Focus",
               "caret": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus caret color",
+                  "$deprecated": "Removed caret related tokens from Select variants as these components don't support entering free text."
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus label text color"
                 }
               },
               "active-indicator": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error focus active indicator color"
                 }
               }
             },
             "hover": {
+              "$description": "Hover",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Filled select text field error hover state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover leading icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.error}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover supporting text color"
                 }
               },
               "input-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover input text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover label text color"
                 }
               },
               "active-indicator": {
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filled select text field error hover active indicator color"
                 }
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error supporting text color"
               }
             },
             "input-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error input text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error label text color"
               }
             },
             "active-indicator": {
               "color": {
                 "$value": "{md.sys.color.error}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field error active indicator color"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field container height",
+              "$deprecated": "Removing fixed height token due to conflicts with text fields variants requiring dynamic height (multi-line, text area). Use height of internal elements and paddings to control component height."
             },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-small.top}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field container shape"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field container color"
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filled select text field hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover state layer color"
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field hover active indicator color"
               },
               "height": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select text field hover active indicator height"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field focus active indicator color"
               },
               "height": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select text field focus active indicator height"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled trailing icon color"
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled leading icon color"
               }
             },
             "supporting-text": {
+              "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled supporting text color"
               }
             },
             "input-text": {
+              "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled input text color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled label text color"
               }
             },
             "active-indicator": {
+              "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled active indicator color"
               },
               "height": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select text field disabled active indicator height"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filled select text field disabled container color"
               }
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field trailing icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field trailing icon color"
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field leading icon size"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field leading icon color"
             }
           },
           "supporting-text": {
+            "$description": "Supporting text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.filled-select.text-field.supporting-text.font}",
@@ -3006,42 +3794,52 @@
                 "lineHeight": "{md.comp.filled-select.text-field.supporting-text.line-height}",
                 "letterSpacing": "{md.comp.filled-select.text-field.supporting-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled select text field supporting text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled select text field supporting text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled select text field supporting text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field supporting text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field supporting text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field supporting text color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "populated": {
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select text field label text populated size"
               },
               "line-height": {
                 "$value": "{md.sys.typescale.body-small.line-height}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled select text field label text populated line height"
               }
             },
             "type": {
@@ -3052,34 +3850,42 @@
                 "lineHeight": "{md.comp.filled-select.text-field.label-text.line-height}",
                 "letterSpacing": "{md.comp.filled-select.text-field.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled select text field label text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled select text field label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled select text field label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field label text color"
             }
           },
           "input-text": {
+            "$description": "Input text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.filled-select.text-field.input-text.font}",
@@ -3088,41 +3894,51 @@
                 "lineHeight": "{md.comp.filled-select.text-field.input-text.line-height}",
                 "letterSpacing": "{md.comp.filled-select.text-field.input-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Filled select text field input text type style"
             },
             "font": {
               "$value": "{md.sys.typescale.body-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Filled select text field input text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.body-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Filled select text field input text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.body-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field input text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field input text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field input text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field input text color"
             }
           },
           "active-indicator": {
+            "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled select text field active indicator color"
             },
             "height": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled select text field active indicator height"
             }
           }
         }

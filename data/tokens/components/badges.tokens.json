@@ -2,8 +2,10 @@
   "md": {
     "comp": {
       "badge": {
+        "$description": "For badges.",
         "large": {
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.badge.large.label-text.font}",
@@ -12,57 +14,70 @@
                 "lineHeight": "{md.comp.badge.large.label-text.line-height}",
                 "letterSpacing": "{md.comp.badge.large.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Badge large label text type"
             },
             "font": {
               "$value": "{md.sys.typescale.label-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Badge large label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Badge large label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Badge large label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Badge large label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Badge large label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.on-error}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Badge large label text color"
             }
           },
           "size": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Badge large size"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Badge large shape"
           },
           "color": {
             "$value": "{md.sys.color.error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Badge large color"
           }
         },
         "size": {
           "$value": "6px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Badge size"
         },
         "shape": {
           "$value": "{md.sys.shape.corner.full}",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Badge shape"
         },
         "color": {
           "$value": "{md.sys.color.error}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Badge color"
         }
       }
     }

@@ -2,153 +2,201 @@
   "md": {
     "comp": {
       "carousel-item": {
+        "$description": "For carousel items.",
         "focus": {
+          "$description": "Focus",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Carousel focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item focus state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Carousel item focus state layer opacity"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item focus container elevation"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Carousel item container shape"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Carousel item container shadow color"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Carousel item container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Carousel item container color"
           }
         },
         "with-outline": {
           "disabled": {
+            "$description": "Disabled",
             "outline": {
+              "$description": "Outline",
               "color": {
                 "$value": "{md.sys.color.outline}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Carousel item disabled outline color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "outline": {
+              "$description": "Outline",
               "color": {
                 "$value": "{md.sys.color.outline}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Carousel item pressed outline color"
               }
             }
           },
           "focus": {
+            "$description": "Focus",
             "outline": {
+              "$description": "Outline",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Carousel item focus outline color"
               }
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item outline width"
             }
           },
           "hover": {
+            "$description": "Hover",
             "outline": {
+              "$description": "Outline",
               "color": {
                 "$value": "{md.sys.color.outline}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Carousel item hover outline color"
               }
             }
           }
         },
         "hover": {
+          "$description": "Hover",
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item hover state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Carousel item hover state layer opacity"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item hover container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Carousel item pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item pressed state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item pressed container elevation"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Carousel item disabled container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Carousel item disabled container color"
             }
           }
         }

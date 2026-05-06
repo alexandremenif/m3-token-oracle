@@ -2,253 +2,332 @@
   "md": {
     "comp": {
       "outlined-segmented-button": {
+        "$description": "This component is not recommended. Use connected button groups instead.\n\nFor outlined segmented buttons.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined segmented button focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined segmented button focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined segmented button focus state layer opacity"
             }
           }
         },
         "shape": {
           "$value": "{md.sys.shape.corner.full}",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Outlined segmented button shape"
         },
         "selected": {
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button selected container color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected pressed icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected pressed state layer color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected focus icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected  focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected hover icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected hover state layer color"
               }
             }
           },
           "with-icon": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button selected icon color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button selected label text color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined segmented button container height"
           }
         },
         "outline": {
           "width": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined segmented button outline width"
           },
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined segmented button outline color"
           }
         },
         "unselected": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected pressed icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected pressed state layer color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected focus icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected hover icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected hover state layer color"
               }
             }
           },
           "with-icon": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Outlined segmented button unselected icon color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button unselected label text color"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined segmented button pressed state layer opacity"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined segmented button hover state layer opacity"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button disabled icon color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button disabled label text color"
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined segmented button disabled outline color"
             }
           }
         },
         "with-icon": {
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined segmented button icon size"
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.outlined-segmented-button.label-text.font}",
@@ -257,27 +336,33 @@
               "lineHeight": "{md.comp.outlined-segmented-button.label-text.line-height}",
               "letterSpacing": "{md.comp.outlined-segmented-button.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Outlined segmented button label text type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Outlined segmented button label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Outlined segmented button label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined segmented button label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined segmented button label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined segmented button label text tracking"
           }
         }
       }

@@ -2,165 +2,215 @@
   "md": {
     "comp": {
       "navigation-drawer": {
+        "$description": "For the baseline navigation drawer. For expressive, use the expanded nav rail instead `md.comp.nav-rail.expanded`.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Navigation drawers focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation drawers focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation drawers focus state layer opacity"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers container color",
+            "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Use \"md.comp.navigation-drawer.modal.container.color\" or \"md.comp.navigation-drawer.standard.container.color\" instead depending on desired configuration. "
           },
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.large.end}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers container shape"
           },
           "height": {
             "$value": "100px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers container height"
           },
           "width": {
             "$value": "360px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers container width"
           }
         },
         "standard": {
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation drawers standard container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers standard container color"
             }
           }
         },
         "bottom": {
           "container": {
+            "$description": "Container",
             "shape": {
               "$value": "{md.sys.shape.corner.large.top}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation drawers bottom container shape"
             }
           }
         },
         "modal": {
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation drawers modal container elevation"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers modal container color"
             }
           }
         },
         "active": {
           "label-text": {
+            "$description": "Label text",
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight.prominent}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Navigation drawers active label text weight"
             },
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers active label text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active focus icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active hover icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers active icon color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active pressed icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers active pressed state layer color"
               }
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.navigation-drawer.label-text.font}",
@@ -169,42 +219,56 @@
               "lineHeight": "{md.comp.navigation-drawer.label-text.line-height}",
               "letterSpacing": "{md.comp.navigation-drawer.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Navigation drawers label text type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation drawers label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Navigation drawers label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers label text tracking"
           }
         },
         "divider": {
+          "$description": "Divider",
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers divider color",
+            "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.color as a replacement"
           }
         },
         "scrim": {
+          "$description": "[Deprecated] Scrim",
+          "$deprecated": true,
           "color": {
             "$value": "{md.ref.palette.neutral-variant20}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers scrim color",
+            "$deprecated": "Bug fix. Token does not represent M3 design intent. Use Neutral-Variant10 at 50% for scrims instead."
           }
         },
         "headline": {
+          "$description": "Headline",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.navigation-drawer.headline.font}",
@@ -213,116 +277,152 @@
               "lineHeight": "{md.comp.navigation-drawer.headline.line-height}",
               "letterSpacing": "{md.comp.navigation-drawer.headline.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Type style"
           },
           "font": {
             "$value": "{md.sys.typescale.title-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation drawers headline font"
           },
           "weight": {
             "$value": "{md.sys.typescale.title-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Navigation drawers headline weight"
           },
           "size": {
             "$value": "{md.sys.typescale.title-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers headline size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.title-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers headline line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.title-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers headline tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers headline color"
           }
         },
         "inactive": {
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive focus icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive hover icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers inactive icon color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation drawers inactive label text color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive pressed icon color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation drawers inactive pressed state layer color"
               }
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation drawers hover state layer opacity"
             }
           }
         },
         "large-badge-label": {
+          "$description": "Large badge label",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.navigation-drawer.large-badge-label.font}",
@@ -331,62 +431,79 @@
               "lineHeight": "{md.comp.navigation-drawer.large-badge-label.line-height}",
               "letterSpacing": "{md.comp.navigation-drawer.large-badge-label.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Navigation drawers large badge label type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation drawers large badge label font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Navigation drawers large badge label weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers large badge label size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers large badge label line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers large badge label tracking"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers large badge label color"
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "width": {
             "$value": "336px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers active indicator width"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers active indicator shape"
           },
           "height": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers active indicator height"
           },
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation drawers active indicator color"
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation drawers icon size"
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation drawers pressed state layer opacity"
             }
           }
         }

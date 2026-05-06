@@ -2,7 +2,9 @@
   "md": {
     "comp": {
       "snackbar": {
+        "$description": "For snackbars.",
         "supporting-text": {
+          "$description": "Supporting text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.snackbar.supporting-text.font}",
@@ -11,35 +13,43 @@
               "lineHeight": "{md.comp.snackbar.supporting-text.line-height}",
               "letterSpacing": "{md.comp.snackbar.supporting-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Snackbar supporting text"
           },
           "font": {
             "$value": "{md.sys.typescale.body-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Snackbar supporting text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.body-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Snackbar supporting text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.body-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar supporting text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.body-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar supporting text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.body-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar supporting text tracking"
           },
           "color": {
             "$value": "{md.sys.color.inverse-on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Snackbar supporting text color"
           }
         },
         "action": {
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.snackbar.action.label-text.font}",
@@ -48,184 +58,239 @@
                 "lineHeight": "{md.comp.snackbar.action.label-text.line-height}",
                 "letterSpacing": "{md.comp.snackbar.action.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Snackbar label text"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Snackbar label text font"
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Snackbar label text weight"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Snackbar label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Snackbar label text line height"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Snackbar label text tracking"
             },
             "color": {
               "$value": "{md.sys.color.inverse-primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Snackbar label text color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar pressed state layer color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar hover state layer color"
               }
             }
           }
         },
         "icon": {
+          "$description": "Icon",
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar icon pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon pressed state layer color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar icon focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Snackbar icon hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Snackbar icon hover state layer color"
               }
             }
           },
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar icon size"
           },
           "color": {
             "$value": "{md.sys.color.inverse-on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Snackbar icon color"
           }
         },
         "with-two-lines": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "68px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Snackbar container with two lines height"
             }
           }
         },
         "with-single-line": {
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Snackbar container with single line height"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Snackbar container elevation"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Snackbar container shadow color"
           },
           "color": {
             "$value": "{md.sys.color.inverse-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Snackbar container color"
           }
         }
       }

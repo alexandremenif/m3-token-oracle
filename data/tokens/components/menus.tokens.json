@@ -2,135 +2,164 @@
   "md": {
     "comp": {
       "menus": {
+        "$description": "Common tokens for expressive menus. For baseline menus, use \"Menu (baseline)\" tokens `md.comp.menu`.",
         "menu-item": {
           "height": {
             "$value": "44px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item height"
           },
           "trailing-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item trailing space"
           },
           "leading-space": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item leading space"
           },
           "trailing-icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item trailing icon size"
             }
           },
           "top-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item top space"
           },
           "between-space": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item between space"
           },
           "bottom-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item bottom space"
           },
           "leading-icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item leading icon size"
             }
           },
           "last-child": {
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner.extra-small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu item last child inner corner corner size"
               }
             },
             "shape": {
               "$value": "{md.sys.shape.corner.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item last child shape"
             }
           },
           "first-child": {
             "shape": {
               "$value": "{md.sys.shape.corner.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item first child shape"
             },
             "inner-corner": {
               "corner-size": {
                 "$value": "{md.sys.shape.corner.extra-small}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu item first child inner corner corner size"
               }
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu item shape"
           },
           "trailing-supporting-text": {
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Menu item trailing supporting text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item trailing supporting text tracking"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item trailing supporting text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item trailing supporting text line height"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Menu item trailing supporting text font"
             }
           },
           "supporting-text": {
             "weight": {
               "$value": "{md.sys.typescale.body-small.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Menu item supporting text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.body-small.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item supporting text tracking"
             },
             "line-height": {
               "$value": "{md.sys.typescale.body-small.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item supporting text line height"
             },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item supporting text size"
             },
             "font": {
               "$value": "{md.sys.typescale.body-small.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Menu item supporting text font"
             }
           },
           "label-text": {
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Menu item label text weight"
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item label text tracking"
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item label text size"
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item label text line height"
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Menu item label text font"
             }
           },
           "focus": {
@@ -138,23 +167,28 @@
               "outline": {
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu item focus indicator outline offset"
                 }
               },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu item focus indicator thickness"
               },
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu item focus indicator color"
               }
             }
           },
           "selected": {
+            "$description": "Selected",
             "shape": {
               "$value": "{md.sys.shape.corner.medium}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item selected shape"
             }
           }
         },
@@ -162,67 +196,80 @@
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.large}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu active container shape"
             }
           }
         },
         "horizontal": {
+          "$description": "Horizontal",
           "menu-item": {
             "focused": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal menu item focused shape"
               }
             },
             "hovered": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal menu item hovered shape"
               }
             },
             "pressed": {
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal menu item pressed shape"
               }
             },
             "leading-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal menu item leading space"
             },
             "bottom-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal menu item bottom space"
             },
             "top-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal menu item top space"
             },
             "between-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal menu item between space"
             },
             "trailing-space": {
               "$value": "12px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal menu item trailing space"
             },
             "selected": {
               "pressed": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu horizontal menu item selected pressed shape"
                 }
               },
               "focused": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu horizontal menu item selected focused shape"
                 }
               },
               "hovered": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu horizontal menu item selected hovered shape"
                 }
               }
             }
@@ -230,43 +277,52 @@
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal container shape"
             },
             "bottom-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal container bottom space"
             },
             "top-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal container top space"
             }
           },
           "icon-only": {
             "gap": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu horizontal icon only gap"
             },
             "menu-item": {
               "bottom-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal icon only menu item bottom space"
               },
               "top-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal icon only menu item top space"
               },
               "trailing-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal icon only menu item trailing space"
               },
               "leading-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu horizontal icon only menu item leading space"
               },
               "selected": {
                 "shape": {
                   "$value": "{md.sys.shape.corner.full}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Menu horizontal icon only menu item selected shape"
                 }
               }
             }
@@ -275,85 +331,101 @@
         "container": {
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu container elevation"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.large}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu container shape"
           }
         },
         "group": {
           "padding": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu group padding"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu group shape"
           }
         },
         "gap": {
           "$value": "2px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Menu gap"
         },
         "vibrant": {
+          "$description": "Color tokens for the vibrant expressive menu.",
           "menu-item": {
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant menu item supporting text color"
               }
             },
             "trailing-supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant menu item trailing supporting text color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant menu item leading icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant menu item label text color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant menu item trailing icon color"
               }
             },
             "color": {
               "$value": "{md.sys.color.tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu vibrant menu item color"
             },
             "selected": {
               "container": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected container color"
                 }
               },
               "pressed": {
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected pressed label text color"
                   }
                 },
                 "state-layer": {
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu vibrant menu item selected pressed state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected pressed state layer color"
                   }
                 }
               },
@@ -361,17 +433,20 @@
                 "state-layer": {
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu vibrant menu item selected focused state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected focused state layer color"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected focused label text color"
                   }
                 }
               },
@@ -379,48 +454,56 @@
                 "state-layer": {
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu vibrant menu item selected hovered state layer opacity"
                   },
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected hovered state layer color"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant menu item selected hovered label text color"
                   }
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected leading icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected label text color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item selected supporting text color"
                 }
               }
             },
@@ -428,169 +511,201 @@
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu vibrant menu item active state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item active state layer color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu vibrant menu item pressed state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed leading icon color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item pressed label text color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu vibrant menu item focused state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused leading icon color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item focused label text color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu vibrant menu item hovered state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered state layer color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered leading icon color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item hovered label text color"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item disabled trailing icon color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item disabled leading icon color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item disabled trailing supporting text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item disabled supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant menu item disabled label text color"
                 }
               }
             }
@@ -598,20 +713,23 @@
           "section-label-text": {
             "color": {
               "$value": "{md.sys.color.on-tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu vibrant section label text color"
             }
           },
           "icon-button": {
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant icon button icon color"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu vibrant icon button container color"
               }
             },
             "selected": {
@@ -619,52 +737,63 @@
                 "icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu vibrant icon button selected disabled icon color"
                   }
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button selected icon color"
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button selected container color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button pressed state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button focused state layer color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button hovered state layer color"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu vibrant icon button disabled icon color"
                 }
               }
             }
@@ -672,89 +801,106 @@
           "container": {
             "color": {
               "$value": "{md.sys.color.tertiary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu vibrant container color"
             }
           }
         },
         "standard": {
+          "$description": "Color tokens for the standard expressive menu.",
           "menu-item": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item container color"
               }
             },
             "active": {
               "state-layer": {
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu standard menu item active state layer opacity"
                 },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item active state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item focused leading icon color"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu standard menu item focused state layer opacity"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item focused label text color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item focused trailing icon color"
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item disabled leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item disabled trailing icon color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item disabled supporting text color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item disabled trailing supporting text color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item disabled label text color"
                 }
               }
             },
@@ -763,41 +909,48 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused state layer color"
                   },
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu standard menu item selected focused state layer opacity"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused label text color"
                   }
                 },
                 "supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused supporting text color"
                   }
                 },
                 "trailing-supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused trailing supporting text color"
                   }
                 },
                 "leading-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused leading icon color"
                   }
                 },
                 "trailing-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected focused trailing icon color"
                   }
                 }
               },
@@ -805,41 +958,48 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed state layer color"
                   },
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu standard menu item selected pressed state layer opacity"
                   }
                 },
                 "supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed supporting text color"
                   }
                 },
                 "leading-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed leading icon color"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed label text color"
                   }
                 },
                 "trailing-supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed trailing supporting text color"
                   }
                 },
                 "trailing-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected pressed trailing icon color"
                   }
                 }
               },
@@ -847,41 +1007,48 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered state layer color"
                   },
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
-                    "$type": "number"
+                    "$type": "number",
+                    "$description": "Menu standard menu item selected hovered state layer opacity"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered label text color"
                   }
                 },
                 "supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered supporting text color"
                   }
                 },
                 "trailing-supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered trailing supporting text color"
                   }
                 },
                 "leading-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered leading icon color"
                   }
                 },
                 "trailing-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected hovered trailing icon color"
                   }
                 }
               },
@@ -889,166 +1056,195 @@
                 "container": {
                   "color": {
                     "$value": "{md.sys.color.tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected disabled container color"
                   }
                 },
                 "label-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected disabled label text color"
                   }
                 },
                 "leading-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected disabled leading icon color"
                   }
                 },
                 "trailing-icon": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected disabled trailing icon color"
                   }
                 },
                 "trailing-supporting-text": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard menu item selected disabled trailing supporting text color"
                   }
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected container color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected label text color"
                 }
               },
               "supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected supporting text color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected trailing icon color"
                 }
               },
               "trailing-supporting-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item selected trailing supporting text color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu standard menu item pressed state layer opacity"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item pressed label text color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item pressed leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item pressed trailing icon color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Menu standard menu item hovered state layer opacity"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item hovered label text color"
                 }
               },
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item hovered leading icon color"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard menu item hovered trailing icon color"
                 }
               }
             },
             "trailing-supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item trailing supporting text color"
               }
             },
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item trailing icon color"
               }
             },
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item leading icon color"
               }
             },
             "supporting-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item supporting text color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard menu item label text color"
               }
             }
           },
           "section-label-text": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu standard section label text color"
             }
           },
           "icon-button": {
@@ -1057,7 +1253,8 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard icon button selected pressed state layer color"
                   }
                 }
               },
@@ -1065,7 +1262,8 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard icon button selected focused state layer color"
                   }
                 }
               },
@@ -1073,20 +1271,23 @@
                 "state-layer": {
                   "color": {
                     "$value": "{md.sys.color.on-tertiary-container}",
-                    "$type": "color"
+                    "$type": "color",
+                    "$description": "Menu standard icon button selected hovered state layer color"
                   }
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button selected icon color"
                 }
               },
               "container": {
                 "color": {
                   "$value": "{md.sys.color.tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button selected container color"
                 }
               }
             },
@@ -1094,53 +1295,64 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button disabled icon color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button focused state layer color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button pressed state layer color"
                 }
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard icon button hovered state layer color"
                 }
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard icon button icon color"
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu standard icon button container color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "icon-button": {
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu standard disabled icon button icon color"
                 }
               }
             }
@@ -1148,11 +1360,13 @@
           "container": {
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu standard container shadow color"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu standard container color"
             }
           }
         },
@@ -1160,46 +1374,63 @@
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.small}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu inactive container shape"
             }
           }
         }
       },
       "menu": {
+        "$description": "Tokens for baseline GM3 menus. For expressive menus, use `md.comp.menus` instead.",
         "focus": {
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.inner-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu item focus indicator offset",
+                "$deprecated": "Updating to include menu item"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu item focus indicator thickness",
+              "$deprecated": "Updating to include menu item"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu item focus indicator color",
+              "$deprecated": "Updating to include menu item"
             }
           }
         },
         "list-item": {
           "focus": {
+            "$description": "Focus",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item focus label text color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Menu list item focus state layer opacity",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item focus state layer color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             }
           },
@@ -1208,26 +1439,35 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item with leading icon - icon color",
+                  "$deprecated": "Deprecated to remove nested tokens"
                 }
               },
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item with trailing icon - icon color",
+                  "$deprecated": "Deprecated to remove nested tokens"
                 }
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item selected label text color",
+                "$deprecated": "Deprecated to remove nested tokens"
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item selected container color",
+                "$deprecated": "Deprecated to remove nested tokens"
               }
             }
           },
@@ -1236,7 +1476,9 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item pressed trailing icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
                 }
               }
             },
@@ -1244,7 +1486,9 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item focus trailing icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
                 }
               }
             },
@@ -1252,26 +1496,37 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item hover trailing icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item disabled trailing icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
                 }
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item trailing icon color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               },
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu list item trailing icon size",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             }
           },
@@ -1280,7 +1535,9 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item pressed leading icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
                 }
               }
             },
@@ -1288,7 +1545,9 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item focus leading icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
                 }
               }
             },
@@ -1296,74 +1555,108 @@
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item hover leading icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
                 }
               }
             },
             "disabled": {
+              "$description": "Disabled",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Menu list item disabled leading icon color",
+                  "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
                 }
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item leading icon color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               },
               "size": {
                 "$value": "24px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Menu list item leading icon size",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             }
           },
           "pressed": {
+            "$description": "Pressed",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item pressed label text color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Menu list item pressed state layer opacity",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item pressed state layer color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead"
               }
             }
           },
           "hover": {
+            "$description": "Hover",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item hover label text color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Menu list item hover state layer opacity",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item hover state layer color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Menu list item disabled label text color",
+                "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "type": {
               "$value": {
                 "fontFamily": "{md.comp.menu.list-item.label-text.font}",
@@ -1372,84 +1665,118 @@
                 "lineHeight": "{md.comp.menu.list-item.label-text.line-height}",
                 "letterSpacing": "{md.comp.menu.list-item.label-text.tracking}"
               },
-              "$type": "typography"
+              "$type": "typography",
+              "$description": "Label text type style",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "font": {
               "$value": "{md.sys.typescale.label-large.font}",
-              "$type": "fontFamily"
+              "$type": "fontFamily",
+              "$description": "Menu list item label text font",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead.  "
             },
             "weight": {
               "$value": "{md.sys.typescale.label-large.weight}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Menu list item label text weight",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "size": {
               "$value": "{md.sys.typescale.label-large.size}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu list item label text size",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "line-height": {
               "$value": "{md.sys.typescale.label-large.line-height}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu list item label text line height",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "tracking": {
               "$value": "{md.sys.typescale.label-large.tracking}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu list item label text tracking",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu list item label text color",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead.  "
             }
           },
           "container": {
+            "$description": "Container",
             "height": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu list item container height",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead.  "
             }
           }
         },
         "container": {
+          "$description": "Container",
           "elevation": {
             "$value": "{md.sys.elevation.level2}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu container elevation"
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Menu container shadow color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Menu container color"
           },
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           }
         },
         "cascading-menu-indicator": {
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Menu icon size",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Menu icon color",
+              "$deprecated": "Deprecated to reduce reliance on embedded component tokens. Please use standalone list component tokens instead."
             }
           }
         },
         "divider": {
+          "$description": "Divider",
           "color": {
             "$value": "{md.sys.color.surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Menu divider color",
+            "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.color as a replacement"
           },
           "height": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Menu divider height",
+            "$deprecated": "Depcrecating all divider tokens nested across components. Please use the standalone divider component token md.comp.divider.thickness as a replacement"
           }
         }
       }

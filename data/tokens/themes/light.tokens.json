@@ -4,123 +4,154 @@
       "color": {
         "on-surface": {
           "$value": "{md.ref.palette.neutral0}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Text and icons shown against the surface color"
         },
         "on-surface-variant": {
           "$value": "{md.ref.palette.neutral-variant0}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "For text and icons to indicate active or inactive component state"
         },
         "surface": {
           "$value": "{md.ref.palette.neutral100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface color for components like cards, sheets, and menus"
         },
         "surface-container": {
           "$value": "#F0F4F9",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface Container"
         },
         "surface-tint": {
           "$value": "#6991D6",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface tint",
+          "$deprecated": "This token should no longer be used and its function/usage has been replaced by the tonal surface colors"
         },
         "primary": {
           "$value": "{md.ref.palette.primary20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Main color used across screens and components"
         },
         "surface-container-highest": {
           "$value": "#DDE3EA",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface Container Highest"
         },
         "shadow": {
           "$value": "{md.ref.palette.neutral0}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "For shadows applied to elevated components"
         },
         "on-error": {
           "$value": "{md.ref.palette.error100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Used for text and icons on the error color"
         },
         "error": {
           "$value": "{md.ref.palette.error20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Indicates errors, such as invalid input in a date picker"
         },
         "secondary": {
           "$value": "{md.ref.palette.secondary20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Accent color used across screens and components"
         },
         "surface-container-low": {
           "$value": "#F8FAFD",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface Container Low"
         },
         "outline": {
           "$value": "{md.ref.palette.neutral-variant20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Subtle color used for boundaries"
         },
         "on-secondary-container": {
           "$value": "{md.ref.palette.secondary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Contrast-passing color shown against the secondary container"
         },
         "secondary-container": {
           "$value": "{md.ref.palette.secondary30}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Less prominent container color, for components like tonal buttons"
         },
         "on-primary": {
           "$value": "{md.ref.palette.primary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Text and icons shown against the primary color"
         },
         "on-secondary": {
           "$value": "{md.ref.palette.secondary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Text and icons shown against the secondary color"
         },
         "outline-variant": {
           "$value": "{md.ref.palette.neutral-variant30}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Outline-variant is used to define the border of a component where 3:1 contrast ratio isn’t required, a container, or a divider."
         },
         "inverse-surface": {
           "$value": "{md.ref.palette.neutral20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Displays opposite color of the surrounding UI"
         },
         "inverse-on-surface": {
           "$value": "{md.ref.palette.neutral100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Used for text and icons shown against the inverse surface color"
         },
         "surface-variant": {
           "$value": "{md.ref.palette.neutral-variant90}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Alternate surface color, can be used for active states"
         },
         "surface-container-high": {
           "$value": "#E9EEF6",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Surface Container High"
         },
         "on-primary-container": {
           "$value": "{md.ref.palette.primary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Contrast-passing color shown against the primary container"
         },
         "tertiary": {
           "$value": "{md.ref.palette.tertiary20}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Contrasting accent color used across screens and components"
         },
         "on-tertiary": {
           "$value": "{md.ref.palette.tertiary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Text and icons shown against the tertiary color"
         },
         "on-tertiary-container": {
           "$value": "{md.ref.palette.tertiary100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Contrast-passing color shown against the tertiary container"
         },
         "primary-container": {
           "$value": "{md.ref.palette.primary30}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Standout container color for key components"
         },
         "tertiary-container": {
           "$value": "{md.ref.palette.tertiary30}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Contrasting container color, for components like input fields"
         },
         "inverse-primary": {
           "$value": "{md.ref.palette.primary80}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Displays opposite of the primary color"
         },
         "on-error-container": {
           "$value": "{md.ref.palette.error100}",
-          "$type": "color"
+          "$type": "color",
+          "$description": "Used for text and icons on the error-container color"
         }
       },
       "typescale": {
@@ -133,35 +164,45 @@
             "letterSpacing": "{md.sys.typescale.headline-medium.tracking}"
           },
           "$type": "typography",
+          "$description": "Headline Medium",
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium slnt"
           },
           "opsz": {
             "$value": 28,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Medium fill"
           }
         },
         "headline-small": {
@@ -173,35 +214,45 @@
             "letterSpacing": "{md.sys.typescale.headline-small.tracking}"
           },
           "$type": "typography",
+          "$description": "Headline Small",
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small crsv"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small slnt"
           },
           "opsz": {
             "$value": 24,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small rond"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Small fill"
           }
         },
         "title-large": {
@@ -213,35 +264,45 @@
             "letterSpacing": "{md.sys.typescale.title-large.tracking}"
           },
           "$type": "typography",
+          "$description": "Title Large",
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large slnt"
           },
           "opsz": {
             "$value": 22,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Large fill"
           }
         },
         "body-large": {
@@ -253,55 +314,70 @@
             "letterSpacing": "{md.sys.typescale.body-large.tracking}"
           },
           "$type": "typography",
+          "$description": "Body Large",
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Body Large font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Body Large font weight"
           },
           "size": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Large font size"
           },
           "line-height": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Large line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Large font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large slnt"
           },
           "opsz": {
             "$value": 16,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Body Large fill"
           }
         },
         "title-medium": {
@@ -313,55 +389,70 @@
             "letterSpacing": "{md.sys.typescale.title-medium.tracking}"
           },
           "$type": "typography",
+          "$description": "Title Medium",
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Title Medium font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-medium}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Title Medium font weight"
           },
           "size": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Medium font size"
           },
           "line-height": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Medium line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Medium font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium wdth"
           },
           "wght": {
             "$value": 500,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium slnt"
           },
           "opsz": {
             "$value": 16,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Title Medium fill"
           }
         },
         "label-large": {
@@ -373,60 +464,77 @@
             "letterSpacing": "{md.sys.typescale.label-large.tracking}"
           },
           "$type": "typography",
+          "$description": "Label Large",
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Label Large font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-medium}",
             "$type": "fontWeight",
+            "$description": "Label Large font weight",
             "prominent": {
               "$value": "{md.ref.typeface.weight-bold}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Label Large font weight prominent",
+              "$deprecated": "No longer in user. Please use emphasized token instead"
             }
           },
           "size": {
             "$value": "14px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Large font size"
           },
           "line-height": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Large line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Large font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large wdth"
           },
           "wght": {
             "$value": 500,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large slnt"
           },
           "opsz": {
             "$value": 14,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Large hexp"
           }
         },
         "label-large-fill": {
-          "$type": "number"
+          "$type": "number",
+          "$description": "Label Large fill"
         },
         "label-medium": {
           "$value": {
@@ -437,59 +545,76 @@
             "letterSpacing": "{md.sys.typescale.label-medium.tracking}"
           },
           "$type": "typography",
+          "$description": "Label Medium",
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Label Medium font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-medium}",
             "$type": "fontWeight",
+            "$description": "Label Medium font weight",
             "prominent": {
               "$value": "{md.ref.typeface.weight-bold}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Label Medium font weight prominent",
+              "$deprecated": "No longer in user. Please use emphasized token instead"
             }
           },
           "size": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Medium font size"
           },
           "line-height": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Medium line height"
           },
           "tracking": {
             "$value": "0.1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Medium font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium wdth"
           },
           "wght": {
             "$value": 500,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium  slnt"
           },
           "opsz": {
             "$value": 12,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Label Medium fill"
           }
         },
         "display-small": {
@@ -501,77 +626,97 @@
             "letterSpacing": "{md.sys.typescale.display-small.tracking}"
           },
           "$type": "typography",
+          "$description": "Display Small",
           "font": {
             "$value": "{md.ref.typeface.brand}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Display Small font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Display Small font weight"
           },
           "size": {
             "$value": "36px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Small font size"
           },
           "line-height": {
             "$value": "44px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Small line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Small font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small slnt"
           },
           "opsz": {
             "$value": 36,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small opsz"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small rond"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small grad"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Display Small fill"
           }
         },
         "label-small": {
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Label Small font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-medium}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Label Small font weight"
           },
           "size": {
             "$value": "11px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Small font size"
           },
           "line-height": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Small line height"
           },
           "tracking": {
             "$value": "0.1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Label Small font tracking"
           }
         },
         "headline-large": {
@@ -583,261 +728,323 @@
             "letterSpacing": "{md.sys.typescale.headline-large.tracking}"
           },
           "$type": "typography",
+          "$description": "Headline Large",
           "font": {
             "$value": "{md.ref.typeface.brand}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Headline Large font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Headline Large font weight"
           },
           "size": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Headline Large font size"
           },
           "line-height": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Headline Large line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Headline Large font tracking"
           },
           "wdth": {
             "$value": 100,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large wdth"
           },
           "wght": {
             "$value": 400,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large wght"
           },
           "slnt": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large slnt"
           },
           "opsz": {
             "$value": 32,
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large opsz"
           },
           "grad": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large grad"
           },
           "rond": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large rond"
           },
           "crsv": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large crsv"
           },
           "hexp": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large hexp"
           },
           "fill": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Headline Large fill"
           }
         },
         "title-small": {
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Title Small font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-medium}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Title Small font weight"
           },
           "size": {
             "$value": "14px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Small font size"
           },
           "line-height": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Small line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Title Small font tracking"
           }
         },
         "body-medium": {
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Body Medium font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Body Medium font weight"
           },
           "size": {
             "$value": "14px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Medium font size"
           },
           "line-height": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Medium line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Medium font tracking"
           }
         },
         "body-small": {
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Body Small font weight"
           },
           "tracking": {
             "$value": "0.1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Small font tracking"
           },
           "line-height": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Small line height"
           },
           "size": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Body Small font size"
           },
           "font": {
             "$value": "{md.ref.typeface.plain}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Body Small font name"
           }
         },
         "display-large": {
           "font": {
             "$value": "{md.ref.typeface.brand}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Display Large font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Display Large font weight"
           },
           "size": {
             "$value": "57px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Large font size"
           },
           "line-height": {
             "$value": "64px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Large line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Large font tracking"
           }
         },
         "display-medium": {
           "font": {
             "$value": "{md.ref.typeface.brand}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Display Medium font name"
           },
           "weight": {
             "$value": "{md.ref.typeface.weight-regular}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Display Medium font weight"
           },
           "size": {
             "$value": "45px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Medium font size"
           },
           "line-height": {
             "$value": "52px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Medium line height"
           },
           "tracking": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Display Medium font tracking"
           }
         }
       },
       "elevation": {
         "level0": {
           "$value": "undefinedpx",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "0"
         },
         "level2": {
           "$value": "3px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "+2"
         },
         "level1": {
           "$value": "1px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "+1"
         },
         "level3": {
           "$value": "6px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "+3"
         },
         "level4": {
           "$value": "8px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "+4"
         }
       },
       "shape": {
         "corner": {
           "none": {
             "$value": "0px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "No rounding"
           },
           "full": {
             "$value": "0px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Use for: Badge, Buttons, Icon buttons, Sliders, Switches, Search bar"
           },
           "extra-large": {
             "$value": "28px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extra large rounding"
           },
           "small": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Small rounding"
           },
           "medium": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Medium rounding"
           },
           "large": {
             "$value": "16px",
             "$type": "dimension",
+            "$description": "Large rounding",
             "top": {
               "$value": "0px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Large top rounding"
             },
             "end": {
               "$value": "0px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Large end rounding"
             },
             "start": {
               "$value": "0px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Large start rounding"
             }
           },
           "large-increased": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Large increased rounding"
           },
           "extra-small": {
             "$value": "4px",
             "$type": "dimension",
+            "$description": "Extra small rounding",
             "top": {
               "$value": "0px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Extra small top rounding"
             }
           }
         },
         "corner-value": {
           "large": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Large corner value"
           },
           "large-increased": {
             "$value": "20px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Large increased corner value"
           },
           "medium": {
             "$value": "12px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Medium corner value"
           },
           "extra-small": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Extra small corner value"
           },
           "small": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Small corner value"
           }
         }
       },
@@ -845,35 +1052,42 @@
         "focus-indicator": {
           "outer-offset": {
             "$value": "2px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Focus indicator outer offset"
           },
           "thickness": {
             "$value": "3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Focus indicator thickness"
           },
           "inner-offset": {
             "$value": "-3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Focus indicator inner offset"
           }
         },
         "pressed": {
           "state-layer-opacity": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Pressed state layer opacity"
           }
         },
         "focus": {
           "state-layer-opacity": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Focus state layer opacity"
           }
         },
         "hover": {
           "state-layer-opacity": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Hover state layer opacity"
           }
         },
         "dragged": {
           "state-layer-opacity": {
-            "$type": "number"
+            "$type": "number",
+            "$description": "Dragged state layer opacity"
           }
         }
       },
@@ -898,7 +1112,8 @@
                 },
                 "createTime": "2024-09-19T19:07:37.191261Z"
               },
-              "$type": "other"
+              "$type": "other",
+              "$description": "Motion spring fast spatial"
             }
           }
         }

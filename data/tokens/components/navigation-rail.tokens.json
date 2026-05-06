@@ -2,148 +2,182 @@
   "md": {
     "comp": {
       "nav-rail": {
+        "$description": "Common tokens for nav rail.",
         "expanded": {
+          "$description": "For expanded nav rail.",
           "modal": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.surface-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail expanded modal container color"
               },
               "shape": {
                 "$value": "{md.sys.shape.corner.large}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail expanded modal container shape"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail expanded modal container elevation"
               }
             }
           },
           "container": {
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Nav rail expanded container color"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail expanded container shape"
             },
             "width": {
               "minimum": {
                 "$value": "220px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail expanded container width minimum"
               },
               "maximum": {
                 "$value": "360px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail expanded container width maximum"
               }
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail expanded container elevation"
             }
           },
           "vertical": {
             "trailing-space": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail expanded vertical trailing space",
+              "$deprecated": "Token moved to nav rail item horizontal set"
             }
           },
           "between-item-space": {
             "$value": "undefinedpx",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav rail expanded between item space",
+            "$deprecated": "Token not needed as value is \"0dp\""
           },
           "top-space": {
             "$value": "44px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav rail expanded top space"
           }
         },
         "collapsed": {
+          "$description": "For collapsed nav rail.",
           "container": {
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Nav rail collapsed container color"
             },
             "width": {
               "$value": "96px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail collapsed container width"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail collapsed container elevation"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail collapsed container shape"
             }
           },
           "item": {
             "vertical-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail collapsed item vertical space"
             }
           },
           "top-space": {
             "$value": "44px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav rail collapsed item top space"
           },
           "narrow": {
             "container": {
               "width": {
                 "$value": "80px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail collapsed narrow container width"
               }
             }
           }
         },
         "item": {
+          "$description": "Common tokens for all nav items.",
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item icon size"
             }
           },
           "active-indicator": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item active indicator shape"
             },
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item active indicator leading space"
             },
             "icon-label-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item active indicator icon label space"
             },
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item active indicator trailing space"
             }
           },
           "container": {
             "height": {
               "$value": "64px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item container height"
             },
             "vertical-space": {
               "$value": "6px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item container vertical space"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item container shape"
             }
           },
           "header-space-minimum": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Nav rail item header space minimum"
           },
           "short": {
             "container": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item short container height"
               }
             }
           },
@@ -151,54 +185,66 @@
             "indicator": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail item active indicator color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail item active label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail item active icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item active hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav rail item active hovered state layer opacity"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item active focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav rail item active focused state layer opacity"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item active pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "Nav rail item active pressed state layer opacity"
                 }
               }
             }
@@ -207,168 +253,223 @@
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail item inactive label text color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Nav rail item inactive icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item inactive hovered state layer color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item inactive focused state layer color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Nav rail item inactive pressed state layer color"
                 }
               }
             }
           },
           "vertical": {
+            "$description": "For vertical nav rail items, where elements are stacked. ",
             "active-indicator": {
               "height": {
                 "$value": "32px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item vertical active indicator height"
               },
               "width": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item vertical active indicator width"
               }
             },
             "icon-label-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item vertical icon label space"
             },
             "trailing-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item vertical trailing space"
             },
             "label-text": {
               "font": {
                 "$value": "{md.sys.typescale.label-medium}",
-                "$type": "other"
+                "$type": "other",
+                "$description": "Nav rail item vertical label text"
               }
             },
             "leading-space": {
               "$value": "16px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item vertical leading-space"
             }
           },
           "horizontal": {
+            "$description": "For horizontal nav rail items, where elements are side-by-side.",
             "label-text": {
               "font": {
                 "$value": "{md.sys.typescale.label-large}",
-                "$type": "other"
+                "$type": "other",
+                "$description": "Nav rail item horizontal label text"
               }
             },
             "active-indicator": {
               "height": {
                 "$value": "56px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item horizontal active indicator height"
               }
             },
             "full-width": {
               "leading-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item horizontal full width leading space"
               },
               "trailing-space": {
                 "$value": "16px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Nav rail item horizontal full width trailing space"
               }
             },
             "icon-label-space": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Nav rail item horizontal icon-label-space"
             }
           }
         }
       },
       "navigation-rail": {
+        "$description": "For baseline navigation rails. For expressive, use all nav rail token sets`md.comp.nav-rail` and corresponding `.collapsed` and `.item` token sets.",
         "menu": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu pressed icon color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Navigation rail menu pressed state layer opacity",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu pressed state layer color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu focus icon color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Navigation rail menu focus state layer opacity",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu focus state layer color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu hover icon color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Navigation rail menu hover state layer opacity",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail menu hover state layer color",
+                "$deprecated": "Using menu button token instead, this token no longer needed."
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation rail menu icon size",
+              "$deprecated": "Using menu button token instead, this token no longer needed."
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation rail menu icon color",
+              "$deprecated": "Using menu button token instead, this token no longer needed."
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "type": {
             "$value": {
               "fontFamily": "{md.comp.navigation-rail.label-text.font}",
@@ -377,197 +478,264 @@
               "lineHeight": "{md.comp.navigation-rail.label-text.line-height}",
               "letterSpacing": "{md.comp.navigation-rail.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Label text type style"
           },
           "font": {
             "$value": "{md.sys.typescale.label-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation rail label font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-medium.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Navigation rail label weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail label size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-medium.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail label line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail label tracking"
           },
           "letter-spacing": {
             "$value": "{md.sys.typescale.label-medium.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail label letter spacing",
+            "$deprecated": "For consistency, we have standardized typography naming. Replace usage with the suggested token."
           },
           "font-size": {
             "$value": "{md.sys.typescale.label-medium.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail label font size",
+            "$deprecated": "For consistency, we have standardized typography naming. Replace usage with the suggested token."
           },
           "font-family": {
             "$value": "{md.sys.typescale.label-medium.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation rail label font family",
+            "$deprecated": "For consistency, we have standardized typography naming. Replace usage with the suggested token."
           }
         },
         "inactive": {
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation rail label inactive text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive focus label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive hover label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation rail inactive icon color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive pressed label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail inactive pressed state layer color"
               }
             }
           }
         },
         "active": {
           "label-text": {
+            "$description": "Label text",
             "weight": {
               "$value": "{md.sys.typescale.label-medium.weight.prominent}",
-              "$type": "fontWeight"
+              "$type": "fontWeight",
+              "$description": "Navigation rail active label weight"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation rail label active text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail focus label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active focus icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active focus state layer color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active hover label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active hover icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active hover state layer color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Navigation rail active icon color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active pressed label text color"
               }
             },
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active pressed icon color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Navigation rail active pressed state layer color"
               }
             }
           }
         },
         "large-badge-label": {
+          "$description": "[Deprecated] Large badge label",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.on-error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation rail large badge label color",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "type": {
             "$value": {
@@ -577,136 +745,190 @@
               "lineHeight": "{md.comp.navigation-rail.large-badge-label.line-height}",
               "letterSpacing": "{md.comp.navigation-rail.large-badge-label.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Navigation rail large badge label type style",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "font": {
             "$value": "{md.sys.typescale.label-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation rail large badge label font",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "weight": {
             "$value": "{md.sys.typescale.label-small.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Navigation rail large badge label weight",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "size": {
             "$value": "{md.sys.typescale.label-small.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail large badge label size",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-small.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail large badge label line height",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-small.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail large badge label tracking",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "font-family": {
             "$value": "{md.sys.typescale.label-small.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Navigation rail large badge label font family",
+            "$deprecated": "For consistency, we have standardized typography naming. Replace usage with the suggested token."
           }
         },
         "large-badge": {
+          "$description": "[Deprecated] Large badge",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation rail large badge color",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "shape": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail large badge shape",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           },
           "size": {
             "$value": "16px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail large badge size",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.large.*` tokens."
           }
         },
         "badge": {
+          "$description": "[Deprecated] Badge",
+          "$deprecated": true,
           "shape": {
             "$value": "3px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail badge shape",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           },
           "size": {
             "$value": "6px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail badge size",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           },
           "color": {
             "$value": "{md.sys.color.error}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation rail badge color",
+            "$deprecated": "Badge values were refactored out into their own token set. Replace usage with the equivalent `md.comp.badge.*` tokens."
           }
         },
         "focus": {
+          "$description": "Focused",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation rail active focus state layer color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation rail hover state layer opacity"
             }
           }
         },
         "active-indicator": {
+          "$description": "Active indicator",
           "width": {
             "$value": "56px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail active indicator width"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail active indicator shape"
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail active indicator height"
           },
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation rail active indicator color"
           }
         },
         "no-label": {
           "active-indicator": {
+            "$description": "Active indicator",
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation rail no label active indicator shape"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Navigation rail no label active indicator height"
             }
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail icon size"
           }
         },
         "container": {
+          "$description": "Container",
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail container elevation"
           },
           "width": {
             "$value": "80px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail container width"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Navigation rail container shape"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Navigation rail container color"
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Navigation rail pressed state layer opacity"
             }
           }
         }

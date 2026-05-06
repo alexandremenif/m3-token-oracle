@@ -2,12 +2,14 @@
   "md": {
     "comp": {
       "suggestion-chip": {
+        "$description": "For suggestion chips.",
         "with-leading-icon": {
           "dragged": {
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip dragged leading icon color"
               }
             }
           },
@@ -15,7 +17,8 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip pressed leading icon color"
               }
             }
           },
@@ -23,7 +26,8 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip focus leading icon color"
               }
             }
           },
@@ -31,7 +35,8 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip hover leading icon color"
               }
             }
           },
@@ -39,106 +44,138 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip disabled leading icon color"
               }
             }
           },
           "leading-icon": {
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip leading icon size"
             },
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip leading icon color"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Suggestion chip elevated pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip elevated pressed state layer color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip elevated pressed label text color"
             }
           }
         },
         "elevated": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Suggestion chip elevated pressed container elevation"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Suggestion chip elevated focus container elevation"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Suggestion chip elevated hover container elevation"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip elevated disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Suggestion chip elevated disabled container elevation"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip elevated container shadow color"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip elevated container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip elevated container elevation"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Suggestion chip elevated hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip elevated hover state layer color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip hover label text color"
             }
           }
         },
@@ -146,24 +183,29 @@
           "outline": {
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip container outline color"
             },
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip container outline width"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip container elevation"
             }
           },
           "disabled": {
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip disabled outline color"
               }
             }
           },
@@ -171,81 +213,102 @@
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Suggestion chip focus outline color"
               }
             }
           }
         },
         "container": {
+          "$description": "Container",
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Suggestion chip container height"
           },
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip container surface tint color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shape": {
             "$value": "{md.sys.shape.corner.small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Suggestion chip container shape"
           }
         },
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Suggestion chip focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip focus indicator color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip focus label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip focus state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Suggestion chip focus state layer opacity"
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Suggestion chip label text font"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Suggestion chip label text line height"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Suggestion chip label text size"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Suggestion chip label text weight"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Suggestion chip label text tracking"
           },
           "type": {
             "$value": {
@@ -255,96 +318,127 @@
               "lineHeight": "{md.comp.suggestion-chip.label-text.line-height}",
               "letterSpacing": "{md.comp.suggestion-chip.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Suggestion chip label text type style"
           },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Suggestion chip label text color"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip disabled label text color"
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level4}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Suggestion chip dragged container elevation"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip dragged label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Suggestion chip dragged state layer color"
             },
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Suggestion chip dragged state layer opacity"
             }
           }
         }
       },
       "assist-chip": {
+        "$description": "For assist chips.",
         "elevated": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Assist chip elevated pressed container elevation"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Assist chip elevated focus container elevation"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Assist chip elevated hover container elevation"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip elevated disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Assist chip elevated disabled container elevation"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip elevated container shadow color"
             },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip elevated container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip elevated container elevation"
             }
           }
         },
@@ -353,7 +447,8 @@
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip focus outline color"
               }
             }
           },
@@ -361,201 +456,263 @@
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip disabled outline color"
               }
             }
           },
           "outline": {
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip container outline width"
             },
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip container outline color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip container elevation"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip container surface tint",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Assist chip container height"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Assist chip container shape"
           }
         },
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Assist chip focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip focus indicator color"
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip focus label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Assist chip focus state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip focus state layer color"
             }
           }
         },
         "with-icon": {
           "dragged": {
+            "$description": "Dragged",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip with icon dragged icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip with icon pressed icon color"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip with icon focus icon color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip with icon hover icon color"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Assist chip with icon disabled icon color"
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "color": {
               "$value": "{md.sys.color.primary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip icon color"
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip icon size"
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip dragged label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Assist chip dragged state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip dragged state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level4}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Assist chip dragged container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip pressed label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Assist chip pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip pressed state layer color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip hover label text color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Assist chip hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip hover state layer color"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Assist chip disabled label text color"
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "color": {
             "$value": "{md.sys.color.on-surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Assist chip label text color"
           },
           "type": {
             "$value": {
@@ -565,91 +722,118 @@
               "lineHeight": "{md.comp.assist-chip.label-text.line-height}",
               "letterSpacing": "{md.comp.assist-chip.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Assist chip label text type"
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Assist chip label text font"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Assist chip label text weight"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Assist chip label text size"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Assist chip label text line height"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Assist chip label text tracking"
           }
         }
       },
       "filter-chip": {
+        "$description": "For filter chips.",
         "elevated": {
           "hover": {
+            "$description": "Hovered",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level2}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip elevated hover container elevation"
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip elevated focus container elevation"
               }
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip elevated disabled container color"
               },
               "elevation": {
                 "$value": "{md.sys.elevation.level0}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip elevated disabled container elevation"
               }
             }
           },
           "selected": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip elevated (selected) container color"
               }
             }
           },
           "unselected": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.surface-container-low}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip elevated (unselected) container color"
               }
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filter chip elevated container elevation"
             },
             "shadow-color": {
               "$value": "{md.sys.color.shadow}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip elevated container shadow color"
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "container": {
+              "$description": "Container",
               "elevation": {
                 "$value": "{md.sys.elevation.level1}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip (Elevated style) pressed container elevation"
               }
             }
           }
@@ -659,14 +843,16 @@
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with trailing icon selected trailing icon color"
               }
             },
             "dragged": {
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (selected) dragged icon color"
                 }
               }
             },
@@ -674,7 +860,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (selected) pressed icon color"
                 }
               }
             },
@@ -682,7 +869,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (selected) focus icon color"
                 }
               }
             },
@@ -690,7 +878,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (selected) hover icon color"
                 }
               }
             }
@@ -699,14 +888,16 @@
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with trailing icon unselected trailing icon color"
               }
             },
             "dragged": {
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (unselected) dragged icon color"
                 }
               }
             },
@@ -714,7 +905,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (unselected) pressed icon color"
                 }
               }
             },
@@ -722,7 +914,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (unselected) focus icon color"
                 }
               }
             },
@@ -730,7 +923,8 @@
               "trailing-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with trailing icon (unselected) hover icon color"
                 }
               }
             }
@@ -739,7 +933,9 @@
             "unselected": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) with trailing icon",
+                "$deprecated": "Wrongly named token. Please use this token instead: md.comp.filter-chip.with-trailing-icon.unselected.trailing-icon.color"
               }
             }
           },
@@ -747,7 +943,8 @@
             "trailing-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with trailing icon disabled icon color"
               }
             }
           }
@@ -757,14 +954,16 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with leading icon unselected leading icon color"
               }
             },
             "dragged": {
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (unselected) dragged icon color"
                 }
               }
             },
@@ -772,7 +971,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (unselected) pressed icon color"
                 }
               }
             },
@@ -780,7 +980,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (unselected) focus icon color"
                 }
               }
             },
@@ -788,7 +989,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (unselected) hover icon color"
                 }
               }
             }
@@ -797,14 +999,16 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with leading icon selected leading icon color"
               }
             },
             "dragged": {
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (selected) dragged icon color"
                 }
               }
             },
@@ -812,7 +1016,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (selected) pressed icon color"
                 }
               }
             },
@@ -820,7 +1025,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (selected) focus icon color"
                 }
               }
             },
@@ -828,7 +1034,8 @@
               "leading-icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with leading icon (selected) hover icon color"
                 }
               }
             }
@@ -837,7 +1044,8 @@
             "leading-icon": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with leading icon disabled icon color"
               }
             }
           },
@@ -845,104 +1053,150 @@
             "unselected": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) with leading icon",
+                "$deprecated": "Wrongly named token. Please use this token instead: md.comp.filter-chip.with-leading-icon.selected.leading-icon.color"
               }
             }
           }
         },
         "with-icon": {
           "disabled": {
+            "$description": "Disabled",
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with icon disabled icon color",
+                "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
               }
             }
           },
           "selected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with icon (selected) icon color",
+                "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
               }
             },
             "dragged": {
+              "$description": "Dragged",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (unselected) dragged icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (selected) pressed icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (selected) focus icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (selected) hover icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             }
           },
           "unselected": {
             "icon": {
+              "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip with icon (unselected) icon color",
+                "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
               }
             },
             "dragged": {
+              "$description": "Dragged",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (unselected) dragged icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (unselected) pressed icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (unselected) focus icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "icon": {
+                "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip with icon (unselected) hover icon color",
+                  "$deprecated": "Established distinct leading and trailing icon tokens for filter chips. Please use corresponding token added for leading and trailing instead."
                 }
               }
             }
           },
           "icon": {
+            "$description": "Icon",
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filter chip with icon icon size"
             }
           }
         },
@@ -951,140 +1205,180 @@
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filter chip focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip focus indicator color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filter chip container shadow color",
+            "$deprecated": "Replaced with new token md.comp.filter-chip.elevated.container.shadow-color to include the \"elevated\" designation in the token name."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filter chip container shape"
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filter chip container height"
           }
         },
         "flat": {
           "selected": {
             "hover": {
+              "$description": "Hovered",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (selected) hover container elevation"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (selected) pressed container elevation"
                 }
               }
             },
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) outline color"
               }
             },
             "outline": {
               "width": {
                 "$value": "undefinedpx",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip (selected) outline width"
               }
             },
             "focus": {
+              "$description": "Focused",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (selected) focus container elevation"
                 }
               }
             }
           },
           "unselected": {
             "hover": {
+              "$description": "Hovered",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (unselected) hover container elevation"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (unselected) pressed container elevation"
                 }
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.outline-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) outline color"
               },
               "width": {
                 "$value": "1px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filter chip (unselected) outline width"
               }
             },
             "focus": {
+              "$description": "Focused",
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip (unselected) focus outline color"
                 }
               },
               "container": {
+                "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level0}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Filter chip (unselected) focus container elevation"
                 }
               }
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filter chip container elevation"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "unselected": {
               "outline": {
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip disabled (unselected) outline color"
                 }
               }
             },
             "selected": {
               "container": {
+                "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Filter chip disabled (selected) container color"
                 }
               }
             }
@@ -1092,184 +1386,242 @@
         },
         "unselected": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (unselected) pressed state layer opacity"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip (unselected) label text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) focus state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (unselected) focus state layer opacity"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) hover state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (unselected) hover state layer opacity"
               }
             }
           },
           "dragged": {
+            "$description": "Dragged",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) dragged label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (unselected) dragged state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (unselected) dragged state layer opacity"
               }
             }
           }
         },
         "selected": {
           "pressed": {
+            "$description": "Pressed (ripple)",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) pressed label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) pressed state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (selected) pressed state layer opacity"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip (selected) label text color"
             }
           },
           "focus": {
+            "$description": "Focused",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) focus label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) focus state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (selected) focus state layer opacity"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) hover state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (selected) hover state layer opacity"
               }
             }
           },
           "dragged": {
+            "$description": "Dragged",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) dragged label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Filter chip (selected) dragged state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Filter chip (selected) dragged state layer opacity"
               }
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Filter chip label text font"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filter chip label text line height"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filter chip label text size"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Filter chip label text weight"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filter chip label text tracking"
           },
           "type": {
             "$value": {
@@ -1279,603 +1631,822 @@
               "lineHeight": "{md.comp.filter-chip.label-text.line-height}",
               "letterSpacing": "{md.comp.filter-chip.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Filter chip label text type style"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filter chip disabled label text color"
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level4}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filter chip dragged container elevation"
             }
           }
         }
       },
       "input-chip": {
+        "$description": "For input chips.",
         "with-leading-icon": {
           "selected": {
             "pressed": {
+              "$description": "Pressed (ripple)",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon selected pressed leading icon color"
                 }
               }
             },
             "dragged": {
+              "$description": "Dragged",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon selected dragged leading icon color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon selected focus leading icon color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon selected hover leading icon color"
                 }
               }
             },
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon selected leading icon color"
               }
             }
           },
           "unselected": {
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon unselected leading icon color"
               }
             },
             "dragged": {
+              "$description": "Dragged",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon unselected dragged leading icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon unselected pressed leading icon color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon unselected focus leading icon color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "leading-icon": {
+                "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with leading icon unselected hover leading icon color"
                 }
               }
             }
           },
           "dragged": {
+            "$description": "Dragged",
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon draged leading icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-leading-icon.selected.…\" or \"md.comp.input-chip.with-leading-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon pressed leading icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-leading-icon.selected.…\" or \"md.comp.input-chip.with-leading-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon focus leading icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-leading-icon.selected.…\" or \"md.comp.input-chip.with-leading-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon hover leading icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-leading-icon.selected.…\" or \"md.comp.input-chip.with-leading-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "leading-icon": {
+            "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip leading icon color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-leading-icon.selected.…\" or \"md.comp.input-chip.with-leading-icon.unselected.…\" tokens depending on component status."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip leading icon size"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "leading-icon": {
+              "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with leading icon disabled leading icon color"
               }
             }
           }
         },
         "unselected": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip unselected focus state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected focus state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected focus label text color"
               }
             },
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected focus outline color"
               }
             }
           },
           "dragged": {
+            "$description": "Dragged",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip unselected dragged state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected dragged state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected dragged label text color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip unselected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected pressed state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected pressed label text color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected hover label text color"
               }
             },
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip unselected hover state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip unselected hover state layer opacity"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip unselected label text color"
             }
           },
           "outline": {
             "width": {
               "$value": "1px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip unselected outline width"
             },
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip unselected outline color"
             }
           }
         },
         "selected": {
           "focus": {
+            "$description": "Focused",
             "state-layer": {
+              "$description": "State layer",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected focus state layer color"
               },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip selected focus state layer opacity"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected focus label text color"
               }
             }
           },
           "dragged": {
+            "$description": "Dragged",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.dragged.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip selected dragged state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected dragged state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected dragged label text color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip selected pressed state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected pressed state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected pressed label text color"
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "state-layer": {
+              "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
-                "$type": "number"
+                "$type": "number",
+                "$description": "Input chip selected hover state layer opacity"
               },
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected hover state layer color"
               }
             },
             "label-text": {
+              "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip selected hover label text color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip selected label text color"
             }
           },
           "outline": {
             "width": {
               "$value": "undefinedpx",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip selected outline width"
             }
           },
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.secondary-container}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip selected container color"
             }
           }
         },
         "with-trailing-icon": {
           "dragged": {
+            "$description": "Dragged",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon dragged trailing icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-trailing-icon.selected.…\" or \"md.comp.input-chip.with-trailing-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "selected": {
             "dragged": {
+              "$description": "Dragged",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon selected dragged trailing icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon selected pressed trailing icon color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon selected focus trailing icon color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon selected hover trailing icon color"
                 }
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon selected trailing icon color"
               }
             }
           },
           "unselected": {
             "dragged": {
+              "$description": "Dragged",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon unselected dragged trailing icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed (ripple)",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon unselected pressed trailing icon color"
                 }
               }
             },
             "focus": {
+              "$description": "Focused",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon unselected focus trailing icon color"
                 }
               }
             },
             "hover": {
+              "$description": "Hovered",
               "trailing-icon": {
+                "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "Input chip with trailing icon unselected hover trailing icon color"
                 }
               }
             },
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon unselected trailing icon color"
               }
             }
           },
           "pressed": {
+            "$description": "Pressed (ripple)",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon pressed trailing icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-trailing-icon.selected.…\" or \"md.comp.input-chip.with-trailing-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "focus": {
+            "$description": "Focused",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon focus trailing icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-trailing-icon.selected.…\" or \"md.comp.input-chip.with-trailing-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "hover": {
+            "$description": "Hovered",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon hover trailing icon color",
+                "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-trailing-icon.selected.…\" or \"md.comp.input-chip.with-trailing-icon.unselected.…\" tokens depending on component status."
               }
             }
           },
           "trailing-icon": {
+            "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip trailing icon color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.with-trailing-icon.selected.…\" or \"md.comp.input-chip.with-trailing-icon.unselected.…\" tokens depending on component status."
             },
             "size": {
               "$value": "18px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip trailing icon size"
             }
           },
           "disabled": {
+            "$description": "Disabled",
             "trailing-icon": {
+              "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip with trailing icon disabled trailing icon color"
               }
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip dragged state layer color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             },
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Input chip dragged state layer opacity",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip dragged label text color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level4}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip dragged container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip pressed state layer color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Input chip pressed state layer opacity",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip pressed label text color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           }
         },
         "focus": {
+          "$description": "Focused",
           "state-layer": {
+            "$description": "State layer",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip focus state layer color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             },
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Input chip focus state layer opacity",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip focus label text color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "outline": {
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip focus outline color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Input chip focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip focus indicator color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Input chip hover state layer opacity",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip hover state layer color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip hover label text color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           }
         },
         "label-text": {
+          "$description": "Label text",
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Input chip label text color",
+            "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
           },
           "font": {
             "$value": "{md.sys.typescale.label-large.font}",
-            "$type": "fontFamily"
+            "$type": "fontFamily",
+            "$description": "Input chip label text font"
           },
           "line-height": {
             "$value": "{md.sys.typescale.label-large.line-height}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip label text line height"
           },
           "size": {
             "$value": "{md.sys.typescale.label-large.size}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip label text size"
           },
           "weight": {
             "$value": "{md.sys.typescale.label-large.weight}",
-            "$type": "fontWeight"
+            "$type": "fontWeight",
+            "$description": "Input chip label text weight"
           },
           "tracking": {
             "$value": "{md.sys.typescale.label-large.tracking}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip label text tracking"
           },
           "type": {
             "$value": {
@@ -1885,31 +2456,41 @@
               "lineHeight": "{md.comp.input-chip.label-text.line-height}",
               "letterSpacing": "{md.comp.input-chip.label-text.tracking}"
             },
-            "$type": "typography"
+            "$type": "typography",
+            "$description": "Input chip label text type style"
           }
         },
         "outline": {
           "color": {
             "$value": "{md.sys.color.outline}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Input chip outline color",
+            "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
           },
           "width": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip outline width",
+            "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "outline": {
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip disabled outline color",
+              "$deprecated": "With this update we are introducing selected and unselected state tokens for input chips. Please replace these tokens with the newly added and equivalent \"md.comp.input-chip.selected.…\" or \"md.comp.input-chip.unselected.…\" tokens depending on component status."
             }
           },
           "selected": {
             "container": {
+              "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip disabled selected container color"
               }
             }
           },
@@ -1917,41 +2498,51 @@
             "outline": {
               "color": {
                 "$value": "{md.sys.color.on-surface}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Input chip disabled unselected outline color"
               }
             }
           },
           "label-text": {
+            "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Input chip disabled label text color"
             }
           }
         },
         "with-avatar": {
           "avatar": {
+            "$description": "Avatar",
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip with avatar avatar size"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Input chip with avatar avatar shape"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.small}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip container shape"
           },
           "height": {
             "$value": "32px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip container height"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Input chip container elevation"
           }
         }
       }

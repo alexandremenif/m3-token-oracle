@@ -2,445 +2,583 @@
   "md": {
     "comp": {
       "elevated-card": {
+        "$description": "For elevated cards.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Elevated card focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated card focus state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card focus state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card focus container elevation"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated card container shadow color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.medium}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated card container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level1}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated card container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-low}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated card container color"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card disabled container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card disabled container elevation"
             }
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Elevated card icon size"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Elevated card icon color"
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated card hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card hover state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card hover container elevation"
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated card dragged state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card dragged state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level4}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card dragged container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Elevated card pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Elevated card pressed state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Elevated card pressed container elevation"
             }
           }
         }
       },
       "filled-card": {
+        "$description": "For filled cards.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Filled card focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card focus indicator color"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled card focus state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card focus state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card focus container elevation"
             }
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "container": {
+            "$description": "Container",
             "color": {
               "$value": "{md.sys.color.surface-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card disabled container color"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card disabled container elevation"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card container surface tint layer color",
+              "$deprecated": "Bug fix. Removing surface-tint token, since the tint does not apply to components using surface-variant as container color."
             }
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled card container shadow color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.medium}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled card container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled card container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface-container-highest}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled card container color"
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Filled card icon size"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Filled card icon color"
           }
         },
         "hover": {
+          "$description": "Hovered",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled card hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card hover state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card hover container elevation"
             }
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled card dragged state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card dragged state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card dragged container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Filled card pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Filled card pressed state layer color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Filled card pressed container elevation"
             }
           }
         }
       },
       "outlined-card": {
+        "$description": "For outlined cards.",
         "focus": {
+          "$description": "Focused",
           "indicator": {
             "outline": {
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Outlined card focus indicator offset"
               }
             },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card focus indicator thickness"
             },
             "color": {
               "$value": "{md.sys.color.secondary}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card focus indicator color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card focus container elevation"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.focus.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined card focus state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card focus state layer color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card focus outline color"
             }
           }
         },
         "container": {
+          "$description": "Container",
           "surface-tint-layer": {
             "color": {
               "$value": "{md.sys.color.surface-tint}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card container surface tint layer color",
+              "$deprecated": "Deprecated as part of the update from opacity based surfaces to tonal surfaces. Surfaces no longer use surface-tint layers for tinting, please use the desired surface role directly as the container color. "
             }
           },
           "shadow-color": {
             "$value": "{md.sys.color.shadow}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined card container shadow color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.medium}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined card container shape"
           },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined card container elevation"
           },
           "color": {
             "$value": "{md.sys.color.surface}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined card container color"
           }
         },
         "disabled": {
+          "$description": "Disabled",
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.outline}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card disabled outline color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card disabled container elevation"
             }
           }
         },
         "pressed": {
+          "$description": "Pressed (ripple)",
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card pressed container elevation"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined card pressed state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card pressed state layer color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card pressed outline color"
             }
           }
         },
         "hover": {
+          "$description": "Hovered",
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level1}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card hover container elevation"
             }
           },
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined card hover state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card hover state layer color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card hover outline color"
             }
           }
         },
         "icon": {
+          "$description": "Icon",
           "size": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined card icon size"
           },
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined card icon color"
           }
         },
         "outline": {
+          "$description": "Outline",
           "color": {
             "$value": "{md.sys.color.outline-variant}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Outlined card outline color"
           },
           "width": {
             "$value": "1px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Outlined card outline width"
           }
         },
         "dragged": {
+          "$description": "Dragged",
           "state-layer": {
+            "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.dragged.state-layer-opacity}",
-              "$type": "number"
+              "$type": "number",
+              "$description": "Outlined card dragged state layer opacity"
             },
             "color": {
               "$value": "{md.sys.color.on-surface}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card dragged state layer color"
             }
           },
           "outline": {
+            "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.outline-variant}",
-              "$type": "color"
+              "$type": "color",
+              "$description": "Outlined card dragged outline color"
             }
           },
           "container": {
+            "$description": "Container",
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Outlined card dragged container elevation"
             }
           }
         }

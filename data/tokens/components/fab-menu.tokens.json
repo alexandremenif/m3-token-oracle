@@ -2,513 +2,618 @@
   "md": {
     "comp": {
       "fab-menu": {
+        "$description": "Common tokens for all FAB menus.",
         "menu-item": {
           "trailing-space": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "FAB menu - menu item trailing space"
           },
           "between-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "FAB menu - menu item between space"
           },
           "icon-label-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "FAB menu - menu item icon label space"
           },
           "leading-space": {
             "$value": "24px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "FAB menu - menu item leading space"
           },
           "container": {
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu - menu item container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu - menu item container elevation"
             },
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu - menu item container height"
             }
           },
           "icon": {
             "size": {
               "$value": "24px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu - menu item icon size"
             }
           },
           "label-text": {
             "$value": "{md.sys.typescale.title-medium}",
-            "$type": "other"
+            "$type": "other",
+            "$description": "FAB menu - menu item label text"
           }
         },
         "tertiary": {
           "close-button": {
+            "$description": "Tertiary color tokens for the close button in the FAB menu.",
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary close button icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary close button hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary close button hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button hovered icon color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary close button focused container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary close button focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button focused icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary close button pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary close button pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary close button pressed icon color"
                 }
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.tertiary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary close button container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary close button container shadow color"
               }
             }
           }
         },
         "close-button": {
+          "$description": "Close button",
           "container": {
             "height": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu close button container height"
             },
             "width": {
               "$value": "56px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu close width"
             },
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu close button container shape"
             },
             "elevation": {
               "$value": "{md.sys.elevation.level3}",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu close button container elevation"
             }
           },
           "icon": {
             "size": {
               "$value": "20px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "FAB menu close button icon size"
             }
           },
           "between-space": {
             "$value": "8px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "FAB menu close button between space"
           }
         },
         "primary-container": {
+          "$description": "Primary container color tokens for the items in the FAB menu.",
           "list-item": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary list item container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary list item container shadow color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary list item icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-primary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary list item label text color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary list item hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary list item hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item hovered icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item hovered label text color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary list item focused container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary list item focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item focused icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item focused label text color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary list item pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary list item pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item pressed icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-primary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary list item pressed label text color"
                 }
               }
             }
           }
         },
         "secondary-container": {
+          "$description": "Secondary container color tokens for the items in the FAB menu.",
           "list-item": {
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary list item container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary list item container shadow color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary list item icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary list item label text color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary list item hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary list item hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item hovered icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item hovered label text color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary list item focused container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary list item focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item focused icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item focused label text color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary list item pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary list item pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item pressed icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary list item pressed label text color"
                 }
               }
             }
           }
         },
         "tertiary-container": {
+          "$description": "Tertiary container color tokens for the items in the FAB menu.",
           "list-item": {
             "focused": {
+              "$description": "Focused",
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary list item focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item focused icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item focused label text color"
                 }
               },
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary list item focused container elevation"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary list item pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary list item pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item pressed icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item pressed label text color"
                 }
               }
             },
             "container": {
               "color": {
                 "$value": "{md.sys.color.tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary list item container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary list item container shadow color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary list item icon color"
               }
             },
             "label-text": {
               "color": {
                 "$value": "{md.sys.color.on-tertiary-container}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu tertiary list item label text color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu tertiary list item hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu tertiary list item hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item hovered icon color"
                 }
               },
               "label-text": {
                 "color": {
                   "$value": "{md.sys.color.on-tertiary-container}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu tertiary list item hovered label text color"
                 }
               }
             }
@@ -516,91 +621,110 @@
         },
         "primary": {
           "close-button": {
+            "$description": "Primary color tokens for the close button in the FAB menu.",
             "container": {
               "color": {
                 "$value": "{md.sys.color.primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary close button container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary close button container shadow color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-primary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu primary close button icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary close button hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary close button hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button hovered icon color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary close button focused container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary close button focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button focused icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu primary close button pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu primary close button pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu primary close button pressed icon color"
                 }
               }
             }
@@ -608,91 +732,110 @@
         },
         "secondary": {
           "close-button": {
+            "$description": "Secondary color tokens for the close button in the FAB menu.",
             "container": {
               "color": {
                 "$value": "{md.sys.color.secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary close button container color"
               },
               "shadow-color": {
                 "$value": "{md.sys.color.shadow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary close button container shadow color"
               }
             },
             "icon": {
               "color": {
                 "$value": "{md.sys.color.on-secondary}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "FAB menu secondary close button icon color"
               }
             },
             "hovered": {
+              "$description": "Hovered",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level4}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary close button hovered container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button hovered state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary close button hovered state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button hovered icon color"
                 }
               }
             },
             "focused": {
+              "$description": "Focused",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary close button focused container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button focused state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary close button focused state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button focused icon color"
                 }
               }
             },
             "pressed": {
+              "$description": "Pressed",
               "container": {
                 "elevation": {
                   "$value": "{md.sys.elevation.level3}",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "FAB menu secondary close button pressed container elevation"
                 }
               },
               "state-layer": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button pressed state layer color"
                 },
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
-                  "$type": "number"
+                  "$type": "number",
+                  "$description": "FAB menu secondary close button pressed state layer opacity"
                 }
               },
               "icon": {
                 "color": {
                   "$value": "{md.sys.color.on-secondary}",
-                  "$type": "color"
+                  "$type": "color",
+                  "$description": "FAB menu secondary close button pressed icon color"
                 }
               }
             }

@@ -2,135 +2,180 @@
   "md": {
     "comp": {
       "progress-indicator": {
+        "$description": "Common tokens for circular and linear progress indicators.",
         "active-indicator": {
+          "$description": "[Deprecated] Active Indicator",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Progress indicator active indicator color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator active indicator shape"
           },
           "thickness": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Active indicator thickness",
+            "$deprecated": "Token is deprecated."
           }
         },
         "track": {
+          "$description": "[Deprecated] Track",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.secondary-container}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Progress indicator track color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator track shape"
           },
           "thickness": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Track thickness",
+            "$deprecated": "Token is deprecated."
           }
         },
         "stop-indicator": {
+          "$description": "[Deprecated] Stop indicator",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Progress indicator stop indicator color"
           },
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator stop indicator shape"
           },
           "size": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Stop indicator size",
+            "$deprecated": "Token is deprecated."
           }
         },
         "active-indicator-track-space": {
           "$value": "4px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Spacing between active indicator and track",
+          "$deprecated": "Token is deprecated."
         },
         "linear": {
+          "$description": "For linear progress indicators.",
           "height": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator linear height"
           },
           "with-wave": {
             "height": {
               "$value": "10px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear with wave height"
             }
           },
           "active-indicator": {
             "thickness": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear active indicator thickness"
             },
             "wave": {
               "amplitude": {
                 "$value": "3px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear wave amplitude"
               },
               "wavelength": {
                 "$value": "40px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear wave wavelenght"
               }
             }
           },
           "track": {
             "thickness": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear track thickness"
             }
           },
           "stop-indicator": {
             "size": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear stop indicator size"
             },
             "trailing-space": {
               "$value": "undefinedpx",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear stop indicator trailing space"
             }
           },
           "track-active-indicator-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator linear track active indicator space"
           },
           "thick": {
             "height": {
               "$value": "8px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear thick height",
+              "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             },
             "with-wave": {
               "height": {
                 "$value": "14px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear thick active indicator thickness",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "active-indicator": {
               "thickness": {
                 "$value": "8px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear thick with wave height",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "track": {
               "thickness": {
                 "$value": "8px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear thick track thickness",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "stop-indicator": {
               "size": {
                 "$value": "4px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear thick stop indicator size",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               },
               "trailing-space": {
                 "$value": "2px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator linear thick stop indicator trailing space",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "track-active-indicator-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator linear thick track active indicator space",
+              "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             }
           },
           "indeterminate": {
@@ -138,177 +183,244 @@
               "wave": {
                 "wavelength": {
                   "$value": "20px",
-                  "$type": "dimension"
+                  "$type": "dimension",
+                  "$description": "Progress indicator linear indeterminate wave wavelenght "
                 }
               }
             }
           }
         },
         "circular": {
+          "$description": "For circular progress indicators.",
           "size": {
             "$value": "40px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator circular size"
           },
           "active-indicator": {
             "thickness": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator circular active indicator thickness"
             },
             "wave": {
               "amplitude": {
                 "$value": "1.6px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator circular active indicator wave amplitude"
               },
               "wavelength": {
                 "$value": "15px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator circular active indicator wave wavelength"
               }
             }
           },
           "track-active-indicator-space": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Progress indicator circular track active indicator space"
           },
           "track": {
             "thickness": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator circular track thickness"
             }
           },
           "with-wave": {
             "size": {
               "$value": "48px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator circular size with wave"
             }
           },
           "thick": {
             "size": {
               "$value": "52px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator circular thick size",
+              "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             },
             "active-indicator": {
               "thickness": {
                 "$value": "8px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator circular thick active indicator thickness",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "track": {
               "thickness": {
                 "$value": "8px",
-                "$type": "dimension"
+                "$type": "dimension",
+                "$description": "Progress indicator circular thick track thickness",
+                "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
               }
             },
             "track-active-indicator-space": {
               "$value": "4px",
-              "$type": "dimension"
+              "$type": "dimension",
+              "$description": "Progress indicator circular thick track active indicator space",
+              "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             }
           }
         }
       },
       "linear-progress-indicator": {
+        "$description": "This token set is deprecated. Use `md.comp.progress-indicator.linear` instead. Original tokens for the linear progress indicator.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.progress-indicator.linear` instead. Original tokens for the linear progress indicator.",
         "four-color": {
           "active-indicator": {
+            "$description": "[Deprecated] Active indicator",
+            "$deprecated": true,
             "four": {
               "color": {
                 "$value": "{goog.ref.brand-color.green}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Linear progress indicator four color active indicator four color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "three": {
               "color": {
                 "$value": "{goog.ref.brand-color.yellow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Linear progress indicator four color active indicator three color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "two": {
               "color": {
                 "$value": "{goog.ref.brand-color.red}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Linear progress indicator four color active indicator two color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "one": {
               "color": {
                 "$value": "{goog.ref.brand-color.blue}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Linear progress indicator four color active indicator one color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             }
           }
         },
         "active-indicator": {
+          "$description": "[Deprecated] Active indicator",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Linear progress indicator active indicator color",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Linear progress indicator active indicator shape",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "height": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Linear progress indicator active indicator height",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           }
         },
         "track": {
+          "$description": "[Deprecated] Track",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.surface-container-highest}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Linear progress indicator track color",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Linear progress indicator track shape",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "height": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Linear progress indicator track height",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           }
         }
       },
       "circular-progress-indicator": {
+        "$description": "This token set is deprecated. Use `md.comp.progress-indicator.circular` instead. Original tokens for the circular progress indicator.",
+        "$deprecated": "This token set is deprecated. Use `md.comp.progress-indicator.circular` instead. Original tokens for the circular progress indicator.",
         "four-color": {
           "active-indicator": {
+            "$description": "[Deprecated] Active indicator",
+            "$deprecated": true,
             "four": {
               "color": {
                 "$value": "{goog.ref.brand-color.green}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Circular progress indicator four color active indicator four color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "three": {
               "color": {
                 "$value": "{goog.ref.brand-color.yellow}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Circular progress indicator four color active indicator three color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "two": {
               "color": {
                 "$value": "{goog.ref.brand-color.red}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Circular progress indicator four color active indicator two color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             },
             "one": {
               "color": {
                 "$value": "{goog.ref.brand-color.blue}",
-                "$type": "color"
+                "$type": "color",
+                "$description": "Circular progress indicator four color active indicator one color",
+                "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
               }
             }
           }
         },
         "active-indicator": {
+          "$description": "[Deprecated] Active indicator",
+          "$deprecated": true,
           "color": {
             "$value": "{md.sys.color.primary}",
-            "$type": "color"
+            "$type": "color",
+            "$description": "Circular progress indicator active indicator color",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "shape": {
             "$value": "{md.sys.shape.corner.none}",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Circular progress indicator active indicator shape",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           },
           "width": {
             "$value": "4px",
-            "$type": "dimension"
+            "$type": "dimension",
+            "$description": "Circular progress indicator active indicator width",
+            "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
           }
         },
         "size": {
           "$value": "48px",
-          "$type": "dimension"
+          "$type": "dimension",
+          "$description": "Circular progress indicator active indicator size",
+          "$deprecated": "Token set deprecated in favour of a merged token set which combines the circular and linear progress indicator. Please use \"md.com.progress-indicator\" tokens instead."
         }
       }
     }
