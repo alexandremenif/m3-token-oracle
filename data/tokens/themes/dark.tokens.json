@@ -852,12 +852,24 @@
         "spring": {
           "fast": {
             "spatial": {
-              "damping": {
-                "$type": "number"
+              "$value": {
+                "name": "designSystems/20543ce18892f7d9/tokenSets/09cfe5568544b8f7/tokens/3a487aad692e5a57/values/4284f9ae6de5df09",
+                "revisionId": "69fb",
+                "revisionCreateTime": "2024-09-19T19:07:56.898473Z",
+                "state": "ACTIVE",
+                "customComposite": {
+                  "properties": {
+                    "damping": {
+                      "tokenName": "md.sys.motion.spring.fast.spatial.damping"
+                    },
+                    "stiffness": {
+                      "tokenName": "md.sys.motion.spring.fast.spatial.stiffness"
+                    }
+                  }
+                },
+                "createTime": "2024-09-19T19:07:37.191261Z"
               },
-              "stiffness": {
-                "$type": "number"
-              }
+              "$type": "other"
             }
           }
         }

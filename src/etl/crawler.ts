@@ -60,11 +60,11 @@ async function crawl() {
     console.log(`[Harvesting] ${componentName}...`);
 
     try {
-      await page.goto(specUrl, { waitUntil: 'networkidle', timeout: 30000 });
+      await page.goto(specUrl, { waitUntil: 'networkidle', timeout: 60000 });
 
       // Wait for <token-viewer> element as per requirements
       try {
-        await page.waitForSelector('token-viewer', { timeout: 15000 });
+        await page.waitForSelector('token-viewer', { timeout: 30000 });
       } catch (e) {
         console.error(`[Skip] <token-viewer> not found for ${componentName} at ${specUrl}`);
         continue;
