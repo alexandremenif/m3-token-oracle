@@ -2,11 +2,26 @@
   "md": {
     "comp": {
       "date-picker": {
+        "$extensions": {
+          "role": "component"
+        },
         "docked": {
+          "$extensions": {
+            "role": "adaptive"
+          },
           "$description": "For docked date pickers.",
           "menu": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "list-item": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "font": {
                   "$value": "{md.sys.typescale.body-large.font}",
@@ -51,6 +66,9 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "height": {
                   "$value": "48px",
@@ -59,7 +77,13 @@
                 }
               },
               "selected": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "leading-icon": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Leading icon",
                   "size": {
                     "$value": "24px",
@@ -73,8 +97,14 @@
                   }
                 },
                 "pressed": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Pressed (ripple)",
                   "leading-icon": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -84,8 +114,14 @@
                   }
                 },
                 "focus": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Focused",
                   "leading-icon": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -95,8 +131,14 @@
                   }
                 },
                 "hover": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Hovered",
                   "leading-icon": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "Leading icon",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -106,6 +148,9 @@
                   }
                 },
                 "container": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Container",
                   "color": {
                     "$value": "{md.sys.color.surface-variant}",
@@ -115,8 +160,14 @@
                 }
               },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
@@ -125,6 +176,9 @@
                   }
                 },
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -139,8 +193,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
@@ -149,6 +209,9 @@
                   }
                 },
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -163,8 +226,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
@@ -173,6 +242,9 @@
                   }
                 },
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -189,7 +261,13 @@
             }
           },
           "menu-button": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "line-height": {
                 "$value": "{md.sys.typescale.label-large.line-height}",
@@ -234,6 +312,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "40px",
@@ -247,8 +328,14 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed (ripple)",
               "icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -257,6 +344,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -265,6 +355,9 @@
                 }
               },
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -279,8 +372,14 @@
               }
             },
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focused",
               "icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -289,6 +388,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -297,6 +399,9 @@
                 }
               },
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -311,8 +416,14 @@
               }
             },
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hovered",
               "icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -321,6 +432,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -329,6 +443,9 @@
                 }
               },
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -343,8 +460,14 @@
               }
             },
             "disabled": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Disabled",
               "icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
@@ -353,6 +476,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
@@ -362,6 +488,9 @@
               }
             },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "size": {
                 "$value": "18px",
@@ -376,8 +505,17 @@
             }
           },
           "date": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "today": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
@@ -386,8 +524,14 @@
                 }
               },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -397,8 +541,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -408,8 +558,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -419,8 +575,14 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "outline": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "width": {
                     "$value": "1px",
                     "$type": "dimension",
@@ -435,7 +597,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
@@ -444,8 +612,14 @@
                 }
               },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -455,8 +629,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -466,8 +646,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -477,6 +663,9 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.primary}",
@@ -486,7 +675,13 @@
               }
             },
             "unselected": {
+              "$extensions": {
+                "role": "state"
+              },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
@@ -495,7 +690,13 @@
                 }
               },
               "outside-month": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface}",
@@ -505,8 +706,14 @@
                 }
               },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -516,8 +723,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -527,8 +740,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -539,6 +758,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "size": {
                 "$value": "{md.sys.typescale.body-large.size}",
@@ -578,6 +800,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "48px",
@@ -596,6 +821,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "height": {
                 "$value": "40px",
@@ -614,8 +842,14 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed (ripple)",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -625,8 +859,14 @@
               }
             },
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focused",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -636,8 +876,14 @@
               }
             },
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hovered",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -648,8 +894,14 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -684,6 +936,9 @@
             }
           },
           "header": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Header",
             "height": {
               "$value": "64px",
@@ -692,7 +947,13 @@
             }
           },
           "weekdays": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -739,10 +1000,19 @@
           }
         },
         "modal": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For modal calendar date pickers.",
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -777,11 +1047,26 @@
             }
           },
           "range-selection": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "date": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "in-range": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "hover": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Hovered",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -802,8 +1087,14 @@
                   }
                 },
                 "focus": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Focused",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -824,8 +1115,14 @@
                   }
                 },
                 "pressed": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "opacity": {
                       "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -846,6 +1143,9 @@
                   }
                 },
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-secondary-container}",
@@ -856,7 +1156,13 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "height": {
                   "$value": "40px",
@@ -876,7 +1182,13 @@
               }
             },
             "header": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "height": {
                   "$value": "128px",
@@ -885,6 +1197,9 @@
                 }
               },
               "headline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Headline",
                 "type": {
                   "$value": {
@@ -925,7 +1240,13 @@
               }
             },
             "month": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "subhead": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Subhead",
                 "type": {
                   "$value": {
@@ -971,6 +1292,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "shape": {
                 "$value": "{md.sys.shape.corner.none}",
@@ -985,8 +1309,17 @@
             }
           },
           "year-selection": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "year": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "height": {
                   "$value": "36px",
@@ -1005,6 +1338,9 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "height": {
                   "$value": "36px",
@@ -1018,8 +1354,14 @@
                 }
               },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -1029,9 +1371,18 @@
                 }
               },
               "selected": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "pressed": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
@@ -1041,8 +1392,14 @@
                   }
                 },
                 "focus": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Focused",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
@@ -1052,8 +1409,14 @@
                   }
                 },
                 "hover": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Hovered",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-primary}",
@@ -1063,6 +1426,9 @@
                   }
                 },
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -1071,6 +1437,9 @@
                   }
                 },
                 "container": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Container",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -1080,9 +1449,18 @@
                 }
               },
               "unselected": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "pressed": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Pressed (ripple)",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -1092,8 +1470,14 @@
                   }
                 },
                 "focus": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Focused",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -1103,8 +1487,14 @@
                   }
                 },
                 "hover": {
+                  "$extensions": {
+                    "role": "state"
+                  },
                   "$description": "Hovered",
                   "state-layer": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "$description": "State layer",
                     "color": {
                       "$value": "{md.sys.color.on-surface-variant}",
@@ -1114,6 +1504,9 @@
                   }
                 },
                 "label-text": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "Label text",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -1123,8 +1516,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -1134,8 +1533,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "opacity": {
                     "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -1145,6 +1550,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "type": {
                   "$value": {
@@ -1186,7 +1594,13 @@
             }
           },
           "date": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "height": {
                 "$value": "40px",
@@ -1205,6 +1619,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "40px",
@@ -1223,8 +1640,14 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed (ripple)",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -1234,9 +1657,18 @@
               }
             },
             "today": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -1246,8 +1678,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -1257,8 +1695,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.primary}",
@@ -1268,8 +1712,14 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "outline": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "width": {
                     "$value": "1px",
                     "$type": "dimension",
@@ -1283,6 +1733,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.primary}",
@@ -1292,9 +1745,18 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -1304,8 +1766,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -1315,8 +1783,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-primary}",
@@ -1326,6 +1800,9 @@
                 }
               },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.primary}",
@@ -1334,6 +1811,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-primary}",
@@ -1343,9 +1823,18 @@
               }
             },
             "unselected": {
+              "$extensions": {
+                "role": "state"
+              },
               "pressed": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Pressed (ripple)",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -1355,8 +1844,14 @@
                 }
               },
               "focus": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Focused",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -1366,8 +1861,14 @@
                 }
               },
               "hover": {
+                "$extensions": {
+                  "role": "state"
+                },
                 "$description": "Hovered",
                 "state-layer": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "$description": "State layer",
                   "color": {
                     "$value": "{md.sys.color.on-surface-variant}",
@@ -1377,6 +1878,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Label text",
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
@@ -1386,8 +1890,14 @@
               }
             },
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focused",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -1397,8 +1907,14 @@
               }
             },
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hovered",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "State layer",
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -1408,6 +1924,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -1448,8 +1967,14 @@
             }
           },
           "header": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Header",
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "120px",
@@ -1463,6 +1988,9 @@
               }
             },
             "headline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Headline",
               "type": {
                 "$value": {
@@ -1507,6 +2035,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "type": {
                 "$value": {
@@ -1552,7 +2083,13 @@
             }
           },
           "weekdays": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -1600,11 +2137,23 @@
         }
       },
       "date-input": {
+        "$extensions": {
+          "role": "component"
+        },
         "modal": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For modal input date pickers.",
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -1639,7 +2188,13 @@
             }
           },
           "header": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "120px",
@@ -1653,6 +2208,9 @@
               }
             },
             "headline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Headline",
               "type": {
                 "$value": {
@@ -1697,6 +2255,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "type": {
                 "$value": {

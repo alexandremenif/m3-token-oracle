@@ -1,0 +1,14 @@
+{
+  "color": {
+    "warning": "Unrecognized segment 'color' found in 1 paths.",
+    "suggestions": [
+      "anatomy",
+      "state",
+      "option",
+      "adaptive"
+    ],
+    "examplePaths": [
+      "md.comp.time-picker.clock-dial.color"
+    ]
+  }
+}

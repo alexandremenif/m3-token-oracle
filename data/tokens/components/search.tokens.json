@@ -2,10 +2,19 @@
   "md": {
     "comp": {
       "search-view": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For baseline search view and expressive search when activated.",
         "contained": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "Contained (expressive)",
           "background": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.surface-container-low}",
               "$type": "color",
@@ -13,7 +22,13 @@
             }
           },
           "docked": {
+            "$extensions": {
+              "role": "adaptive"
+            },
             "results": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "$value": "{md.sys.shape.corner.medium}",
                 "$type": "dimension",
@@ -21,6 +36,9 @@
               }
             },
             "bar": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
                 "$type": "dimension",
@@ -28,6 +46,9 @@
               }
             },
             "bar-results": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "gap": {
                 "$value": "2px",
                 "$type": "dimension",
@@ -36,6 +57,9 @@
             }
           },
           "icon-label": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "gap": {
               "$value": "4px",
               "$type": "dimension",
@@ -43,8 +67,17 @@
             }
           },
           "full-screen": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "bar": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "height": {
                   "$value": "56px",
                   "$type": "dimension",
@@ -65,6 +98,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "elevation": {
             "$value": "{md.sys.elevation.level3}",
             "$type": "dimension",
@@ -76,6 +112,9 @@
             "$description": "Search view container color"
           },
           "surface-tint-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.surface-tint}",
               "$type": "color",
@@ -85,7 +124,13 @@
           }
         },
         "header": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface}",
               "$type": "color",
@@ -129,6 +174,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -172,6 +220,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface}",
               "$type": "color",
@@ -179,6 +230,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -187,7 +241,13 @@
           }
         },
         "full-screen": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "shape": {
               "$value": "{md.sys.shape.corner.none}",
               "$type": "dimension",
@@ -195,7 +255,13 @@
             }
           },
           "header": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "72px",
                 "$type": "dimension",
@@ -205,6 +271,9 @@
           }
         },
         "trailing-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "label-trailing-icon-space": {
             "$value": "16px",
             "$type": "dimension",
@@ -212,6 +281,9 @@
           }
         },
         "leading-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "leading-icon-label-space": {
             "$value": "16px",
             "$type": "dimension",
@@ -229,8 +301,17 @@
           "$description": "Search view leading space"
         },
         "docked": {
+          "$extensions": {
+            "role": "adaptive"
+          },
           "header": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "56px",
                 "$type": "dimension",
@@ -239,6 +320,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "shape": {
               "$value": "{md.sys.shape.corner.extra-large}",
               "$type": "dimension",
@@ -247,6 +331,9 @@
           }
         },
         "divider": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.outline}",
             "$type": "color",
@@ -255,8 +342,14 @@
         }
       },
       "search-bar": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For baseline search bar and expressive search.",
         "supporting-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "type": {
             "$value": {
               "fontFamily": "{md.comp.search-bar.supporting-text.font}",
@@ -300,8 +393,14 @@
           }
         },
         "contained": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "Contained (expressive)",
           "motion": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "spring": {
               "$value": "{md.sys.motion.spring.fast.spatial}",
               "$type": "other",
@@ -309,6 +408,9 @@
             }
           },
           "trailing-actions": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "trailing-space": {
               "$value": "4px",
               "$type": "dimension",
@@ -326,6 +428,9 @@
             }
           },
           "avatar": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "target-size": {
               "$value": "48px",
               "$type": "dimension",
@@ -333,6 +438,9 @@
             }
           },
           "no-actions": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "trailing-space": {
               "$value": "16px",
               "$type": "dimension",
@@ -345,6 +453,9 @@
             }
           },
           "icon-label": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "gap": {
               "$value": "4px",
               "$type": "dimension",
@@ -373,6 +484,9 @@
           }
         },
         "trailing-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "label-trailing-icon-space": {
             "$value": "16px",
             "$type": "dimension",
@@ -385,6 +499,9 @@
           }
         },
         "leading-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "leading-icon-label-space": {
             "$value": "16px",
             "$type": "dimension",
@@ -407,6 +524,9 @@
           "$description": "Search bar leading space"
         },
         "input-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "type": {
             "$value": {
               "fontFamily": "{md.comp.search-bar.input-text.font}",
@@ -450,6 +570,9 @@
           }
         },
         "icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "size": {
             "$value": "24px",
             "$type": "dimension",
@@ -457,7 +580,13 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "surface-tint-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.surface-tint}",
               "$type": "color",
@@ -487,6 +616,9 @@
           }
         },
         "avatar": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "size": {
             "$value": "30px",
             "$type": "dimension",
@@ -499,14 +631,23 @@
           }
         },
         "focus": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Focused",
           "indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
               "$type": "dimension",
               "$description": "Search bar focus indicator thickness"
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "offset": {
                 "$value": "{md.sys.state.focus-indicator.outer-offset}",
                 "$type": "dimension",
@@ -521,8 +662,14 @@
           }
         },
         "pressed": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Pressed",
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "opacity": {
               "$value": "{md.sys.state.pressed.state-layer-opacity}",
               "$type": "number",
@@ -535,6 +682,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -543,8 +693,14 @@
           }
         },
         "hover": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Hovered",
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
               "$type": "number",
@@ -557,6 +713,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",

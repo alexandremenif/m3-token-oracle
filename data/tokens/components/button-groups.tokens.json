@@ -2,11 +2,26 @@
   "md": {
     "comp": {
       "button-group": {
+        "$extensions": {
+          "role": "component"
+        },
         "connected": {
+          "$extensions": {
+            "role": "color"
+          },
           "xlarge": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For XL connected button groups.",
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "50px",
                   "$type": "dimension",
@@ -15,7 +30,13 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.large}",
                   "$type": "dimension",
@@ -24,6 +45,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large-increased}",
                 "$type": "dimension",
@@ -31,6 +55,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "136px",
                 "$type": "dimension",
@@ -49,9 +76,18 @@
             }
           },
           "large": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For large connected button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.medium}",
                   "$type": "dimension",
@@ -60,7 +96,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "50px",
                   "$type": "dimension",
@@ -69,6 +111,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.large}",
                 "$type": "dimension",
@@ -76,6 +121,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "96px",
                 "$type": "dimension",
@@ -94,9 +142,18 @@
             }
           },
           "medium": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For medium connected button groups.",
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "50px",
                   "$type": "dimension",
@@ -105,7 +162,13 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
                   "$type": "dimension",
@@ -114,6 +177,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
                 "$type": "dimension",
@@ -121,6 +187,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "56px",
                 "$type": "dimension",
@@ -139,9 +208,18 @@
             }
           },
           "small": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For small connected button groups.",
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "50px",
                   "$type": "dimension",
@@ -150,7 +228,13 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
                   "$type": "dimension",
@@ -159,6 +243,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
                 "$type": "dimension",
@@ -166,6 +253,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "40px",
                 "$type": "dimension",
@@ -184,9 +274,18 @@
             }
           },
           "xsmall": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For XS connected button groups.",
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "50px",
                   "$type": "dimension",
@@ -195,7 +294,13 @@
               }
             },
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "inner-corner": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "corner-size": {
                   "$value": "{md.sys.shape.corner-value.extra-small}",
                   "$type": "dimension",
@@ -204,6 +309,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner-value.small}",
                 "$type": "dimension",
@@ -211,6 +319,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "32px",
                 "$type": "dimension",
@@ -230,14 +341,35 @@
           }
         },
         "standard": {
+          "$extensions": {
+            "role": "color"
+          },
           "xsmall": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For XS standard button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed",
               "item": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "width": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "motion": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "spring": {
+                      "$extensions": {
+                        "role": "anatomy"
+                      },
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
                         "$type": "duration",
@@ -259,6 +391,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "32px",
                 "$type": "dimension",
@@ -272,13 +407,31 @@
             }
           },
           "small": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For small standard button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed",
               "item": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "width": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "motion": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "spring": {
+                      "$extensions": {
+                        "role": "anatomy"
+                      },
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
                         "$type": "duration",
@@ -300,6 +453,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "40px",
                 "$type": "dimension",
@@ -313,13 +469,31 @@
             }
           },
           "medium": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For medium standard button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed",
               "item": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "width": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "motion": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "spring": {
+                      "$extensions": {
+                        "role": "anatomy"
+                      },
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
                         "$type": "duration",
@@ -341,6 +515,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "56px",
                 "$type": "dimension",
@@ -354,13 +531,31 @@
             }
           },
           "large": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For large standard button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed",
               "item": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "width": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "motion": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "spring": {
+                      "$extensions": {
+                        "role": "anatomy"
+                      },
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
                         "$type": "duration",
@@ -382,6 +577,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "96px",
                 "$type": "dimension",
@@ -395,13 +593,31 @@
             }
           },
           "xlarge": {
+            "$extensions": {
+              "role": "size"
+            },
             "$description": "For XL standard button groups.",
             "pressed": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Pressed",
               "item": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "width": {
+                  "$extensions": {
+                    "role": "anatomy"
+                  },
                   "motion": {
+                    "$extensions": {
+                      "role": "anatomy"
+                    },
                     "spring": {
+                      "$extensions": {
+                        "role": "anatomy"
+                      },
                       "dampening": {
                         "$value": "{md.sys.motion.spring.fast.spatial.damping}",
                         "$type": "duration",
@@ -423,6 +639,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "136px",
                 "$type": "dimension",

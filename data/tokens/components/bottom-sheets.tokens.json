@@ -2,11 +2,26 @@
   "md": {
     "comp": {
       "sheet": {
+        "$extensions": {
+          "role": "component"
+        },
         "bottom": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For bottom sheets.",
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "offset": {
                   "$value": "{md.sys.state.focus-indicator.outer-offset}",
                   "$type": "dimension",
@@ -26,9 +41,18 @@
             }
           },
           "docked": {
+            "$extensions": {
+              "role": "adaptive"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "surface-tint-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.surface-tint}",
                   "$type": "color",
@@ -48,6 +72,9 @@
               }
             },
             "drag-handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Drag handle",
               "height": {
                 "$value": "4px",
@@ -66,7 +93,13 @@
               }
             },
             "minimized": {
+              "$extensions": {
+                "role": "adaptive"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "shape": {
                   "$value": "{md.sys.shape.corner.none}",
@@ -76,7 +109,13 @@
               }
             },
             "standard": {
+              "$extensions": {
+                "role": "color"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",
@@ -86,7 +125,13 @@
               }
             },
             "modal": {
+              "$extensions": {
+                "role": "color"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level1}",

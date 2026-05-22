@@ -2,9 +2,18 @@
   "md": {
     "comp": {
       "badge": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For badges.",
         "large": {
+          "$extensions": {
+            "role": "size"
+          },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "type": {
               "$value": {

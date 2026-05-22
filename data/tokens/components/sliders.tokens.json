@@ -2,10 +2,19 @@
   "md": {
     "comp": {
       "slider": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "Common tokens for all expressive slider sizes, and baseline sliders.",
         "xlarge": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For expressive XL sliders.",
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Icon",
             "padding": {
               "$value": "8px",
@@ -19,7 +28,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "height": {
                 "$value": "108px",
@@ -28,6 +43,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "leading": {
                   "$value": "28px",
@@ -43,7 +61,13 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "trailing": {
                   "$value": "28px",
@@ -60,8 +84,14 @@
           }
         },
         "large": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For expressive large sliders.",
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Icon",
             "padding": {
               "$value": "6px",
@@ -75,7 +105,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "height": {
                 "$value": "68px",
@@ -84,6 +120,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "leading": {
                   "$value": "16px",
@@ -99,7 +138,13 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "trailing": {
                   "$value": "16px",
@@ -116,8 +161,14 @@
           }
         },
         "medium": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For expressive medium sliders.",
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Icon",
             "padding": {
               "$value": "6px",
@@ -131,7 +182,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "height": {
                 "$value": "44px",
@@ -140,6 +197,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "leading": {
                   "$value": "12px",
@@ -155,7 +215,13 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "trailing": {
                   "$value": "12px",
@@ -172,9 +238,18 @@
           }
         },
         "small": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For expressive small sliders.",
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "trailing": {
                   "$value": "8px",
@@ -190,7 +265,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "height": {
                 "$value": "44px",
@@ -199,6 +280,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "leading": {
                   "$value": "8px",
@@ -215,9 +299,18 @@
           }
         },
         "xsmall": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For expressive XS sliders.",
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "trailing": {
                   "$value": "8px",
@@ -233,7 +326,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "height": {
                 "$value": "44px",
@@ -242,6 +341,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "leading": {
                   "$value": "8px",
@@ -258,9 +360,18 @@
           }
         },
         "active": {
+          "$extensions": {
+            "role": "color"
+          },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Track",
             "outer-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "{md.sys.shape.corner.full}",
                 "$type": "dimension",
@@ -268,6 +379,9 @@
               }
             },
             "inner-corner": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "corner-size": {
                 "$value": "0px",
                 "$type": "dimension",
@@ -291,7 +405,13 @@
             }
           },
           "stop-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
@@ -301,6 +421,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "shape": {
               "$value": "{md.sys.shape.corner.full}",
@@ -335,9 +458,18 @@
           }
         },
         "disabled": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Disabled",
           "stop-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "[Deprecated] Container",
               "$deprecated": true,
               "color": {
@@ -361,8 +493,17 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "stop-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -371,6 +512,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -380,8 +524,17 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "stop-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.inverse-on-surface}",
                   "$type": "color",
@@ -390,6 +543,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -399,6 +555,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
@@ -419,8 +578,17 @@
           }
         },
         "inactive": {
+          "$extensions": {
+            "role": "color"
+          },
           "stop-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-secondary-container}",
@@ -430,6 +598,9 @@
             }
           },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Track",
             "color": {
               "$value": "{md.sys.color.secondary-container}",
@@ -449,6 +620,9 @@
           }
         },
         "stop-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Stop indicator",
           "color-selected": {
             "$value": "{md.sys.color.on-primary}",
@@ -477,8 +651,17 @@
           }
         },
         "with-tick-marks": {
+          "$extensions": {
+            "role": "option"
+          },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -489,7 +672,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-primary}",
@@ -500,8 +689,14 @@
             }
           },
           "disabled": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Disabled",
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "[Deprecated] Container",
               "$deprecated": true,
               "color": {
@@ -513,6 +708,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "size": {
               "$value": "2px",
@@ -529,7 +727,13 @@
           }
         },
         "label": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "height": {
               "$value": "28px",
@@ -551,6 +755,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Label text",
             "$deprecated": true,
             "color": {
@@ -610,8 +817,14 @@
           }
         },
         "focus": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Focused",
           "stop": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Stop",
             "$deprecated": true,
             "color": {
@@ -622,7 +835,13 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
@@ -632,7 +851,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -642,6 +867,9 @@
             }
           },
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] State layer",
             "$deprecated": true,
             "opacity": {
@@ -658,6 +886,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -673,9 +904,18 @@
           }
         },
         "value-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Value indicator",
           "label": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.inverse-on-surface}",
                 "$type": "color",
@@ -709,6 +949,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.inverse-surface}",
               "$type": "color",
@@ -716,6 +959,9 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "bottom-space": {
               "$value": "12px",
               "$type": "dimension",
@@ -724,8 +970,14 @@
           }
         },
         "pressed": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Pressed (ripple)",
           "stop": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Stop",
             "$deprecated": true,
             "color": {
@@ -736,7 +988,13 @@
             }
           },
           "inactive": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.secondary-container}",
@@ -746,7 +1004,13 @@
             }
           },
           "active": {
+            "$extensions": {
+              "role": "color"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -756,6 +1020,9 @@
             }
           },
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] State layer",
             "$deprecated": true,
             "opacity": {
@@ -772,6 +1039,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "width": {
               "$value": "2px",
@@ -786,8 +1056,14 @@
           }
         },
         "hover": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Hovered",
           "stop": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Stop",
             "$deprecated": true,
             "color": {
@@ -798,6 +1074,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -812,6 +1091,9 @@
             }
           },
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] State layer",
             "$deprecated": true,
             "opacity": {
@@ -834,9 +1116,18 @@
           "$description": "Slider active handle color"
         },
         "with-overlap": {
+          "$extensions": {
+            "role": "option"
+          },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "width": {
                 "$value": "1px",
                 "$type": "dimension",
@@ -853,6 +1144,9 @@
           }
         },
         "handle": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Handle",
           "elevation": {
             "$value": "{md.sys.elevation.level1}",
@@ -888,6 +1182,9 @@
           }
         },
         "state-layer": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] State layer",
           "$deprecated": true,
           "size": {
@@ -898,6 +1195,9 @@
           }
         },
         "track": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Track",
           "elevation": {
             "$value": "{md.sys.elevation.level0}",

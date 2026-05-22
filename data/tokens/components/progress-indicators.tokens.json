@@ -2,8 +2,14 @@
   "md": {
     "comp": {
       "progress-indicator": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "Common tokens for circular and linear progress indicators.",
         "active-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Active Indicator",
           "$deprecated": true,
           "color": {
@@ -24,6 +30,9 @@
           }
         },
         "track": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Track",
           "$deprecated": true,
           "color": {
@@ -44,6 +53,9 @@
           }
         },
         "stop-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Stop indicator",
           "$deprecated": true,
           "color": {
@@ -70,6 +82,9 @@
           "$deprecated": "Token is deprecated."
         },
         "linear": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For linear progress indicators.",
           "height": {
             "$value": "4px",
@@ -77,6 +92,9 @@
             "$description": "Progress indicator linear height"
           },
           "with-wave": {
+            "$extensions": {
+              "role": "option"
+            },
             "height": {
               "$value": "10px",
               "$type": "dimension",
@@ -84,12 +102,18 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "thickness": {
               "$value": "4px",
               "$type": "dimension",
               "$description": "Progress indicator linear active indicator thickness"
             },
             "wave": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "amplitude": {
                 "$value": "3px",
                 "$type": "dimension",
@@ -103,6 +127,9 @@
             }
           },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "thickness": {
               "$value": "4px",
               "$type": "dimension",
@@ -110,6 +137,9 @@
             }
           },
           "stop-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "size": {
               "$value": "4px",
               "$type": "dimension",
@@ -127,6 +157,9 @@
             "$description": "Progress indicator linear track active indicator space"
           },
           "thick": {
+            "$extensions": {
+              "role": "size"
+            },
             "height": {
               "$value": "8px",
               "$type": "dimension",
@@ -134,6 +167,9 @@
               "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             },
             "with-wave": {
+              "$extensions": {
+                "role": "option"
+              },
               "height": {
                 "$value": "14px",
                 "$type": "dimension",
@@ -142,6 +178,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "thickness": {
                 "$value": "8px",
                 "$type": "dimension",
@@ -150,6 +189,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "thickness": {
                 "$value": "8px",
                 "$type": "dimension",
@@ -158,6 +200,9 @@
               }
             },
             "stop-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "size": {
                 "$value": "4px",
                 "$type": "dimension",
@@ -179,8 +224,17 @@
             }
           },
           "indeterminate": {
+            "$extensions": {
+              "role": "state"
+            },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "wave": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "wavelength": {
                   "$value": "20px",
                   "$type": "dimension",
@@ -191,6 +245,9 @@
           }
         },
         "circular": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For circular progress indicators.",
           "size": {
             "$value": "40px",
@@ -198,12 +255,18 @@
             "$description": "Progress indicator circular size"
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "thickness": {
               "$value": "4px",
               "$type": "dimension",
               "$description": "Progress indicator circular active indicator thickness"
             },
             "wave": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "amplitude": {
                 "$value": "1.6px",
                 "$type": "dimension",
@@ -222,6 +285,9 @@
             "$description": "Progress indicator circular track active indicator space"
           },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "thickness": {
               "$value": "4px",
               "$type": "dimension",
@@ -229,6 +295,9 @@
             }
           },
           "with-wave": {
+            "$extensions": {
+              "role": "option"
+            },
             "size": {
               "$value": "48px",
               "$type": "dimension",
@@ -236,6 +305,9 @@
             }
           },
           "thick": {
+            "$extensions": {
+              "role": "size"
+            },
             "size": {
               "$value": "52px",
               "$type": "dimension",
@@ -243,6 +315,9 @@
               "$deprecated": "No longer tokenized as a variant, but rather a sample configuration in code"
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "thickness": {
                 "$value": "8px",
                 "$type": "dimension",
@@ -251,6 +326,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "thickness": {
                 "$value": "8px",
                 "$type": "dimension",
@@ -268,13 +346,25 @@
         }
       },
       "linear-progress-indicator": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "This token set is deprecated. Use `md.comp.progress-indicator.linear` instead. Original tokens for the linear progress indicator.",
         "$deprecated": "This token set is deprecated. Use `md.comp.progress-indicator.linear` instead. Original tokens for the linear progress indicator.",
         "four-color": {
+          "$extensions": {
+            "role": "color"
+          },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Active indicator",
             "$deprecated": true,
             "four": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.green}",
                 "$type": "color",
@@ -283,6 +373,9 @@
               }
             },
             "three": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.yellow}",
                 "$type": "color",
@@ -291,6 +384,9 @@
               }
             },
             "two": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.red}",
                 "$type": "color",
@@ -299,6 +395,9 @@
               }
             },
             "one": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.blue}",
                 "$type": "color",
@@ -309,6 +408,9 @@
           }
         },
         "active-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Active indicator",
           "$deprecated": true,
           "color": {
@@ -331,6 +433,9 @@
           }
         },
         "track": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Track",
           "$deprecated": true,
           "color": {
@@ -354,13 +459,25 @@
         }
       },
       "circular-progress-indicator": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "This token set is deprecated. Use `md.comp.progress-indicator.circular` instead. Original tokens for the circular progress indicator.",
         "$deprecated": "This token set is deprecated. Use `md.comp.progress-indicator.circular` instead. Original tokens for the circular progress indicator.",
         "four-color": {
+          "$extensions": {
+            "role": "color"
+          },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Active indicator",
             "$deprecated": true,
             "four": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.green}",
                 "$type": "color",
@@ -369,6 +486,9 @@
               }
             },
             "three": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.yellow}",
                 "$type": "color",
@@ -377,6 +497,9 @@
               }
             },
             "two": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.red}",
                 "$type": "color",
@@ -385,6 +508,9 @@
               }
             },
             "one": {
+              "$extensions": {
+                "role": "color"
+              },
               "color": {
                 "$value": "{goog.ref.brand-color.blue}",
                 "$type": "color",
@@ -395,6 +521,9 @@
           }
         },
         "active-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "[Deprecated] Active indicator",
           "$deprecated": true,
           "color": {

@@ -2,6 +2,9 @@
   "md": {
     "comp": {
       "divider": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For dividers.",
         "color": {
           "$value": "{md.sys.color.outline-variant}",

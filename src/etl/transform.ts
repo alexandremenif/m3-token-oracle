@@ -1,8 +1,12 @@
 import * as fs from 'fs-extra';
 import * as path from 'path';
+import { classifySegment, getSuggestedRoles } from './classify_segments';
 
 const RAW_DATA_DIR = path.join(process.cwd(), 'data', 'raw');
 const OUTPUT_DIR = path.join(process.cwd(), 'data', 'tokens');
+const REPORT_DIR = path.join(process.cwd(), 'data', 'reports');
+
+const unrecognizedSegments = new Map<string, { paths: string[], suggestions: string[] }>();
 
 /**
  * M3 Modular Token Transformer (Strict Namespace Rule)
@@ -117,7 +121,7 @@ function nestToken(obj: any, tokenName: string, value: any, type: string, descri
     currentPath = currentPath ? `${currentPath}.${part}` : part;
 
     if (i === parts.length - 1) {
-      current[part] = { 
+      current[part] = {
         $value: value, 
         $type: type,
         ...(description ? { $description: description } : {})
@@ -127,9 +131,40 @@ function nestToken(obj: any, tokenName: string, value: any, type: string, descri
       if (deprecated !== undefined) {
         current[part].$deprecated = deprecated;
       }
+
+      // Inject Role on Leaf for semantic values (Category Values)
+      const classification = classifySegment(part, i, parts);
+      if (classification && typeof classification === 'object' && ['shape', 'size', 'color'].includes(classification.role)) {
+        current[part].$extensions = { role: classification.role };
+      }
     } else {
       if (!current[part]) current[part] = {};
       
+      // Inject Role Extension
+      const classification = classifySegment(part, i, parts);
+      if (classification) {
+        if (classification.role !== 'ignored') {
+          if (!current[part].$extensions) current[part].$extensions = {};
+          if (typeof classification === 'string') {
+            current[part].$extensions.role = classification;
+          } else {
+            Object.assign(current[part].$extensions, classification);
+          }
+        }
+      } else if (parts[0] === 'md' && parts[1] === 'comp' && i > 1 && part !== 'md' && part !== 'comp') {
+        // Track unrecognized non-leaf segments in md.comp (ignoring md and comp themselves)
+        if (!unrecognizedSegments.has(part)) {
+          unrecognizedSegments.set(part, { 
+            paths: [], 
+            suggestions: getSuggestedRoles(part, i, parts) 
+          });
+        }
+        const entry = unrecognizedSegments.get(part)!;
+        if (!entry.paths.includes(currentPath)) {
+          entry.paths.push(currentPath);
+        }
+      }
+
       if (!current[part].$description) {
         const groupDesc = groupMetadata?.get(currentPath);
         if (groupDesc) {
@@ -339,6 +374,21 @@ async function main() {
       await fs.writeJson(path.join(OUTPUT_DIR, 'components', `${componentName}.tokens.json`), componentTokens, { spaces: 2 });
       console.log(`[Component] ${componentName} (${count} tokens)`);
     }
+  }
+
+  // Write Unrecognized Segments Report
+  if (unrecognizedSegments.size > 0) {
+    await fs.ensureDir(REPORT_DIR);
+    const report: any = {};
+    for (const [segment, data] of unrecognizedSegments.entries()) {
+      report[segment] = {
+        warning: `Unrecognized segment '${segment}' found in ${data.paths.length} paths.`,
+        suggestions: data.suggestions,
+        examplePaths: data.paths.slice(0, 5) // Limit to 5 examples
+      };
+    }
+    await fs.writeJson(path.join(REPORT_DIR, 'unrecognized_segments.json'), report, { spaces: 2 });
+    console.warn(`[Warning] ${unrecognizedSegments.size} unrecognized segments found. See data/reports/unrecognized_segments.json`);
   }
 
   console.log('[Done] Modular transformation complete.');

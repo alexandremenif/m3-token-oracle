@@ -2,11 +2,23 @@
   "md": {
     "comp": {
       "outlined-text-field": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For outlined text fields.",
         "focus": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Focused",
           "indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "thickness": {
                 "$value": "{md.sys.state.focus-indicator.thickness}",
                 "$type": "dimension",
@@ -22,6 +34,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -30,6 +45,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -38,6 +56,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -46,6 +67,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -54,6 +78,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -62,6 +89,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -76,11 +106,23 @@
           }
         },
         "error": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Error",
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focus",
             "indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -90,6 +132,9 @@
               }
             },
             "caret": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Caret",
               "color": {
                 "$value": "{md.sys.color.error}",
@@ -98,6 +143,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -105,6 +153,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -112,6 +163,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -119,6 +173,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -126,6 +183,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -133,6 +193,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -141,8 +204,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hover",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -150,6 +219,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -157,6 +229,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -164,6 +239,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -171,6 +249,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -178,6 +259,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -186,6 +270,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -193,6 +280,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -200,6 +290,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -207,6 +300,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface}",
               "$type": "color",
@@ -214,6 +310,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -221,6 +320,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -229,6 +331,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Container",
           "height": {
             "$value": "56px",
@@ -243,8 +348,14 @@
           }
         },
         "input-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Input text",
           "placeholder": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -252,6 +363,9 @@
             }
           },
           "prefix": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -259,6 +373,9 @@
             }
           },
           "suffix": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -308,8 +425,14 @@
           }
         },
         "hover": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Hovered",
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -318,6 +441,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -326,6 +452,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -334,6 +463,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -342,6 +474,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -350,6 +485,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -364,8 +502,14 @@
           }
         },
         "disabled": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Disabled",
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -374,6 +518,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -382,6 +529,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -390,6 +540,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -398,6 +551,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -406,6 +562,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Outline",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -420,6 +579,9 @@
           }
         },
         "caret": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Caret",
           "color": {
             "$value": "{md.sys.color.primary}",
@@ -428,6 +590,9 @@
           }
         },
         "trailing-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Trailing icon",
           "size": {
             "$value": "24px",
@@ -441,6 +606,9 @@
           }
         },
         "leading-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Leading icon",
           "size": {
             "$value": "24px",
@@ -454,6 +622,9 @@
           }
         },
         "supporting-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Supporting text",
           "type": {
             "$value": {
@@ -498,8 +669,14 @@
           }
         },
         "label-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Label text",
           "populated": {
+            "$extensions": {
+              "role": "state"
+            },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
               "$type": "dimension",
@@ -554,6 +731,9 @@
           }
         },
         "outline": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Outline",
           "color": {
             "$value": "{md.sys.color.outline}",
@@ -568,10 +748,19 @@
         }
       },
       "filled-text-field": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For filled text fields.",
         "focus": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Focused",
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Active indicator",
             "thickness": {
               "$value": "{md.sys.state.focus-indicator.thickness}",
@@ -590,6 +779,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -598,6 +790,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -606,6 +801,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -614,6 +812,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -622,6 +823,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -631,6 +835,9 @@
           }
         },
         "supporting-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Supporting text",
           "type": {
             "$value": {
@@ -675,6 +882,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Container",
           "height": {
             "$value": "56px",
@@ -694,8 +904,14 @@
           }
         },
         "input-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Input text",
           "placeholder": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -703,6 +919,9 @@
             }
           },
           "suffix": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -710,6 +929,9 @@
             }
           },
           "prefix": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -759,6 +981,9 @@
           }
         },
         "label-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Label text",
           "type": {
             "$value": {
@@ -802,6 +1027,9 @@
             "$description": "Filled text field label text color"
           },
           "populated": {
+            "$extensions": {
+              "role": "state"
+            },
             "size": {
               "$value": "{md.sys.typescale.body-small.size}",
               "$type": "dimension",
@@ -815,10 +1043,19 @@
           }
         },
         "error": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Error",
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hover",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
                 "$type": "number",
@@ -831,6 +1068,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -838,6 +1078,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -845,6 +1088,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -852,6 +1098,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -859,6 +1108,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -866,6 +1118,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-error-container}",
                 "$type": "color",
@@ -874,8 +1129,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focus",
             "caret": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -883,6 +1144,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -890,6 +1154,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -897,6 +1164,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -904,6 +1174,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -911,6 +1184,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -918,6 +1194,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -926,6 +1205,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -933,6 +1215,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -940,6 +1225,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -947,6 +1235,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface}",
               "$type": "color",
@@ -954,6 +1245,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -961,6 +1255,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.error}",
               "$type": "color",
@@ -969,8 +1266,14 @@
           }
         },
         "hover": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Hovered",
           "state-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "State layer",
             "opacity": {
               "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -984,6 +1287,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -992,6 +1298,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -1000,6 +1309,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -1008,6 +1320,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1016,6 +1331,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -1024,6 +1342,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1038,8 +1359,14 @@
           }
         },
         "disabled": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Disabled",
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1048,6 +1375,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1056,6 +1386,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1064,6 +1397,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1072,6 +1408,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1080,6 +1419,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1093,6 +1435,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "color": {
               "$value": "{md.sys.color.on-surface}",
@@ -1102,6 +1447,9 @@
           }
         },
         "caret": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Caret",
           "color": {
             "$value": "{md.sys.color.primary}",
@@ -1110,6 +1458,9 @@
           }
         },
         "trailing-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Trailing icon",
           "size": {
             "$value": "24px",
@@ -1123,6 +1474,9 @@
           }
         },
         "leading-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Leading icon",
           "size": {
             "$value": "24px",
@@ -1136,6 +1490,9 @@
           }
         },
         "active-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Active indicator",
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
@@ -1150,10 +1507,22 @@
         }
       },
       "outlined-autocomplete": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For outlined autocomplete text fields.",
         "menu": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "list-item": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -1205,7 +1574,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
@@ -1216,6 +1591,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "48px",
@@ -1226,6 +1604,9 @@
             }
           },
           "divider": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Divider",
             "height": {
               "$value": "1px",
@@ -1241,8 +1622,14 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -1272,7 +1659,13 @@
             }
           },
           "cascading-menu-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "size": {
                 "$value": "24px",
@@ -1288,7 +1681,13 @@
           }
         },
         "text-field": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "height": {
               "$value": "56px",
@@ -1308,10 +1707,19 @@
             }
           },
           "error": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Error",
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hover",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
                   "$type": "number",
@@ -1324,6 +1732,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -1331,6 +1742,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -1338,6 +1752,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1345,6 +1762,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -1352,6 +1772,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -1359,6 +1782,9 @@
                 }
               },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -1367,8 +1793,14 @@
               }
             },
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focus",
               "caret": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1376,6 +1808,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1383,6 +1818,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -1390,6 +1828,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1397,6 +1838,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -1404,6 +1848,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1411,6 +1858,9 @@
                 }
               },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -1419,6 +1869,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -1426,6 +1879,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -1433,6 +1889,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -1440,6 +1899,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -1447,6 +1909,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -1454,6 +1919,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -1462,8 +1930,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -1477,6 +1951,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1485,6 +1962,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1493,6 +1973,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1501,6 +1984,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1509,6 +1995,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1517,6 +2006,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -1530,8 +2022,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1540,6 +2038,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1548,6 +2049,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -1556,6 +2060,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1564,6 +2071,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -1572,6 +2082,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.primary}",
                 "$type": "color",
@@ -1585,8 +2098,14 @@
             }
           },
           "disabled": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Disabled",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1595,6 +2114,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1603,6 +2125,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1611,6 +2136,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1619,6 +2147,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -1627,6 +2158,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -1640,6 +2174,9 @@
             }
           },
           "caret": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -1648,6 +2185,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "size": {
               "$value": "24px",
@@ -1661,6 +2201,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "size": {
               "$value": "24px",
@@ -1674,6 +2217,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "type": {
               "$value": {
@@ -1718,8 +2264,14 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "populated": {
+              "$extensions": {
+                "role": "state"
+              },
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
                 "$type": "dimension",
@@ -1774,6 +2326,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "type": {
               "$value": {
@@ -1818,6 +2373,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.outline}",
               "$type": "color",
@@ -1832,10 +2390,22 @@
         }
       },
       "filled-autocomplete": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For filled autocomplete text fields.",
         "menu": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "list-item": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -1887,6 +2457,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "48px",
@@ -1896,7 +2469,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
@@ -1908,6 +2487,9 @@
             }
           },
           "divider": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Divider",
             "height": {
               "$value": "1px",
@@ -1923,8 +2505,14 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -1954,7 +2542,13 @@
             }
           },
           "cascading-menu-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "size": {
                 "$value": "24px",
@@ -1970,7 +2564,13 @@
           }
         },
         "text-field": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "height": {
               "$value": "56px",
@@ -1990,10 +2590,19 @@
             }
           },
           "error": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Error",
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hover",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
                   "$type": "number",
@@ -2006,6 +2615,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2013,6 +2625,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -2020,6 +2635,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2027,6 +2645,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -2034,6 +2655,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2041,6 +2665,9 @@
                 }
               },
               "active-indicator": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2049,8 +2676,14 @@
               }
             },
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focus",
               "caret": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2058,6 +2691,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2065,6 +2701,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -2072,6 +2711,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2079,6 +2721,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -2086,6 +2731,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2093,6 +2741,9 @@
                 }
               },
               "active-indicator": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2101,6 +2752,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2108,6 +2762,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -2115,6 +2772,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2122,6 +2782,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -2129,6 +2792,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2136,6 +2802,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2144,8 +2813,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -2159,6 +2834,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2167,6 +2845,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2175,6 +2856,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2183,6 +2867,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2191,6 +2878,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2199,6 +2889,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2213,8 +2906,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2223,6 +2922,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2231,6 +2933,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2239,6 +2944,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2247,6 +2955,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -2255,6 +2966,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -2269,8 +2983,14 @@
             }
           },
           "disabled": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Disabled",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2279,6 +2999,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2287,6 +3010,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2295,6 +3021,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2303,6 +3032,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2311,6 +3043,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2324,6 +3059,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2333,6 +3071,9 @@
             }
           },
           "caret": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -2341,6 +3082,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "size": {
               "$value": "24px",
@@ -2354,6 +3098,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "size": {
               "$value": "20px",
@@ -2367,6 +3114,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "type": {
               "$value": {
@@ -2411,8 +3161,14 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "populated": {
+              "$extensions": {
+                "role": "state"
+              },
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
                 "$type": "dimension",
@@ -2467,6 +3223,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "type": {
               "$value": {
@@ -2511,6 +3270,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
@@ -2526,11 +3288,23 @@
         }
       },
       "outlined-select": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For outlined select text fields.",
         "menu": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -2560,7 +3334,13 @@
             }
           },
           "cascading-menu-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "size": {
                 "$value": "24px",
@@ -2575,6 +3355,9 @@
             }
           },
           "divider": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Divider",
             "height": {
               "$value": "1px",
@@ -2588,8 +3371,17 @@
             }
           },
           "list-item": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "with-trailing-icon": {
+              "$extensions": {
+                "role": "option"
+              },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -2604,7 +3396,13 @@
               }
             },
             "with-leading-icon": {
+              "$extensions": {
+                "role": "option"
+              },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -2619,7 +3417,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
@@ -2629,6 +3433,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -2673,6 +3480,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "48px",
@@ -2683,7 +3493,13 @@
           }
         },
         "text-field": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "caret": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -2693,10 +3509,19 @@
             }
           },
           "error": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Error",
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focus",
               "caret": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2705,6 +3530,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2712,6 +3540,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -2719,6 +3550,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2726,6 +3560,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -2733,6 +3570,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2740,6 +3580,9 @@
                 }
               },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2748,8 +3591,14 @@
               }
             },
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hover",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
                   "$type": "number",
@@ -2762,6 +3611,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2769,6 +3621,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -2776,6 +3631,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -2783,6 +3641,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -2790,6 +3651,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2797,6 +3661,9 @@
                 }
               },
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -2805,6 +3672,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2812,6 +3682,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -2819,6 +3692,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2826,6 +3702,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -2833,6 +3712,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2840,6 +3722,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -2848,6 +3733,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "height": {
               "$value": "56px",
@@ -2867,8 +3755,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -2882,6 +3776,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2890,6 +3787,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2898,6 +3798,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2906,6 +3809,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2914,6 +3820,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2922,6 +3831,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -2935,8 +3847,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -2945,6 +3863,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2953,6 +3874,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -2961,6 +3885,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -2969,6 +3896,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -2977,6 +3907,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.primary}",
                 "$type": "color",
@@ -2990,8 +3923,14 @@
             }
           },
           "disabled": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Disabled",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3000,6 +3939,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3008,6 +3950,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3016,6 +3961,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3024,6 +3972,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3032,6 +3983,9 @@
               }
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -3045,6 +3999,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "size": {
               "$value": "24px",
@@ -3058,6 +4015,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "size": {
               "$value": "24px",
@@ -3071,6 +4031,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "type": {
               "$value": {
@@ -3115,8 +4078,14 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "populated": {
+              "$extensions": {
+                "role": "state"
+              },
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
                 "$type": "dimension",
@@ -3171,6 +4140,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "type": {
               "$value": {
@@ -3215,6 +4187,9 @@
             }
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.outline}",
               "$type": "color",
@@ -3229,11 +4204,23 @@
         }
       },
       "filled-select": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For filled select text fields.",
         "menu": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -3263,7 +4250,13 @@
             }
           },
           "cascading-menu-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "size": {
                 "$value": "24px",
@@ -3278,6 +4271,9 @@
             }
           },
           "divider": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Divider",
             "height": {
               "$value": "1px",
@@ -3291,8 +4287,17 @@
             }
           },
           "list-item": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "with-trailing-icon": {
+              "$extensions": {
+                "role": "option"
+              },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Trailing icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -3307,7 +4312,13 @@
               }
             },
             "with-leading-icon": {
+              "$extensions": {
+                "role": "option"
+              },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Leading icon",
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
@@ -3322,7 +4333,13 @@
               }
             },
             "selected": {
+              "$extensions": {
+                "role": "state"
+              },
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "color": {
                   "$value": "{md.sys.color.surface-container-highest}",
@@ -3332,6 +4349,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "type": {
                 "$value": {
@@ -3376,6 +4396,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "height": {
                 "$value": "48px",
@@ -3386,7 +4409,13 @@
           }
         },
         "text-field": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "caret": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Caret",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -3396,10 +4425,19 @@
             }
           },
           "error": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Error",
             "focus": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Focus",
               "caret": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3408,6 +4446,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3415,6 +4456,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -3422,6 +4466,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3429,6 +4476,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -3436,6 +4486,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3443,6 +4496,9 @@
                 }
               },
               "active-indicator": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3451,8 +4507,14 @@
               }
             },
             "hover": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "Hover",
               "state-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "opacity": {
                   "$value": "{md.sys.state.hover.state-layer-opacity}",
                   "$type": "number",
@@ -3465,6 +4527,9 @@
                 }
               },
               "trailing-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -3472,6 +4537,9 @@
                 }
               },
               "leading-icon": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface-variant}",
                   "$type": "color",
@@ -3479,6 +4547,9 @@
                 }
               },
               "supporting-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.error}",
                   "$type": "color",
@@ -3486,6 +4557,9 @@
                 }
               },
               "input-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -3493,6 +4567,9 @@
                 }
               },
               "label-text": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -3500,6 +4577,9 @@
                 }
               },
               "active-indicator": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-error-container}",
                   "$type": "color",
@@ -3508,6 +4588,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -3515,6 +4598,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
                 "$type": "color",
@@ -3522,6 +4608,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -3529,6 +4618,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.on-surface}",
                 "$type": "color",
@@ -3536,6 +4628,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -3543,6 +4638,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.error}",
                 "$type": "color",
@@ -3551,6 +4649,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Container",
             "height": {
               "$value": "56px",
@@ -3570,8 +4671,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -3585,6 +4692,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -3593,6 +4703,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -3601,6 +4714,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -3609,6 +4725,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3617,6 +4736,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3625,6 +4747,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3639,8 +4764,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -3649,6 +4780,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -3657,6 +4791,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -3665,6 +4802,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3673,6 +4813,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -3681,6 +4824,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -3695,8 +4841,14 @@
             }
           },
           "disabled": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Disabled",
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3705,6 +4857,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3713,6 +4868,9 @@
               }
             },
             "supporting-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Supporting text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3721,6 +4879,9 @@
               }
             },
             "input-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Input text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3729,6 +4890,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3737,6 +4901,9 @@
               }
             },
             "active-indicator": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Active indicator",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3750,6 +4917,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -3759,6 +4929,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Trailing icon",
             "size": {
               "$value": "24px",
@@ -3772,6 +4945,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Leading icon",
             "size": {
               "$value": "24px",
@@ -3785,6 +4961,9 @@
             }
           },
           "supporting-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Supporting text",
             "type": {
               "$value": {
@@ -3829,8 +5008,14 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "populated": {
+              "$extensions": {
+                "role": "state"
+              },
               "size": {
                 "$value": "{md.sys.typescale.body-small.size}",
                 "$type": "dimension",
@@ -3885,6 +5070,9 @@
             }
           },
           "input-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Input text",
             "type": {
               "$value": {
@@ -3929,6 +5117,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Active indicator",
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",

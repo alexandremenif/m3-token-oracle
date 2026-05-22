@@ -2,10 +2,19 @@
   "md": {
     "comp": {
       "top-app-bar": {
+        "$extensions": {
+          "role": "component"
+        },
         "large": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.large` tokens instead. Original tokens for the large top app bar.",
           "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.large` tokens instead. Original tokens for the large top app bar.",
           "headline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Headline",
             "$deprecated": true,
             "color": {
@@ -58,6 +67,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Trailing icon",
             "$deprecated": true,
             "color": {
@@ -74,6 +86,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Leading icon",
             "$deprecated": true,
             "color": {
@@ -90,6 +105,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Container",
             "$deprecated": true,
             "elevation": {
@@ -117,6 +135,9 @@
               "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.large' tokens instead."
             },
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -127,9 +148,15 @@
           }
         },
         "medium": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.medium` tokens instead. Original tokens for the medium top app bar.",
           "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.medium` tokens instead. Original tokens for the medium top app bar.",
           "headline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Headline",
             "$deprecated": true,
             "color": {
@@ -182,6 +209,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Trailing icon",
             "$deprecated": true,
             "color": {
@@ -198,6 +228,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Leading icon",
             "$deprecated": true,
             "color": {
@@ -214,6 +247,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Container",
             "$deprecated": true,
             "elevation": {
@@ -241,6 +277,9 @@
               "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.medium' tokens instead."
             },
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -251,12 +290,21 @@
           }
         },
         "small": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead.\n\nOriginal tokens for the small top app bar.",
           "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead.\n\nOriginal tokens for the small top app bar.",
           "on-scroll": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "[Deprecated] On scroll",
             "$deprecated": true,
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "[Deprecated] Container",
               "$deprecated": true,
               "elevation": {
@@ -280,6 +328,9 @@
             }
           },
           "headline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Headline",
             "$deprecated": true,
             "color": {
@@ -332,6 +383,9 @@
             }
           },
           "trailing-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Trailing icon",
             "$deprecated": true,
             "color": {
@@ -348,6 +402,9 @@
             }
           },
           "leading-icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Leading icon",
             "$deprecated": true,
             "color": {
@@ -364,6 +421,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "[Deprecated] Container",
             "$deprecated": true,
             "elevation": {
@@ -391,6 +451,9 @@
               "$deprecated": "This token is deprecated. Use the corresponding token from the 'md.comp.app-bar' and 'md.comp.app-bar.small' tokens instead."
             },
             "surface-tint-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-tint}",
                 "$type": "color",
@@ -400,11 +463,20 @@
             }
           },
           "centered": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead. \n\nOriginal component tokens for the center-aligned top app bar. ",
             "$deprecated": "This token set is deprecated. Use `md.comp.app-bar` and `md.comp.app-bar.small` tokens instead. \n\nOriginal component tokens for the center-aligned top app bar. ",
             "on-scroll": {
+              "$extensions": {
+                "role": "state"
+              },
               "$description": "On scroll",
               "container": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "$description": "Container",
                 "elevation": {
                   "$value": "{md.sys.elevation.level2}",
@@ -427,6 +499,9 @@
               }
             },
             "headline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Headline",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -478,6 +553,9 @@
               }
             },
             "trailing-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Trailing icon",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -493,6 +571,9 @@
               }
             },
             "leading-icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Leading icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -508,8 +589,14 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Container",
               "surface-tint-layer": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.surface-tint}",
                   "$type": "color",
@@ -543,6 +630,9 @@
               }
             },
             "avatar": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Avatar",
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
@@ -561,11 +651,23 @@
         }
       },
       "app-bar": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "Common tokens for all app bars.",
         "small": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For the expressive small app bar and search app bar.",
           "search": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "font": {
                 "$value": "{md.sys.typescale.body-large}",
                 "$type": "dimension",
@@ -573,6 +675,9 @@
               }
             },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "shape": {
                 "$value": "{md.sys.shape.corner.full}",
                 "$type": "dimension",
@@ -586,6 +691,9 @@
             }
           },
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "size": {
               "$value": "24px",
               "$type": "dimension",
@@ -594,6 +702,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "height": {
               "$value": "64px",
               "$type": "dimension",
@@ -601,6 +712,9 @@
             }
           },
           "title": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.title-large}",
               "$type": "other",
@@ -608,6 +722,9 @@
             }
           },
           "subtitle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.label-medium}",
               "$type": "other",
@@ -616,6 +733,9 @@
           }
         },
         "search": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "trailing-space": {
             "$value": "8px",
             "$type": "dimension",
@@ -627,7 +747,13 @@
             "$description": "Search left padding"
           },
           "on-scroll": {
+            "$extensions": {
+              "role": "state"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
                 "$type": "color",
@@ -636,6 +762,9 @@
             }
           },
           "label": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-surface-variant}",
               "$type": "color",
@@ -643,6 +772,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.surface-container}",
               "$type": "color",
@@ -651,6 +783,9 @@
           }
         },
         "subtitle": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
             "$type": "color",
@@ -658,6 +793,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "elevation": {
             "$value": "{md.sys.elevation.level0}",
             "$type": "dimension",
@@ -675,6 +813,9 @@
           }
         },
         "title": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.on-surface}",
             "$type": "color",
@@ -682,7 +823,13 @@
           }
         },
         "on-scroll": {
+          "$extensions": {
+            "role": "state"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "elevation": {
               "$value": "{md.sys.elevation.level2}",
               "$type": "dimension",
@@ -696,6 +843,9 @@
           }
         },
         "leading-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.on-surface}",
             "$type": "color",
@@ -703,6 +853,9 @@
           }
         },
         "trailing-icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.on-surface-variant}",
             "$type": "color",
@@ -710,9 +863,18 @@
           }
         },
         "medium-flexible": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For the medium flexible app bar.",
           "with-subtitle": {
+            "$extensions": {
+              "role": "option"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "136px",
                 "$type": "dimension",
@@ -721,6 +883,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "height": {
               "$value": "112px",
               "$type": "dimension",
@@ -728,6 +893,9 @@
             }
           },
           "title": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.headline-medium}",
               "$type": "other",
@@ -735,6 +903,9 @@
             }
           },
           "subtitle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.label-large}",
               "$type": "other",
@@ -743,9 +914,18 @@
           }
         },
         "large-flexible": {
+          "$extensions": {
+            "role": "color"
+          },
           "$description": "For the large flexible app bar.",
           "with-subtitle": {
+            "$extensions": {
+              "role": "option"
+            },
             "container": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "height": {
                 "$value": "152px",
                 "$type": "dimension",
@@ -754,6 +934,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "height": {
               "$value": "120px",
               "$type": "dimension",
@@ -761,6 +944,9 @@
             }
           },
           "title": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.display-small}",
               "$type": "other",
@@ -768,6 +954,9 @@
             }
           },
           "subtitle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.title-medium}",
               "$type": "other",
@@ -776,8 +965,14 @@
           }
         },
         "large": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For the baseline large app bar. In expressive, consider using large flexible instead `md.comp.app-bar.large-flexible`.\n",
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "size": {
               "$value": "24px",
               "$type": "dimension",
@@ -786,6 +981,9 @@
             }
           },
           "subtitle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.title-medium}",
               "$type": "other",
@@ -794,6 +992,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "height": {
               "$value": "152px",
               "$type": "dimension",
@@ -801,6 +1002,9 @@
             }
           },
           "title": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.headline-medium}",
               "$type": "other",
@@ -809,8 +1013,14 @@
           }
         },
         "medium": {
+          "$extensions": {
+            "role": "size"
+          },
           "$description": "For the baseline medium app bar. In expressive, consider using medium flexible instead `md.comp.app-bar.medium-flexible`.",
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "size": {
               "$value": "24px",
               "$type": "dimension",
@@ -819,6 +1029,9 @@
             }
           },
           "subtitle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.label-large}",
               "$type": "other",
@@ -827,6 +1040,9 @@
             }
           },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "height": {
               "$value": "112px",
               "$type": "dimension",
@@ -834,6 +1050,9 @@
             }
           },
           "title": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "font": {
               "$value": "{md.sys.typescale.headline-small}",
               "$type": "other",
@@ -857,6 +1076,9 @@
           "$description": "App bar icon spacing"
         },
         "avatar": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "size": {
             "$value": "32px",
             "$type": "dimension",
@@ -864,6 +1086,9 @@
           }
         },
         "icon": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "size": {
             "$value": "24px",
             "$type": "dimension",

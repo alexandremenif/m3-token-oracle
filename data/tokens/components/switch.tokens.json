@@ -2,13 +2,28 @@
   "md": {
     "comp": {
       "switch": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For switches.",
         "unselected": {
+          "$extensions": {
+            "role": "state"
+          },
           "pressed": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Pressed (ripple)",
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.outline}",
                   "$type": "color",
@@ -22,6 +37,9 @@
               }
             },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
@@ -30,6 +48,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
                 "$type": "number",
@@ -42,6 +63,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -51,6 +75,9 @@
             }
           },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Track",
             "color": {
               "$value": "{md.sys.color.surface-container-highest}",
@@ -58,6 +85,9 @@
               "$description": "Switch unselected track color"
             },
             "outline": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "color": {
                 "$value": "{md.sys.color.outline}",
                 "$type": "color",
@@ -66,8 +96,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
@@ -76,6 +112,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
                 "$type": "number",
@@ -88,8 +127,14 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.outline}",
                   "$type": "color",
@@ -103,6 +148,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -112,8 +160,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
@@ -122,6 +176,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
                 "$type": "number",
@@ -134,8 +191,14 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.outline}",
                   "$type": "color",
@@ -149,6 +212,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface-variant}",
@@ -158,6 +224,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.outline}",
@@ -176,6 +245,9 @@
             }
           },
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Icon",
             "size": {
               "$value": "16px",
@@ -190,7 +262,13 @@
           }
         },
         "focus": {
+          "$extensions": {
+            "role": "state"
+          },
           "indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "offset": {
               "$value": "{md.sys.state.focus-indicator.outer-offset}",
               "$type": "dimension",
@@ -209,7 +287,13 @@
           }
         },
         "selected": {
+          "$extensions": {
+            "role": "state"
+          },
           "track": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Track",
             "color": {
               "$value": "{md.sys.color.primary}",
@@ -218,8 +302,14 @@
             }
           },
           "pressed": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Pressed (ripple)",
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -228,6 +318,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
                 "$type": "number",
@@ -240,6 +333,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
@@ -248,6 +344,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -257,8 +356,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -267,6 +372,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
                 "$type": "number",
@@ -279,6 +387,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
@@ -287,6 +398,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -296,8 +410,14 @@
             }
           },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -306,6 +426,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
                 "$type": "number",
@@ -318,6 +441,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.primary-container}",
@@ -326,6 +452,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -335,6 +464,9 @@
             }
           },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "color": {
               "$value": "{md.sys.color.on-primary}",
@@ -353,6 +485,9 @@
             }
           },
           "icon": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Icon",
             "size": {
               "$value": "16px",
@@ -367,6 +502,9 @@
           }
         },
         "track": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Track",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
@@ -374,6 +512,9 @@
             "$description": "Switch track shape"
           },
           "outline": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "width": {
               "$value": "2px",
               "$type": "dimension",
@@ -392,6 +533,9 @@
           }
         },
         "handle": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Handle",
           "width": {
             "$value": "20px",
@@ -424,8 +568,14 @@
           }
         },
         "disabled": {
+          "$extensions": {
+            "role": "state"
+          },
           "$description": "Disabled",
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "elevation": {
               "$value": "{md.sys.elevation.level0}",
@@ -435,9 +585,18 @@
             }
           },
           "unselected": {
+            "$extensions": {
+              "role": "state"
+            },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "outline": {
+                "$extensions": {
+                  "role": "anatomy"
+                },
                 "color": {
                   "$value": "{md.sys.color.on-surface}",
                   "$type": "color",
@@ -451,6 +610,9 @@
               }
             },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.surface-container-highest}",
@@ -459,6 +621,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -468,7 +633,13 @@
             }
           },
           "selected": {
+            "$extensions": {
+              "role": "state"
+            },
             "icon": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Icon",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -477,6 +648,9 @@
               }
             },
             "handle": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Handle",
               "color": {
                 "$value": "{md.sys.color.surface}",
@@ -485,6 +659,9 @@
               }
             },
             "track": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Track",
               "color": {
                 "$value": "{md.sys.color.on-surface}",
@@ -495,6 +672,9 @@
           }
         },
         "state-layer": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "State layer",
           "shape": {
             "$value": "{md.sys.shape.corner.full}",
@@ -508,7 +688,13 @@
           }
         },
         "pressed": {
+          "$extensions": {
+            "role": "state"
+          },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "width": {
               "$value": "28px",
@@ -523,7 +709,13 @@
           }
         },
         "with-icon": {
+          "$extensions": {
+            "role": "option"
+          },
           "handle": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Handle",
             "width": {
               "$value": "24px",

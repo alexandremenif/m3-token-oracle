@@ -2,11 +2,23 @@
   "md": {
     "comp": {
       "rich-tooltip": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For rich tooltips.",
         "action": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "hover": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Hovered",
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.hover.state-layer-opacity}",
@@ -20,6 +32,9 @@
               }
             },
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -29,6 +44,9 @@
             }
           },
           "label-text": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "$description": "Label text",
             "type": {
               "$value": {
@@ -73,8 +91,14 @@
             }
           },
           "focus": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Focused",
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -83,6 +107,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.focus.state-layer-opacity}",
@@ -97,8 +124,14 @@
             }
           },
           "pressed": {
+            "$extensions": {
+              "role": "state"
+            },
             "$description": "Pressed (ripple)",
             "label-text": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "Label text",
               "color": {
                 "$value": "{md.sys.color.primary}",
@@ -107,6 +140,9 @@
               }
             },
             "state-layer": {
+              "$extensions": {
+                "role": "anatomy"
+              },
               "$description": "State layer",
               "opacity": {
                 "$value": "{md.sys.state.pressed.state-layer-opacity}",
@@ -122,8 +158,14 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Container",
           "surface-tint-layer": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.surface-tint}",
               "$type": "color",
@@ -153,6 +195,9 @@
           }
         },
         "supporting-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Supporting text",
           "type": {
             "$value": {
@@ -197,6 +242,9 @@
           }
         },
         "subhead": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Subhead",
           "type": {
             "$value": {
@@ -242,8 +290,14 @@
         }
       },
       "plain-tooltip": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For plain tooltips.",
         "supporting-text": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Supporting text",
           "color": {
             "$value": "{md.sys.color.inverse-on-surface}",
@@ -288,6 +342,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "$description": "Container",
           "shape": {
             "$value": "{md.sys.shape.corner.extra-small}",

@@ -2,8 +2,14 @@
   "md": {
     "comp": {
       "loading-indicator": {
+        "$extensions": {
+          "role": "component"
+        },
         "$description": "For loading indicators.",
         "active-indicator": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "color": {
             "$value": "{md.sys.color.primary}",
             "$type": "color",
@@ -16,6 +22,9 @@
           }
         },
         "container": {
+          "$extensions": {
+            "role": "anatomy"
+          },
           "height": {
             "$value": "48px",
             "$type": "dimension",
@@ -39,7 +48,13 @@
           }
         },
         "contained": {
+          "$extensions": {
+            "role": "color"
+          },
           "container": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.primary-container}",
               "$type": "color",
@@ -47,6 +62,9 @@
             }
           },
           "active-indicator": {
+            "$extensions": {
+              "role": "anatomy"
+            },
             "color": {
               "$value": "{md.sys.color.on-primary-container}",
               "$type": "color",
